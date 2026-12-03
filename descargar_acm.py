@@ -1,0 +1,117 @@
+"""Mensajero Fed: descarga la prima por plazo ACM de la Fed de Nueva York y la guarda en CSV.
+
+Se identifica siempre con su propio nombre. Si la Fed rechaza la descarga, no insiste:
+deja constancia del rechazo en data/estado.json y termina.
+"""
+import hashlib
+import io
+import json
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+import pandas as pd
+
+URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
+AGENTE = "mensajero-fed/1.0 (+https://github.com/Dunedario/mensajero-fed)"
+DATA = Path(__file__).resolve().parent / "data"
+COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
+
+
+def ahora():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def numero(valor):
+    return None if pd.isna(valor) else round(float(valor), 4)
+
+
+def guardar_json(nombre, contenido):
+    DATA.mkdir(parents=True, exist_ok=True)
+    texto = json.dumps(contenido, ensure_ascii=False, indent=2)
+    (DATA / nombre).write_text(texto + "\n", encoding="utf-8")
+
+
+def descargar():
+    """Hasta tres intentos, solo ante fallos de red o del servidor (5xx). Un rechazo no se repite."""
+    avisos = []
+    for intento in range(3):
+        try:
+            peticion = Request(URL, headers={"User-Agent": AGENTE, "Accept": "*/*"})
+            with urlopen(peticion, timeout=60) as respuesta:
+                return respuesta.read(), respuesta.status, avisos
+        except HTTPError as e:
+            avisos.append(f"HTTP {e.code}")
+            if e.code < 500:
+                break
+        except URLError as e:
+            avisos.append(f"URLError {e.reason}")
+        if intento < 2:
+            time.sleep(10 * (intento + 1))
+    raise RuntimeError("; ".join(avisos) or "descarga fallida")
+
+
+def leer(contenido):
+    """Entre las hojas con la columna ACMTP10 elige la de fechas más seguidas: la diaria, no la mensual."""
+    hojas = pd.read_excel(io.BytesIO(contenido), sheet_name=None)
+    candidatas = []
+    for nombre, df in hojas.items():
+        df.columns = [str(c).strip() for c in df.columns]
+        if "ACMTP10" in df.columns:
+            fecha = df.columns[0]
+            df[fecha] = pd.to_datetime(df[fecha], errors="coerce")
+            df = df.dropna(subset=[fecha]).rename(columns={fecha: "DATE"})
+            df = df.sort_values("DATE").reset_index(drop=True)
+            paso = df["DATE"].diff().dt.days.median() if len(df) > 1 else float("inf")
+            candidatas.append((paso, -len(df), str(nombre), df))
+    if not candidatas:
+        raise RuntimeError("ninguna hoja tiene la columna ACMTP10; hojas: " + ", ".join(map(str, hojas)))
+    _, _, nombre, df = min(candidatas, key=lambda c: (c[0], c[1]))
+    return nombre, df, [str(h) for h in hojas]
+
+
+def main():
+    DATA.mkdir(parents=True, exist_ok=True)
+    estado = {"ejecucion_utc": ahora(), "fuente": URL, "agente": AGENTE}
+    try:
+        contenido, http, avisos = descargar()
+        estado.update(http=http, bytes=len(contenido), sha256=hashlib.sha256(contenido).hexdigest(),
+                      avisos=avisos)
+        hoja, df, hojas = leer(contenido)
+        df.to_csv(DATA / "acm_term_premium.csv", index=False, date_format="%Y-%m-%d", float_format="%.4f")
+        clave = ["DATE"] + [c for c in COLUMNAS_CLAVE if c in df.columns]
+        df[clave].tail(300).to_csv(DATA / "acm_ultimos.csv", index=False, date_format="%Y-%m-%d",
+                                   float_format="%.4f")
+        ultima = df.iloc[-1]
+        ventana = df[df["DATE"] > ultima["DATE"] - pd.Timedelta(days=365)]
+        imax, imin = ventana["ACMTP10"].idxmax(), ventana["ACMTP10"].idxmin()
+        resumen = {
+            "actualizado_utc": estado["ejecucion_utc"],
+            "hoja": str(hoja),
+            "hojas_del_fichero": hojas,
+            "filas": int(len(df)),
+            "primera_fecha": df["DATE"].iloc[0].strftime("%Y-%m-%d"),
+            "ultima_fecha": ultima["DATE"].strftime("%Y-%m-%d"),
+            "ultimos": {c: numero(ultima[c]) for c in COLUMNAS_CLAVE if c in df.columns},
+            "acmtp10_52_semanas": {
+                "maximo": numero(df.loc[imax, "ACMTP10"]),
+                "fecha_maximo": df.loc[imax, "DATE"].strftime("%Y-%m-%d"),
+                "minimo": numero(df.loc[imin, "ACMTP10"]),
+                "fecha_minimo": df.loc[imin, "DATE"].strftime("%Y-%m-%d"),
+            },
+            "unidades": "puntos porcentuales",
+        }
+        guardar_json("resumen.json", resumen)
+        estado.update(resultado="OK", ultima_fecha=resumen["ultima_fecha"], filas=resumen["filas"])
+    except Exception as e:  # cualquier fallo queda escrito en estado.json
+        estado.update(resultado="ERROR", error=f"{type(e).__name__}: {e}")
+    guardar_json("estado.json", estado)
+    print(json.dumps(estado, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
