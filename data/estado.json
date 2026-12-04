@@ -1,12 +1,12 @@
 {
-  "ejecucion_utc": "2026-12-03T14:35:36Z",
+  "ejecucion_utc": "2026-12-04T07:43:31Z",
   "fuente": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
   "agente": "mensajero-fed/1.0 (+https://github.com/Dunedario/mensajero-fed)",
   "http": 200,
-  "bytes": 10179584,
-  "sha256": "46e693f1d1aca24ee88f524be8a7a636e1ea69935d4b38ca89c24894a06edfdb",
+  "bytes": 10180608,
+  "sha256": "f4067029a383cb9c6b35557dee3c4bda2f94412277317d87ac9e0afb21e71261",
   "avisos": [],
   "resultado": "OK",
-  "ultima_fecha": "2026-12-01",
-  "filas": 16330
+  "ultima_fecha": "2026-12-02",
+  "filas": 16331
 }
