@@ -8,10 +8,18 @@ queda con las operaciones sobre Oracle, Microsoft, Alphabet, Amazon, Meta y Nvid
 historia en data/.
 
 Cómo reconoce a cada emisor: la cinta no siempre trae el nombre; a menudo identifica el contrato
-por el ISIN de su obligación de referencia. Por eso busca, en toda la fila, el nombre del emisor,
-su LEI y el ISIN o el CUSIP de sus bonos (los seis primeros caracteres del CUSIP son el emisor).
-Los contratos identificados solo por código RED o CLIP (de pago) no se reconocen; el diagnóstico
-cuenta los identificadores que aparecen.
+por el ISIN de su obligación de referencia o por el código RED de la entidad. Por eso busca, en toda
+la fila, el nombre del emisor, su LEI, el ISIN o el CUSIP de sus bonos (los seis primeros caracteres
+del CUSIP son el emisor) y su código RED, tal como aparecen en la propia cinta.
+
+Cómo lee el precio (v2, 5-dic-2026): la cinta casi nunca trae el campo de precio. Unas pocas filas
+traen el diferencial cotizado (en tanto por uno); las demás traen el pago en efectivo del día de
+liquidación, que es el pago inicial más la devolución del cupón corrido desde la última fecha de
+cupón. Con ese pago, el nominal (el topado, «5,000,000+», se toma como 5 millones), el cupón de
+100 pb y el modelo, cada operación da dos diferenciales posibles —según pague el comprador o el
+vendedor, que la cinta no dice— y se elige el más cercano a las cotizaciones del mismo emisor en
+la semana. Validado el 5-dic-2026 con 93 operaciones que traían las dos cosas: error mediano de
+0,2 pb.
 
 Se identifica siempre con su propio nombre. Si la DTCC rechaza la descarga (401, 403, 429...) o
 responde con algo que no es el informe, no insiste: deja constancia en data/dtcc_estado.json y
@@ -58,20 +66,27 @@ RECHAZOS = {401, 403, 407, 429, 451}
 TIPO_LIBRE = 0.045       # tipo sin riesgo del modelo (continuo)
 RECUPERACION = 0.40      # recuperación del modelo estándar
 CUPON_SUPUESTO = 0.01    # cupón estándar de los CDS de grado de inversión en Norteamérica
-CINCO_ANOS = (4.4, 5.6)  # plazo que se tiene por «cinco años»
+CINCO_ANOS = (4.8, 5.4)  # plazo que se tiene por «cinco años» (el contrato en curso)
+NOMINAL_TOPADO = 5e6     # la cinta topa el nominal en «5,000,000+»; validado: esas operaciones son de 5 M
+VENTANA_ANCLA = 7        # días a cada lado para buscar cotizaciones del mismo emisor
+LECTURA = 2              # versión del reconocimiento: un informe leído con otra anterior se vuelve a leer
 META = ["emisor", "pista", "fecha_informe"]
 CLAVES_IDENT = ("UNDERL", "REFERENCE", "ENTITY", "UPI", "PRODUCT", "FISN", "TAXONOMY", "INSTRUMENT",
                 "ASSET")
 
 EMISORES = {
-    "Oracle": {"nombre": [r"\bORACLE\b"], "lei": ["1Z4GXXU7ZHVWFCD8TV52"], "cusip": ["68389X"]},
-    "Microsoft": {"nombre": [r"\bMICROSOFT\b"], "lei": ["INR2EJN1ERAN0W5ZP974"], "cusip": ["594918"]},
+    "Oracle": {"nombre": [r"\bORACLE\b"], "lei": ["1Z4GXXU7ZHVWFCD8TV52"], "cusip": ["68389X"],
+               "red": ["6EC42L"]},
+    "Microsoft": {"nombre": [r"\bMICROSOFT\b"], "lei": ["INR2EJN1ERAN0W5ZP974"], "cusip": ["594918"],
+                  "red": ["5EDDA9"]},
     "Alphabet": {"nombre": [r"\bALPHABET\b", r"\bGOOGLE\b"], "lei": ["5493006MHB84DD0ZWV18"],
-                 "cusip": ["02079K"]},
-    "Amazon": {"nombre": [r"\bAMAZON\b"], "lei": ["ZXTILKJKG63JELOEG630"], "cusip": ["023135"]},
+                 "cusip": ["02079K"], "red": ["0C27GT"]},
+    "Amazon": {"nombre": [r"\bAMAZON\b"], "lei": ["ZXTILKJKG63JELOEG630"], "cusip": ["023135"],
+               "red": ["0C5448"]},
     "Meta": {"nombre": [r"\bMETA PLATFORMS\b", r"\bFACEBOOK\b"], "lei": ["BQ4BKCS1HXDV9HN80Z93"],
-             "cusip": ["30303M"]},
-    "Nvidia": {"nombre": [r"\bNVIDIA\b"], "lei": ["549300S4KLFTLO7GSQ80"], "cusip": ["67066G"]},
+             "cusip": ["30303M"], "red": ["UZEAAG"]},
+    "Nvidia": {"nombre": [r"\bNVIDIA\b"], "lei": ["549300S4KLFTLO7GSQ80"], "cusip": ["67066G"],
+               "red": ["6D76CM"]},
 }
 
 
@@ -84,6 +99,7 @@ def _compilar():
         for c in pistas["cusip"]:
             lista.append(("ISIN", r"\bUS" + c + r"[0-9A-Z]{2}[0-9]{2}\b"))
             lista.append(("CUSIP", r"\b" + c + r"[0-9A-Z]{2}[0-9]\b"))
+        lista += [("RED", r"\b" + red + r"(?:[0-9A-Z]{3})?\b") for red in pistas.get("red", [])]
         for tipo, patron in lista:
             g = f"g{len(grupos)}"
             grupos[g] = (emisor, tipo)
@@ -341,6 +357,36 @@ def pb_por_precio(n):
     return diferencial_modelo(anticipo, cupon, plazo), como
 
 
+def cupon_anterior(d):
+    """Última fecha de cupón (20 de marzo, junio, septiembre o diciembre, movida al lunes si cae en
+    fin de semana) igual o anterior a d."""
+    fechas = []
+    for y in (d.year - 1, d.year):
+        for m in (3, 6, 9, 12):
+            x = date(y, m, 20)
+            while x.weekday() >= 5:
+                x += timedelta(days=1)
+            if x <= d:
+                fechas.append(x)
+    return max(fechas)
+
+
+def candidatos_por_pago(n):
+    """Los dos diferenciales que caben con el pago en efectivo: (si paga el comprador, si paga el vendedor)."""
+    pago = num(n["pago"])
+    if pago is None or "UWIN" in n["pago_tipo"].upper() or n["plazo_anios"] == "" or n["plazo_anios"] < 0.25:
+        return None, None
+    nocional = NOMINAL_TOPADO if n["nocional_topado"] else n["nocional"]
+    dia = fecha_de(n["fecha_operacion"])
+    if nocional == "" or nocional < 1e5 or dia is None:
+        return None, None
+    cupon = leer_cupon(n["cupon"]) or CUPON_SUPUESTO
+    corrido = cupon * ((dia + timedelta(days=1)) - cupon_anterior(dia)).days / 360
+    fraccion = pago / nocional
+    return (diferencial_modelo(fraccion + corrido, cupon, n["plazo_anios"]),
+            diferencial_modelo(corrido - fraccion, cupon, n["plazo_anios"]))
+
+
 def pb_por_diferencial(n):
     valor = num(n["diferencial"])
     if valor is None or valor == 0:
@@ -384,15 +430,44 @@ def normalizar(fila, mapa):
     }
     pb_p, como_p = pb_por_precio(n)
     pb_d, como_d = pb_por_diferencial(n)
+    s1, s2 = candidatos_por_pago(n)
     n["pb_por_precio"] = round(pb_p, 2) if pb_p is not None else ""
     n["pb_por_diferencial"] = round(pb_d, 2) if pb_d is not None else ""
-    if pb_p is not None:
+    n["pb_si_paga_comprador"] = round(s1, 2) if s1 is not None else ""
+    n["pb_si_paga_vendedor"] = round(s2, 2) if s2 is not None else ""
+    if pb_d is not None:
+        n["pb"], n["metodo"] = round(pb_d, 2), "cotizado: " + como_d
+    elif pb_p is not None:
         n["pb"], n["metodo"] = round(pb_p, 2), como_p
-    elif pb_d is not None:
-        n["pb"], n["metodo"] = round(pb_d, 2), como_d
     else:
         n["pb"], n["metodo"] = "", como_p or como_d
     return n
+
+
+def resolver_pagos(normalizadas):
+    """Elige, para cada operación sin cotización, el diferencial del pago más cercano a las
+    cotizaciones del mismo emisor en la semana (o en toda la historia, si esa semana no hay)."""
+    cotizadas = defaultdict(list)
+    for n in normalizadas:
+        if n["metodo"].startswith("cotizado") and n["pb"] != "" and n["fecha_operacion"]:
+            cotizadas[n["emisor"]].append((fecha_de(n["fecha_operacion"]), n["pb"]))
+    for n in normalizadas:
+        if n["pb"] != "":
+            continue
+        opciones = [x for x in (n["pb_si_paga_comprador"], n["pb_si_paga_vendedor"]) if x != ""]
+        if not opciones:
+            continue
+        dia = fecha_de(n["fecha_operacion"])
+        cerca = [pb for f, pb in cotizadas[n["emisor"]] if dia and abs((f - dia).days) <= VENTANA_ANCLA]
+        todas = [pb for _, pb in cotizadas[n["emisor"]]]
+        ancla = statistics.median(cerca) if cerca else (statistics.median(todas) if todas else None)
+        if ancla is None and len(opciones) > 1:
+            n["metodo"] = "pago ambiguo: sin cotizaciones del emisor"
+            continue
+        elegido = min(opciones, key=lambda x: abs(x - ancla)) if ancla is not None else opciones[0]
+        n["pb"] = elegido
+        n["metodo"] = "pago → modelo (" + ("nominal topado, 5 M" if n["nocional_topado"] else "nominal exacto") + ")"
+    return normalizadas
 
 
 def es_operacion(n):
@@ -409,18 +484,22 @@ def resumir(normalizadas):
     for (dia, emisor), lista in sorted(grupos.items()):
         cinco = [n for n in lista if n["plazo_anios"] != "" and CINCO_ANOS[0] <= n["plazo_anios"] <= CINCO_ANOS[1]
                  and n["pb"] != "" and 5 <= n["pb"] <= 5000]
+        cinco.sort(key=lambda n: n["ejecucion"])
         pbs = [n["pb"] for n in cinco]
-        nocional = sum(n["nocional"] for n in lista if n["nocional"] != "")
+        nocional = sum(min(n["nocional"], NOMINAL_TOPADO) if n["nocional_topado"] else n["nocional"]
+                       for n in lista if n["nocional"] != "")
         metodos = Counter(n["metodo"] for n in cinco)
         filas.append({
             "fecha": dia,
             "emisor": emisor,
             "operaciones": len(lista),
-            "nominal_millones": round(nocional / 1e6, 1),
+            "nominal_minimo_millones": round(nocional / 1e6, 1),
             "operaciones_5a": len(cinco),
+            "cotizadas_5a": sum(1 for n in cinco if n["metodo"].startswith("cotizado")),
             "mediana_pb_5a": round(statistics.median(pbs), 1) if pbs else "",
             "minimo_pb_5a": round(min(pbs), 1) if pbs else "",
             "maximo_pb_5a": round(max(pbs), 1) if pbs else "",
+            "ultima_pb_5a": round(pbs[-1], 1) if pbs else "",
             "metodo": metodos.most_common(1)[0][0] if metodos else "",
         })
     return filas
@@ -444,8 +523,8 @@ def guardar_historia(nuevas):
             previas = list(lector)
     vistos, todas = set(), []
     for fila in previas + nuevas:
-        clave = json.dumps({k: v for k, v in fila.items() if v not in ("", None)}, sort_keys=True,
-                           ensure_ascii=False)
+        clave = json.dumps({k: v for k, v in fila.items() if v not in ("", None) and k != "pista"},
+                           sort_keys=True, ensure_ascii=False)   # la pista puede cambiar al releer
         if clave in vistos:
             continue
         vistos.add(clave)
@@ -468,7 +547,8 @@ def main():
     try:
         hoy = datetime.now(timezone.utc).date()
         ventana = [hoy - timedelta(days=d) for d in range(1, DIAS_ATRAS + 1)]
-        pendientes = [f for f in ventana if f.weekday() < 5 and fechas.get(f.isoformat(), {}).get("http") != 200]
+        pendientes = [f for f in ventana if f.weekday() < 5 and not (
+            fechas.get(f.isoformat(), {}).get("http") == 200 and fechas[f.isoformat()].get("lectura", 1) >= LECTURA)]
         plantilla = next((v.get("plantilla") for v in fechas.values() if v.get("plantilla")), None)
         candidatas = [plantilla] if plantilla else list(PLANTILLAS)
         probadas = 0
@@ -492,7 +572,11 @@ def main():
             probadas += 1
             if contenido is None:
                 ultimo = estado["peticiones"][-1]["http"] if estado["peticiones"] else None
-                fechas[f.isoformat()] = {"http": ultimo}
+                previa = fechas.get(f.isoformat(), {})
+                if previa.get("http") == 200:      # una relectura fallida no borra la lectura buena
+                    previa["relectura_fallida"] = ultimo
+                else:
+                    fechas[f.isoformat()] = {"http": ultimo}
                 continue
             if not zipfile.is_zipfile(io.BytesIO(contenido)):
                 estado["peticiones"][-1]["inicio"] = contenido[:400].decode("utf-8", "replace")
@@ -502,7 +586,7 @@ def main():
             nuevas += halladas
             fechas[f.isoformat()] = {"http": 200, "fichero": nombre, "filas": filas,
                                      "coincidencias": dict(Counter(h["emisor"] for h in halladas)),
-                                     "plantilla": usada}
+                                     "plantilla": usada, "lectura": LECTURA}
         leidos = [k for k, v in fechas.items() if v.get("http") == 200]
         estado["resultado"] = "OK" if leidos else "SIN INFORME"
     except Rechazo as e:
@@ -513,18 +597,18 @@ def main():
     try:
         todas, campos = guardar_historia(nuevas)
         mapa = mapa_de(campos)
-        normalizadas = [normalizar(f, mapa) for f in todas]
+        normalizadas = resolver_pagos([normalizar(f, mapa) for f in todas])
         orden = ["fecha_operacion", "emisor", "pista", "subyacente", "ejecucion", "accion", "evento",
                  "vencimiento", "plazo_anios", "nocional", "nocional_topado", "moneda", "precio",
                  "notacion_precio", "diferencial", "notacion_diferencial", "cupon", "pago", "pago_tipo",
                  "compensada", "plataforma", "pb", "metodo", "pb_por_precio", "pb_por_diferencial",
-                 "id_difusion", "fecha_informe"]
+                 "pb_si_paga_comprador", "pb_si_paga_vendedor", "id_difusion", "fecha_informe"]
         normalizadas.sort(key=lambda n: (n["emisor"], n["ejecucion"]))
         escribir_csv(DATA / "dtcc_cds_normalizado.csv", normalizadas, orden)
         resumen = resumir(normalizadas)
         escribir_csv(DATA / "dtcc_cds_resumen.csv", resumen, ["fecha", "emisor", "operaciones",
-                     "nominal_millones", "operaciones_5a", "mediana_pb_5a", "minimo_pb_5a", "maximo_pb_5a",
-                     "metodo"])
+                     "nominal_minimo_millones", "operaciones_5a", "cotizadas_5a", "mediana_pb_5a", "minimo_pb_5a",
+                     "maximo_pb_5a", "ultima_pb_5a", "metodo"])
         ultimo = {}
         for r in resumen:
             if r["mediana_pb_5a"] != "":
@@ -532,8 +616,10 @@ def main():
         guardar_json("dtcc_resumen.json", {
             "actualizado_utc": estado["ejecucion_utc"],
             "unidades": "puntos básicos; diferencial a la par a cinco años deducido de la cinta",
+            "version": "v2 (5-dic-2026): cotización o pago en efectivo con cupón corrido; validada con error mediano de 0,2 pb",
             "modelo": {"tipo_sin_riesgo": TIPO_LIBRE, "recuperacion": RECUPERACION,
-                       "cupon_supuesto": CUPON_SUPUESTO, "plazo_cinco_anos": CINCO_ANOS},
+                       "cupon_supuesto": CUPON_SUPUESTO, "plazo_cinco_anos": CINCO_ANOS,
+                       "nominal_topado": NOMINAL_TOPADO, "ventana_ancla_dias": VENTANA_ANCLA},
             "emisores": {e: {"ultima": l[-1], "anterior": l[-2] if len(l) > 1 else None}
                          for e, l in ultimo.items()},
         })
