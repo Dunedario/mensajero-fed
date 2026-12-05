@@ -1,0 +1,88 @@
+fecha,emisor,operaciones,nominal_millones,operaciones_5a,mediana_pb_5a,minimo_pb_5a,maximo_pb_5a,metodo
+2025-11-19,Oracle,1,0.3,0,,,,
+2026-09-02,Nvidia,1,1.0,0,,,,
+2026-09-22,Oracle,3,15.0,0,,,,
+2026-10-26,Amazon,2,10.0,0,,,,
+2026-11-11,Amazon,1,3.0,0,,,,
+2026-11-12,Nvidia,2,10.0,0,,,,
+2026-11-16,Alphabet,9,40.0,4,87.2,87.0,87.5,diferencial decimal (por magnitud)
+2026-11-16,Amazon,5,25.0,2,93.0,93.0,93.0,diferencial decimal (por magnitud)
+2026-11-16,Meta,4,20.0,0,,,,
+2026-11-16,Microsoft,5,12.6,0,,,,
+2026-11-16,Nvidia,16,77.0,0,,,,
+2026-11-16,Oracle,8,33.0,0,,,,
+2026-11-17,Alphabet,16,33.3,3,87.5,86.0,87.5,diferencial decimal (por magnitud)
+2026-11-17,Amazon,10,40.0,4,93.5,93.5,94.0,diferencial decimal (por magnitud)
+2026-11-17,Meta,6,27.0,2,113.0,113.0,113.0,diferencial decimal (por magnitud)
+2026-11-17,Microsoft,6,29.0,0,,,,
+2026-11-17,Nvidia,29,135.0,11,112.0,112.0,122.0,diferencial decimal (por magnitud)
+2026-11-17,Oracle,12,50.8,0,,,,
+2026-11-18,Alphabet,11,38.6,0,,,,
+2026-11-18,Amazon,4,15.1,1,96.0,96.0,96.0,diferencial decimal (por magnitud)
+2026-11-18,Microsoft,1,0.8,0,,,,
+2026-11-18,Nvidia,16,68.0,1,121.0,121.0,121.0,diferencial decimal (por magnitud)
+2026-11-18,Oracle,13,56.2,1,319.0,319.0,319.0,diferencial decimal (por magnitud)
+2026-11-19,Alphabet,13,44.4,1,91.0,91.0,91.0,diferencial decimal (por magnitud)
+2026-11-19,Amazon,11,51.0,3,96.0,96.0,98.0,diferencial decimal (por magnitud)
+2026-11-19,Meta,8,29.0,4,112.0,112.0,112.0,diferencial decimal (por magnitud)
+2026-11-19,Microsoft,2,5.1,0,,,,
+2026-11-19,Nvidia,5,16.0,0,,,,
+2026-11-19,Oracle,6,30.0,0,,,,
+2026-11-20,Alphabet,8,37.0,3,95.0,95.0,95.0,diferencial decimal (por magnitud)
+2026-11-20,Amazon,2,10.0,1,100.0,100.0,100.0,diferencial decimal (por magnitud)
+2026-11-20,Meta,5,25.0,2,118.5,117.0,120.0,diferencial decimal (por magnitud)
+2026-11-20,Microsoft,6,18.0,0,,,,
+2026-11-20,Nvidia,42,195.0,2,130.6,130.5,130.6,diferencial decimal (por magnitud)
+2026-11-20,Oracle,10,37.9,0,,,,
+2026-11-23,Alphabet,7,32.0,0,,,,
+2026-11-23,Amazon,8,40.0,4,93.0,93.0,95.0,diferencial decimal (por magnitud)
+2026-11-23,Meta,5,22.0,2,114.5,114.5,114.5,diferencial decimal (por magnitud)
+2026-11-23,Microsoft,1,0.5,0,,,,
+2026-11-23,Nvidia,39,179.0,6,136.0,134.0,143.0,diferencial decimal (por magnitud)
+2026-11-23,Oracle,15,68.0,1,317.0,317.0,317.0,diferencial decimal (por magnitud)
+2026-11-24,Alphabet,20,65.0,2,96.5,96.0,97.0,diferencial decimal (por magnitud)
+2026-11-24,Amazon,8,29.0,2,98.5,98.0,99.0,diferencial decimal (por magnitud)
+2026-11-24,Meta,5,17.0,0,,,,
+2026-11-24,Microsoft,4,20.0,2,51.5,51.5,51.5,diferencial decimal (por magnitud)
+2026-11-24,Nvidia,15,65.0,3,143.0,143.0,143.0,diferencial decimal (por magnitud)
+2026-11-24,Oracle,41,178.6,3,365.0,365.0,370.0,diferencial decimal (por magnitud)
+2026-11-25,Alphabet,2,10.0,0,,,,
+2026-11-25,Amazon,4,20.0,1,99.0,99.0,99.0,diferencial decimal (por magnitud)
+2026-11-25,Meta,4,16.0,0,,,,
+2026-11-25,Microsoft,1,5.0,0,,,,
+2026-11-25,Nvidia,29,129.1,6,148.0,145.0,148.0,diferencial decimal (por magnitud)
+2026-11-25,Oracle,15,60.0,0,,,,
+2026-11-27,Alphabet,6,30.0,1,86.0,86.0,86.0,diferencial decimal (por magnitud)
+2026-11-27,Amazon,5,13.8,0,,,,
+2026-11-27,Microsoft,1,5.0,0,,,,
+2026-11-27,Nvidia,2,10.0,0,,,,
+2026-11-30,Alphabet,11,43.9,5,92.5,84.0,93.0,diferencial decimal (por magnitud)
+2026-11-30,Amazon,10,38.2,1,93.5,93.5,93.5,diferencial decimal (por magnitud)
+2026-11-30,Meta,2,6.0,0,,,,
+2026-11-30,Microsoft,2,10.0,0,,,,
+2026-11-30,Nvidia,4,15.2,1,138.0,138.0,138.0,diferencial decimal (por magnitud)
+2026-11-30,Oracle,7,25.8,1,361.0,361.0,361.0,diferencial decimal (por magnitud)
+2026-12-01,Alphabet,10,50.0,0,,,,
+2026-12-01,Amazon,15,73.0,4,91.0,91.0,91.0,diferencial decimal (por magnitud)
+2026-12-01,Meta,6,22.6,0,,,,
+2026-12-01,Microsoft,1,5.0,0,,,,
+2026-12-01,Nvidia,14,63.0,0,,,,
+2026-12-01,Oracle,11,51.0,0,,,,
+2026-12-02,Alphabet,8,27.6,1,91.5,91.5,91.5,diferencial decimal (por magnitud)
+2026-12-02,Amazon,12,43.5,2,90.8,90.0,91.5,diferencial decimal (por magnitud)
+2026-12-02,Meta,16,77.0,8,114.0,102.0,115.0,diferencial decimal (por magnitud)
+2026-12-02,Microsoft,3,4.5,0,,,,
+2026-12-02,Nvidia,5,19.0,0,,,,
+2026-12-02,Oracle,6,28.0,0,,,,
+2026-12-03,Alphabet,4,17.0,0,,,,
+2026-12-03,Amazon,3,12.0,1,92.0,92.0,92.0,diferencial decimal (por magnitud)
+2026-12-03,Meta,10,47.0,0,,,,
+2026-12-03,Microsoft,2,7.0,1,47.5,47.5,47.5,diferencial decimal (por magnitud)
+2026-12-03,Nvidia,8,33.0,0,,,,
+2026-12-03,Oracle,16,74.0,3,353.0,353.0,375.0,diferencial decimal (por magnitud)
+2026-12-04,Alphabet,10,35.9,4,92.5,83.0,92.5,diferencial decimal (por magnitud)
+2026-12-04,Amazon,2,10.0,1,91.5,91.5,91.5,diferencial decimal (por magnitud)
+2026-12-04,Meta,5,25.0,1,117.0,117.0,117.0,diferencial decimal (por magnitud)
+2026-12-04,Microsoft,4,18.0,0,,,,
+2026-12-04,Nvidia,13,62.0,2,137.0,137.0,137.0,diferencial decimal (por magnitud)
+2026-12-04,Oracle,19,84.0,2,391.5,388.0,395.0,diferencial decimal (por magnitud)

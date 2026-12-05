@@ -1,0 +1,159 @@
+{
+  "actualizado_utc": "2026-12-05T12:56:32Z",
+  "unidades": "puntos básicos; diferencial a la par a cinco años deducido de la cinta",
+  "modelo": {
+    "tipo_sin_riesgo": 0.045,
+    "recuperacion": 0.4,
+    "cupon_supuesto": 0.01,
+    "plazo_cinco_anos": [
+      4.4,
+      5.6
+    ]
+  },
+  "emisores": {
+    "Alphabet": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Alphabet",
+        "operaciones": 10,
+        "nominal_millones": 35.9,
+        "operaciones_5a": 4,
+        "mediana_pb_5a": 92.5,
+        "minimo_pb_5a": 83.0,
+        "maximo_pb_5a": 92.5,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-12-02",
+        "emisor": "Alphabet",
+        "operaciones": 8,
+        "nominal_millones": 27.6,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 91.5,
+        "minimo_pb_5a": 91.5,
+        "maximo_pb_5a": 91.5,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    },
+    "Amazon": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Amazon",
+        "operaciones": 2,
+        "nominal_millones": 10.0,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 91.5,
+        "minimo_pb_5a": 91.5,
+        "maximo_pb_5a": 91.5,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-12-03",
+        "emisor": "Amazon",
+        "operaciones": 3,
+        "nominal_millones": 12.0,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 92.0,
+        "minimo_pb_5a": 92.0,
+        "maximo_pb_5a": 92.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    },
+    "Meta": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Meta",
+        "operaciones": 5,
+        "nominal_millones": 25.0,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 117.0,
+        "minimo_pb_5a": 117.0,
+        "maximo_pb_5a": 117.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-12-02",
+        "emisor": "Meta",
+        "operaciones": 16,
+        "nominal_millones": 77.0,
+        "operaciones_5a": 8,
+        "mediana_pb_5a": 114.0,
+        "minimo_pb_5a": 102.0,
+        "maximo_pb_5a": 115.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    },
+    "Nvidia": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Nvidia",
+        "operaciones": 13,
+        "nominal_millones": 62.0,
+        "operaciones_5a": 2,
+        "mediana_pb_5a": 137.0,
+        "minimo_pb_5a": 137.0,
+        "maximo_pb_5a": 137.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-11-30",
+        "emisor": "Nvidia",
+        "operaciones": 4,
+        "nominal_millones": 15.2,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 138.0,
+        "minimo_pb_5a": 138.0,
+        "maximo_pb_5a": 138.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    },
+    "Oracle": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Oracle",
+        "operaciones": 19,
+        "nominal_millones": 84.0,
+        "operaciones_5a": 2,
+        "mediana_pb_5a": 391.5,
+        "minimo_pb_5a": 388.0,
+        "maximo_pb_5a": 395.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-12-03",
+        "emisor": "Oracle",
+        "operaciones": 16,
+        "nominal_millones": 74.0,
+        "operaciones_5a": 3,
+        "mediana_pb_5a": 353.0,
+        "minimo_pb_5a": 353.0,
+        "maximo_pb_5a": 375.0,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    },
+    "Microsoft": {
+      "ultima": {
+        "fecha": "2026-12-03",
+        "emisor": "Microsoft",
+        "operaciones": 2,
+        "nominal_millones": 7.0,
+        "operaciones_5a": 1,
+        "mediana_pb_5a": 47.5,
+        "minimo_pb_5a": 47.5,
+        "maximo_pb_5a": 47.5,
+        "metodo": "diferencial decimal (por magnitud)"
+      },
+      "anterior": {
+        "fecha": "2026-11-24",
+        "emisor": "Microsoft",
+        "operaciones": 4,
+        "nominal_millones": 20.0,
+        "operaciones_5a": 2,
+        "mediana_pb_5a": 51.5,
+        "minimo_pb_5a": 51.5,
+        "maximo_pb_5a": 51.5,
+        "metodo": "diferencial decimal (por magnitud)"
+      }
+    }
+  }
+}

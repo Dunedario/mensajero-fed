@@ -1,0 +1,203 @@
+{
+  "2026-11-16": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_16.csv",
+    "filas": 1140,
+    "coincidencias": {
+      "Microsoft": 5,
+      "Amazon": 8,
+      "Meta": 5,
+      "Alphabet": 10,
+      "Nvidia": 18,
+      "Oracle": 10
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-17": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_17.csv",
+    "filas": 1131,
+    "coincidencias": {
+      "Nvidia": 30,
+      "Alphabet": 21,
+      "Meta": 7,
+      "Oracle": 15,
+      "Amazon": 13,
+      "Microsoft": 6
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-18": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_18.csv",
+    "filas": 1188,
+    "coincidencias": {
+      "Amazon": 7,
+      "Nvidia": 25,
+      "Alphabet": 15,
+      "Oracle": 16,
+      "Microsoft": 3
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-19": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_19.csv",
+    "filas": 1266,
+    "coincidencias": {
+      "Alphabet": 12,
+      "Nvidia": 8,
+      "Amazon": 12,
+      "Microsoft": 2,
+      "Oracle": 8,
+      "Meta": 9
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-20": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_20.csv",
+    "filas": 3363,
+    "coincidencias": {
+      "Oracle": 12,
+      "Nvidia": 48,
+      "Alphabet": 10,
+      "Microsoft": 7,
+      "Meta": 5,
+      "Amazon": 4
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-23": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_23.csv",
+    "filas": 1066,
+    "coincidencias": {
+      "Microsoft": 2,
+      "Nvidia": 39,
+      "Oracle": 17,
+      "Amazon": 8,
+      "Alphabet": 7,
+      "Meta": 6
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-24": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_24.csv",
+    "filas": 1225,
+    "coincidencias": {
+      "Alphabet": 27,
+      "Amazon": 15,
+      "Oracle": 56,
+      "Nvidia": 26,
+      "Meta": 7,
+      "Microsoft": 7
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-25": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_25.csv",
+    "filas": 2102,
+    "coincidencias": {
+      "Amazon": 9,
+      "Oracle": 18,
+      "Nvidia": 32,
+      "Meta": 4,
+      "Alphabet": 5,
+      "Microsoft": 1
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-26": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_26.csv",
+    "filas": 453,
+    "coincidencias": {},
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-27": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_27.csv",
+    "filas": 755,
+    "coincidencias": {
+      "Alphabet": 6,
+      "Amazon": 7,
+      "Microsoft": 1,
+      "Nvidia": 3,
+      "Meta": 1
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-11-30": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_11_30.csv",
+    "filas": 2407,
+    "coincidencias": {
+      "Alphabet": 16,
+      "Amazon": 12,
+      "Oracle": 9,
+      "Meta": 2,
+      "Nvidia": 5,
+      "Microsoft": 2
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-12-01": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_01.csv",
+    "filas": 3535,
+    "coincidencias": {
+      "Oracle": 18,
+      "Alphabet": 11,
+      "Amazon": 24,
+      "Meta": 8,
+      "Nvidia": 15,
+      "Microsoft": 1
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-12-02": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_02.csv",
+    "filas": 1576,
+    "coincidencias": {
+      "Meta": 23,
+      "Oracle": 21,
+      "Alphabet": 10,
+      "Amazon": 16,
+      "Nvidia": 9,
+      "Microsoft": 5
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-12-03": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_03.csv",
+    "filas": 1773,
+    "coincidencias": {
+      "Oracle": 22,
+      "Alphabet": 7,
+      "Microsoft": 9,
+      "Meta": 11,
+      "Nvidia": 10,
+      "Amazon": 7
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  },
+  "2026-12-04": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_04.csv",
+    "filas": 1306,
+    "coincidencias": {
+      "Oracle": 21,
+      "Nvidia": 14,
+      "Microsoft": 6,
+      "Alphabet": 10,
+      "Amazon": 2,
+      "Meta": 6
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip"
+  }
+}

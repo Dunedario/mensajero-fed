@@ -1,0 +1,108 @@
+{
+  "ejecucion_utc": "2026-12-05T12:56:32Z",
+  "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
+  "fuente": "DTCC, informes acumulados de la SEC, clase CREDITS",
+  "peticiones": [
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_04.zip",
+      "http": 200,
+      "bytes": 98561,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_03.zip",
+      "http": 200,
+      "bytes": 132092,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_02.zip",
+      "http": 200,
+      "bytes": 115541,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_01.zip",
+      "http": 200,
+      "bytes": 206111,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_30.zip",
+      "http": 200,
+      "bytes": 139301,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_27.zip",
+      "http": 200,
+      "bytes": 54869,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_26.zip",
+      "http": 200,
+      "bytes": 33876,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_25.zip",
+      "http": 200,
+      "bytes": 142809,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_24.zip",
+      "http": 200,
+      "bytes": 89272,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_23.zip",
+      "http": 200,
+      "bytes": 78323,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_20.zip",
+      "http": 200,
+      "bytes": 196130,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_19.zip",
+      "http": 200,
+      "bytes": 90690,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_18.zip",
+      "http": 200,
+      "bytes": 89286,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_17.zip",
+      "http": 200,
+      "bytes": 85489,
+      "tipo": "application/octet-stream"
+    },
+    {
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_11_16.zip",
+      "http": 200,
+      "bytes": 85358,
+      "tipo": "application/octet-stream"
+    }
+  ],
+  "resultado": "OK",
+  "operaciones_en_historia": 987,
+  "filas_nuevas": 987,
+  "por_emisor": {
+    "Oracle": 243,
+    "Nvidia": 282,
+    "Microsoft": 57,
+    "Alphabet": 167,
+    "Amazon": 144,
+    "Meta": 94
+  }
+}
