@@ -2,6 +2,10 @@
 
 Se identifica siempre con su propio nombre. Si la Fed rechaza la descarga, no insiste:
 deja constancia del rechazo en data/estado.json y termina.
+
+Desde el 5-dic-2026, al terminar, lee también la cinta pública de la DTCC (cinta_dtcc.py): las
+operaciones de CDS de seis grandes emisores. Va después de la Fed y en su propio recinto: si falla,
+la prima ACM ya está guardada y el fallo queda escrito en data/dtcc_estado.json.
 """
 import hashlib
 import io
@@ -16,7 +20,8 @@ from urllib.request import Request, urlopen
 import pandas as pd
 
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
-AGENTE = "mensajero-fed/1.0 (+https://github.com/Dunedario/mensajero-fed)"
+AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
+REVISION = "2026-12-05 · prima ACM y cinta de la DTCC"
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
 
@@ -75,7 +80,7 @@ def leer(contenido):
 
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
-    estado = {"ejecucion_utc": ahora(), "fuente": URL, "agente": AGENTE}
+    estado = {"ejecucion_utc": ahora(), "fuente": URL, "agente": AGENTE, "revision": REVISION}
     try:
         contenido, http, avisos = descargar()
         estado.update(http=http, bytes=len(contenido), sha256=hashlib.sha256(contenido).hexdigest(),
@@ -110,7 +115,17 @@ def main():
         estado.update(resultado="ERROR", error=f"{type(e).__name__}: {e}")
     guardar_json("estado.json", estado)
     print(json.dumps(estado, ensure_ascii=False))
+    leer_la_cinta()
     return 0
+
+
+def leer_la_cinta():
+    """La cinta de la DTCC va en su propio recinto: nada de lo que pase ahí toca la prima ACM."""
+    try:
+        import cinta_dtcc
+        cinta_dtcc.main()
+    except Exception as e:
+        print(f"Cinta DTCC: {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
