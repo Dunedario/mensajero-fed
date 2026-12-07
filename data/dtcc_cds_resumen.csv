@@ -1,88 +1,88 @@
-fecha,emisor,operaciones,nominal_millones,operaciones_5a,mediana_pb_5a,minimo_pb_5a,maximo_pb_5a,metodo
-2025-11-19,Oracle,1,0.3,0,,,,
-2026-09-02,Nvidia,1,1.0,0,,,,
-2026-09-22,Oracle,3,15.0,0,,,,
-2026-10-26,Amazon,2,10.0,0,,,,
-2026-11-11,Amazon,1,3.0,0,,,,
-2026-11-12,Nvidia,2,10.0,0,,,,
-2026-11-16,Alphabet,9,40.0,4,87.2,87.0,87.5,diferencial decimal (por magnitud)
-2026-11-16,Amazon,5,25.0,2,93.0,93.0,93.0,diferencial decimal (por magnitud)
-2026-11-16,Meta,4,20.0,0,,,,
-2026-11-16,Microsoft,5,12.6,0,,,,
-2026-11-16,Nvidia,16,77.0,0,,,,
-2026-11-16,Oracle,8,33.0,0,,,,
-2026-11-17,Alphabet,16,33.3,3,87.5,86.0,87.5,diferencial decimal (por magnitud)
-2026-11-17,Amazon,10,40.0,4,93.5,93.5,94.0,diferencial decimal (por magnitud)
-2026-11-17,Meta,6,27.0,2,113.0,113.0,113.0,diferencial decimal (por magnitud)
-2026-11-17,Microsoft,6,29.0,0,,,,
-2026-11-17,Nvidia,29,135.0,11,112.0,112.0,122.0,diferencial decimal (por magnitud)
-2026-11-17,Oracle,12,50.8,0,,,,
-2026-11-18,Alphabet,11,38.6,0,,,,
-2026-11-18,Amazon,4,15.1,1,96.0,96.0,96.0,diferencial decimal (por magnitud)
-2026-11-18,Microsoft,1,0.8,0,,,,
-2026-11-18,Nvidia,16,68.0,1,121.0,121.0,121.0,diferencial decimal (por magnitud)
-2026-11-18,Oracle,13,56.2,1,319.0,319.0,319.0,diferencial decimal (por magnitud)
-2026-11-19,Alphabet,13,44.4,1,91.0,91.0,91.0,diferencial decimal (por magnitud)
-2026-11-19,Amazon,11,51.0,3,96.0,96.0,98.0,diferencial decimal (por magnitud)
-2026-11-19,Meta,8,29.0,4,112.0,112.0,112.0,diferencial decimal (por magnitud)
-2026-11-19,Microsoft,2,5.1,0,,,,
-2026-11-19,Nvidia,5,16.0,0,,,,
-2026-11-19,Oracle,6,30.0,0,,,,
-2026-11-20,Alphabet,8,37.0,3,95.0,95.0,95.0,diferencial decimal (por magnitud)
-2026-11-20,Amazon,2,10.0,1,100.0,100.0,100.0,diferencial decimal (por magnitud)
-2026-11-20,Meta,5,25.0,2,118.5,117.0,120.0,diferencial decimal (por magnitud)
-2026-11-20,Microsoft,6,18.0,0,,,,
-2026-11-20,Nvidia,42,195.0,2,130.6,130.5,130.6,diferencial decimal (por magnitud)
-2026-11-20,Oracle,10,37.9,0,,,,
-2026-11-23,Alphabet,7,32.0,0,,,,
-2026-11-23,Amazon,8,40.0,4,93.0,93.0,95.0,diferencial decimal (por magnitud)
-2026-11-23,Meta,5,22.0,2,114.5,114.5,114.5,diferencial decimal (por magnitud)
-2026-11-23,Microsoft,1,0.5,0,,,,
-2026-11-23,Nvidia,39,179.0,6,136.0,134.0,143.0,diferencial decimal (por magnitud)
-2026-11-23,Oracle,15,68.0,1,317.0,317.0,317.0,diferencial decimal (por magnitud)
-2026-11-24,Alphabet,20,65.0,2,96.5,96.0,97.0,diferencial decimal (por magnitud)
-2026-11-24,Amazon,8,29.0,2,98.5,98.0,99.0,diferencial decimal (por magnitud)
-2026-11-24,Meta,5,17.0,0,,,,
-2026-11-24,Microsoft,4,20.0,2,51.5,51.5,51.5,diferencial decimal (por magnitud)
-2026-11-24,Nvidia,15,65.0,3,143.0,143.0,143.0,diferencial decimal (por magnitud)
-2026-11-24,Oracle,41,178.6,3,365.0,365.0,370.0,diferencial decimal (por magnitud)
-2026-11-25,Alphabet,2,10.0,0,,,,
-2026-11-25,Amazon,4,20.0,1,99.0,99.0,99.0,diferencial decimal (por magnitud)
-2026-11-25,Meta,4,16.0,0,,,,
-2026-11-25,Microsoft,1,5.0,0,,,,
-2026-11-25,Nvidia,29,129.1,6,148.0,145.0,148.0,diferencial decimal (por magnitud)
-2026-11-25,Oracle,15,60.0,0,,,,
-2026-11-27,Alphabet,6,30.0,1,86.0,86.0,86.0,diferencial decimal (por magnitud)
-2026-11-27,Amazon,5,13.8,0,,,,
-2026-11-27,Microsoft,1,5.0,0,,,,
-2026-11-27,Nvidia,2,10.0,0,,,,
-2026-11-30,Alphabet,11,43.9,5,92.5,84.0,93.0,diferencial decimal (por magnitud)
-2026-11-30,Amazon,10,38.2,1,93.5,93.5,93.5,diferencial decimal (por magnitud)
-2026-11-30,Meta,2,6.0,0,,,,
-2026-11-30,Microsoft,2,10.0,0,,,,
-2026-11-30,Nvidia,4,15.2,1,138.0,138.0,138.0,diferencial decimal (por magnitud)
-2026-11-30,Oracle,7,25.8,1,361.0,361.0,361.0,diferencial decimal (por magnitud)
-2026-12-01,Alphabet,10,50.0,0,,,,
-2026-12-01,Amazon,15,73.0,4,91.0,91.0,91.0,diferencial decimal (por magnitud)
-2026-12-01,Meta,6,22.6,0,,,,
-2026-12-01,Microsoft,1,5.0,0,,,,
-2026-12-01,Nvidia,14,63.0,0,,,,
-2026-12-01,Oracle,11,51.0,0,,,,
-2026-12-02,Alphabet,8,27.6,1,91.5,91.5,91.5,diferencial decimal (por magnitud)
-2026-12-02,Amazon,12,43.5,2,90.8,90.0,91.5,diferencial decimal (por magnitud)
-2026-12-02,Meta,16,77.0,8,114.0,102.0,115.0,diferencial decimal (por magnitud)
-2026-12-02,Microsoft,3,4.5,0,,,,
-2026-12-02,Nvidia,5,19.0,0,,,,
-2026-12-02,Oracle,6,28.0,0,,,,
-2026-12-03,Alphabet,4,17.0,0,,,,
-2026-12-03,Amazon,3,12.0,1,92.0,92.0,92.0,diferencial decimal (por magnitud)
-2026-12-03,Meta,10,47.0,0,,,,
-2026-12-03,Microsoft,2,7.0,1,47.5,47.5,47.5,diferencial decimal (por magnitud)
-2026-12-03,Nvidia,8,33.0,0,,,,
-2026-12-03,Oracle,16,74.0,3,353.0,353.0,375.0,diferencial decimal (por magnitud)
-2026-12-04,Alphabet,10,35.9,4,92.5,83.0,92.5,diferencial decimal (por magnitud)
-2026-12-04,Amazon,2,10.0,1,91.5,91.5,91.5,diferencial decimal (por magnitud)
-2026-12-04,Meta,5,25.0,1,117.0,117.0,117.0,diferencial decimal (por magnitud)
-2026-12-04,Microsoft,4,18.0,0,,,,
-2026-12-04,Nvidia,13,62.0,2,137.0,137.0,137.0,diferencial decimal (por magnitud)
-2026-12-04,Oracle,19,84.0,2,391.5,388.0,395.0,diferencial decimal (por magnitud)
+fecha,emisor,operaciones,nominal_minimo_millones,operaciones_5a,cotizadas_5a,mediana_pb_5a,minimo_pb_5a,maximo_pb_5a,ultima_pb_5a,metodo
+2025-11-19,Oracle,1,0.3,0,0,,,,,
+2026-09-02,Nvidia,1,1.0,1,0,131.4,131.4,131.4,131.4,pago → modelo (nominal exacto)
+2026-09-22,Oracle,3,15.0,0,0,,,,,
+2026-10-26,Amazon,2,10.0,0,0,,,,,
+2026-11-11,Amazon,1,3.0,0,0,,,,,
+2026-11-12,Nvidia,2,10.0,2,0,138.0,127.2,148.8,127.2,"pago → modelo (nominal topado, 5 M)"
+2026-11-16,Alphabet,9,40.0,8,4,87.0,85.9,87.9,87.0,cotizado: diferencial decimal (por magnitud)
+2026-11-16,Amazon,7,26.5,6,2,93.0,92.9,95.0,93.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-16,Meta,5,22.0,4,0,110.4,108.6,112.6,112.6,"pago → modelo (nominal topado, 5 M)"
+2026-11-16,Microsoft,5,12.6,3,0,48.3,47.6,48.5,48.5,pago → modelo (nominal exacto)
+2026-11-16,Nvidia,16,77.0,15,0,126.3,125.2,132.3,125.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-16,Oracle,8,33.0,4,0,310.6,307.0,316.1,314.1,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Alphabet,19,44.3,7,3,87.5,86.0,89.9,88.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Amazon,11,45.0,11,4,93.5,92.4,96.0,94.9,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Meta,7,32.0,6,2,111.8,110.1,114.2,110.1,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Microsoft,8,35.0,4,0,48.2,46.4,49.4,48.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Nvidia,29,135.0,22,5,122.0,119.2,123.5,121.2,"pago → modelo (nominal topado, 5 M)"
+2026-11-17,Oracle,12,50.8,8,0,317.4,312.3,322.4,322.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-18,Alphabet,11,38.6,3,0,89.9,89.4,90.8,90.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-18,Amazon,4,15.1,3,1,96.0,96.0,97.0,97.0,"pago → modelo (nominal topado, 5 M)"
+2026-11-18,Microsoft,1,0.8,0,0,,,,,
+2026-11-18,Nvidia,16,68.0,14,1,120.0,117.2,122.3,119.2,"pago → modelo (nominal topado, 5 M)"
+2026-11-18,Oracle,14,61.2,9,1,319.7,316.7,322.7,322.7,"pago → modelo (nominal topado, 5 M)"
+2026-11-19,Alphabet,16,52.4,10,1,89.9,87.8,92.3,91.4,pago → modelo (nominal exacto)
+2026-11-19,Amazon,12,51.5,9,3,94.9,94.9,98.0,94.9,"pago → modelo (nominal topado, 5 M)"
+2026-11-19,Meta,8,29.0,8,4,112.0,111.1,113.2,112.2,cotizado: diferencial decimal (por magnitud)
+2026-11-19,Microsoft,2,5.1,0,0,,,,,
+2026-11-19,Nvidia,5,16.0,2,0,122.8,122.3,123.3,122.3,"pago → modelo (nominal topado, 5 M)"
+2026-11-19,Oracle,6,30.0,1,0,320.8,320.8,320.8,320.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-20,Alphabet,8,37.0,5,3,95.0,91.0,96.0,91.0,cotizado: diferencial decimal (por magnitud)
+2026-11-20,Amazon,2,10.0,1,1,100.0,100.0,100.0,100.0,cotizado: diferencial decimal (por magnitud)
+2026-11-20,Meta,5,25.0,4,2,118.8,117.0,120.0,120.0,cotizado: diferencial decimal (por magnitud)
+2026-11-20,Microsoft,6,18.0,1,0,50.3,50.3,50.3,50.3,"pago → modelo (nominal topado, 5 M)"
+2026-11-20,Nvidia,42,195.0,37,2,145.6,111.9,167.9,157.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-20,Oracle,10,37.9,6,0,335.7,328.1,363.6,338.2,pago → modelo (nominal exacto)
+2026-11-23,Alphabet,7,32.0,7,0,89.8,89.3,93.9,92.9,"pago → modelo (nominal topado, 5 M)"
+2026-11-23,Amazon,8,40.0,7,4,93.0,92.9,95.9,95.0,cotizado: diferencial decimal (por magnitud)
+2026-11-23,Meta,5,22.0,5,2,113.2,112.2,114.5,114.5,"pago → modelo (nominal topado, 5 M)"
+2026-11-23,Microsoft,2,2.5,1,0,48.1,48.1,48.1,48.1,pago → modelo (nominal exacto)
+2026-11-23,Nvidia,39,179.0,31,6,135.6,129.5,143.0,138.6,"pago → modelo (nominal topado, 5 M)"
+2026-11-23,Oracle,15,68.0,11,1,337.0,317.0,347.1,344.1,"pago → modelo (nominal topado, 5 M)"
+2026-11-24,Alphabet,21,70.0,14,2,96.0,93.9,100.0,93.9,pago → modelo (nominal exacto)
+2026-11-24,Amazon,8,29.0,8,2,98.0,98.0,100.0,100.0,pago → modelo (nominal exacto)
+2026-11-24,Meta,5,17.0,4,0,119.8,118.3,121.3,118.3,"pago → modelo (nominal topado, 5 M)"
+2026-11-24,Microsoft,6,30.0,4,2,50.9,49.2,51.5,49.2,cotizado: diferencial decimal (por magnitud)
+2026-11-24,Nvidia,15,65.0,14,3,144.4,141.7,146.7,142.5,"pago → modelo (nominal topado, 5 M)"
+2026-11-24,Oracle,43,183.6,27,3,365.0,359.1,379.4,374.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-25,Alphabet,4,20.0,3,0,95.9,95.9,97.0,95.9,"pago → modelo (nominal topado, 5 M)"
+2026-11-25,Amazon,5,21.0,1,1,99.0,99.0,99.0,99.0,cotizado: diferencial decimal (por magnitud)
+2026-11-25,Meta,4,16.0,3,0,124.4,123.7,124.9,124.4,"pago → modelo (nominal topado, 5 M)"
+2026-11-25,Microsoft,1,5.0,1,0,51.2,51.2,51.2,51.2,"pago → modelo (nominal topado, 5 M)"
+2026-11-25,Nvidia,30,134.1,25,6,147.2,142.6,150.8,148.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-25,Oracle,17,70.0,12,0,376.4,374.4,386.6,379.5,"pago → modelo (nominal topado, 5 M)"
+2026-11-27,Alphabet,6,30.0,3,0,93.9,92.9,94.9,93.9,"pago → modelo (nominal topado, 5 M)"
+2026-11-27,Amazon,5,13.8,2,0,91.9,91.9,91.9,91.9,pago → modelo (nominal exacto)
+2026-11-27,Microsoft,1,5.0,0,0,,,,,
+2026-11-27,Nvidia,2,10.0,2,0,122.0,104.4,139.7,139.7,"pago → modelo (nominal topado, 5 M)"
+2026-11-30,Alphabet,11,43.9,7,4,92.9,90.9,93.9,90.9,cotizado: diferencial decimal (por magnitud)
+2026-11-30,Amazon,10,38.2,7,1,91.9,89.8,93.5,89.8,"pago → modelo (nominal topado, 5 M)"
+2026-11-30,Meta,2,6.0,2,0,114.7,114.2,115.2,114.2,pago → modelo (nominal exacto)
+2026-11-30,Microsoft,2,10.0,1,0,47.2,47.2,47.2,47.2,"pago → modelo (nominal topado, 5 M)"
+2026-11-30,Nvidia,4,15.2,4,1,136.6,135.5,138.0,135.5,"pago → modelo (nominal topado, 5 M)"
+2026-11-30,Oracle,13,55.8,11,1,364.0,359.0,366.1,363.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-01,Alphabet,10,50.0,5,0,90.6,89.8,95.9,95.9,"pago → modelo (nominal topado, 5 M)"
+2026-12-01,Amazon,15,73.0,12,4,91.2,89.8,93.9,90.9,"pago → modelo (nominal topado, 5 M)"
+2026-12-01,Meta,6,22.6,2,0,112.2,111.2,113.2,111.2,pago → modelo (nominal exacto)
+2026-12-01,Microsoft,1,5.0,0,0,,,,,
+2026-12-01,Nvidia,15,68.0,11,0,130.4,129.4,132.5,129.4,"pago → modelo (nominal topado, 5 M)"
+2026-12-01,Oracle,11,51.0,6,0,360.8,355.7,375.6,363.8,"pago → modelo (nominal topado, 5 M)"
+2026-12-02,Alphabet,9,28.6,8,1,90.4,88.9,91.5,90.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-02,Amazon,14,53.5,9,2,90.0,89.9,92.9,90.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-02,Meta,18,87.0,15,7,114.0,111.1,115.2,114.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-02,Microsoft,3,4.5,2,0,43.7,43.5,44.0,43.5,pago → modelo (nominal exacto)
+2026-12-02,Nvidia,5,19.0,5,0,128.3,125.3,129.3,127.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-02,Oracle,8,38.0,5,0,365.1,360.1,367.1,367.1,"pago → modelo (nominal topado, 5 M)"
+2026-12-03,Alphabet,5,22.0,4,0,91.7,89.9,92.4,89.9,"pago → modelo (nominal topado, 5 M)"
+2026-12-03,Amazon,6,23.0,6,1,91.1,88.9,92.0,89.9,pago → modelo (nominal exacto)
+2026-12-03,Meta,16,67.0,10,0,116.2,114.2,117.2,115.2,"pago → modelo (nominal topado, 5 M)"
+2026-12-03,Microsoft,2,7.0,2,1,46.4,45.4,47.5,45.4,cotizado: diferencial decimal (por magnitud)
+2026-12-03,Nvidia,9,38.0,7,0,128.3,127.3,129.3,128.3,"pago → modelo (nominal topado, 5 M)"
+2026-12-03,Oracle,19,89.0,8,1,374.4,368.0,378.1,375.1,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Alphabet,14,55.9,11,3,92.5,88.9,93.4,92.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Amazon,2,10.0,2,1,91.2,90.9,91.5,91.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Meta,5,25.0,4,1,117.2,117.0,120.2,117.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Microsoft,4,18.0,3,0,46.4,45.9,47.4,47.4,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Nvidia,13,62.0,12,2,135.4,132.4,139.4,137.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Oracle,22,97.0,17,2,398.2,388.0,407.3,398.2,"pago → modelo (nominal topado, 5 M)"

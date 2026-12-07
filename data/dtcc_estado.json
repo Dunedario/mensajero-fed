@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2026-12-05T12:56:32Z",
+  "ejecucion_utc": "2026-12-07T07:53:23Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "fuente": "DTCC, informes acumulados de la SEC, clase CREDITS",
   "peticiones": [
@@ -95,14 +95,14 @@
     }
   ],
   "resultado": "OK",
-  "operaciones_en_historia": 987,
-  "filas_nuevas": 987,
+  "operaciones_en_historia": 1109,
+  "filas_nuevas": 1109,
   "por_emisor": {
-    "Oracle": 243,
-    "Nvidia": 282,
-    "Microsoft": 57,
-    "Alphabet": 167,
-    "Amazon": 144,
-    "Meta": 94
+    "Oracle": 278,
+    "Nvidia": 293,
+    "Microsoft": 64,
+    "Alphabet": 201,
+    "Amazon": 162,
+    "Meta": 111
   }
 }

@@ -1,38 +1,73 @@
 {
-  "actualizado_utc": "2026-12-05T12:56:32Z",
+  "actualizado_utc": "2026-12-07T07:53:23Z",
   "unidades": "puntos básicos; diferencial a la par a cinco años deducido de la cinta",
+  "version": "v2 (5-dic-2026): cotización o pago en efectivo con cupón corrido; validada con error mediano de 0,2 pb",
   "modelo": {
     "tipo_sin_riesgo": 0.045,
     "recuperacion": 0.4,
     "cupon_supuesto": 0.01,
     "plazo_cinco_anos": [
-      4.4,
-      5.6
-    ]
+      4.8,
+      5.4
+    ],
+    "nominal_topado": 5000000.0,
+    "ventana_ancla_dias": 7
   },
   "emisores": {
+    "Nvidia": {
+      "ultima": {
+        "fecha": "2026-12-04",
+        "emisor": "Nvidia",
+        "operaciones": 13,
+        "nominal_minimo_millones": 62.0,
+        "operaciones_5a": 12,
+        "cotizadas_5a": 2,
+        "mediana_pb_5a": 135.4,
+        "minimo_pb_5a": 132.4,
+        "maximo_pb_5a": 139.4,
+        "ultima_pb_5a": 137.0,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
+      },
+      "anterior": {
+        "fecha": "2026-12-03",
+        "emisor": "Nvidia",
+        "operaciones": 9,
+        "nominal_minimo_millones": 38.0,
+        "operaciones_5a": 7,
+        "cotizadas_5a": 0,
+        "mediana_pb_5a": 128.3,
+        "minimo_pb_5a": 127.3,
+        "maximo_pb_5a": 129.3,
+        "ultima_pb_5a": 128.3,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
+      }
+    },
     "Alphabet": {
       "ultima": {
         "fecha": "2026-12-04",
         "emisor": "Alphabet",
-        "operaciones": 10,
-        "nominal_millones": 35.9,
-        "operaciones_5a": 4,
+        "operaciones": 14,
+        "nominal_minimo_millones": 55.9,
+        "operaciones_5a": 11,
+        "cotizadas_5a": 3,
         "mediana_pb_5a": 92.5,
-        "minimo_pb_5a": 83.0,
-        "maximo_pb_5a": 92.5,
-        "metodo": "diferencial decimal (por magnitud)"
+        "minimo_pb_5a": 88.9,
+        "maximo_pb_5a": 93.4,
+        "ultima_pb_5a": 92.5,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       },
       "anterior": {
-        "fecha": "2026-12-02",
+        "fecha": "2026-12-03",
         "emisor": "Alphabet",
-        "operaciones": 8,
-        "nominal_millones": 27.6,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 91.5,
-        "minimo_pb_5a": 91.5,
-        "maximo_pb_5a": 91.5,
-        "metodo": "diferencial decimal (por magnitud)"
+        "operaciones": 5,
+        "nominal_minimo_millones": 22.0,
+        "operaciones_5a": 4,
+        "cotizadas_5a": 0,
+        "mediana_pb_5a": 91.7,
+        "minimo_pb_5a": 89.9,
+        "maximo_pb_5a": 92.4,
+        "ultima_pb_5a": 89.9,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       }
     },
     "Amazon": {
@@ -40,23 +75,27 @@
         "fecha": "2026-12-04",
         "emisor": "Amazon",
         "operaciones": 2,
-        "nominal_millones": 10.0,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 91.5,
-        "minimo_pb_5a": 91.5,
+        "nominal_minimo_millones": 10.0,
+        "operaciones_5a": 2,
+        "cotizadas_5a": 1,
+        "mediana_pb_5a": 91.2,
+        "minimo_pb_5a": 90.9,
         "maximo_pb_5a": 91.5,
-        "metodo": "diferencial decimal (por magnitud)"
+        "ultima_pb_5a": 91.5,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       },
       "anterior": {
         "fecha": "2026-12-03",
         "emisor": "Amazon",
-        "operaciones": 3,
-        "nominal_millones": 12.0,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 92.0,
-        "minimo_pb_5a": 92.0,
+        "operaciones": 6,
+        "nominal_minimo_millones": 23.0,
+        "operaciones_5a": 6,
+        "cotizadas_5a": 1,
+        "mediana_pb_5a": 91.1,
+        "minimo_pb_5a": 88.9,
         "maximo_pb_5a": 92.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "ultima_pb_5a": 89.9,
+        "metodo": "pago → modelo (nominal exacto)"
       }
     },
     "Meta": {
@@ -64,95 +103,83 @@
         "fecha": "2026-12-04",
         "emisor": "Meta",
         "operaciones": 5,
-        "nominal_millones": 25.0,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 117.0,
+        "nominal_minimo_millones": 25.0,
+        "operaciones_5a": 4,
+        "cotizadas_5a": 1,
+        "mediana_pb_5a": 117.2,
         "minimo_pb_5a": 117.0,
-        "maximo_pb_5a": 117.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "maximo_pb_5a": 120.2,
+        "ultima_pb_5a": 117.0,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       },
       "anterior": {
-        "fecha": "2026-12-02",
+        "fecha": "2026-12-03",
         "emisor": "Meta",
         "operaciones": 16,
-        "nominal_millones": 77.0,
-        "operaciones_5a": 8,
-        "mediana_pb_5a": 114.0,
-        "minimo_pb_5a": 102.0,
-        "maximo_pb_5a": 115.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "nominal_minimo_millones": 67.0,
+        "operaciones_5a": 10,
+        "cotizadas_5a": 0,
+        "mediana_pb_5a": 116.2,
+        "minimo_pb_5a": 114.2,
+        "maximo_pb_5a": 117.2,
+        "ultima_pb_5a": 115.2,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       }
     },
-    "Nvidia": {
+    "Microsoft": {
       "ultima": {
         "fecha": "2026-12-04",
-        "emisor": "Nvidia",
-        "operaciones": 13,
-        "nominal_millones": 62.0,
-        "operaciones_5a": 2,
-        "mediana_pb_5a": 137.0,
-        "minimo_pb_5a": 137.0,
-        "maximo_pb_5a": 137.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "emisor": "Microsoft",
+        "operaciones": 4,
+        "nominal_minimo_millones": 18.0,
+        "operaciones_5a": 3,
+        "cotizadas_5a": 0,
+        "mediana_pb_5a": 46.4,
+        "minimo_pb_5a": 45.9,
+        "maximo_pb_5a": 47.4,
+        "ultima_pb_5a": 47.4,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       },
       "anterior": {
-        "fecha": "2026-11-30",
-        "emisor": "Nvidia",
-        "operaciones": 4,
-        "nominal_millones": 15.2,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 138.0,
-        "minimo_pb_5a": 138.0,
-        "maximo_pb_5a": 138.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "fecha": "2026-12-03",
+        "emisor": "Microsoft",
+        "operaciones": 2,
+        "nominal_minimo_millones": 7.0,
+        "operaciones_5a": 2,
+        "cotizadas_5a": 1,
+        "mediana_pb_5a": 46.4,
+        "minimo_pb_5a": 45.4,
+        "maximo_pb_5a": 47.5,
+        "ultima_pb_5a": 45.4,
+        "metodo": "cotizado: diferencial decimal (por magnitud)"
       }
     },
     "Oracle": {
       "ultima": {
         "fecha": "2026-12-04",
         "emisor": "Oracle",
-        "operaciones": 19,
-        "nominal_millones": 84.0,
-        "operaciones_5a": 2,
-        "mediana_pb_5a": 391.5,
+        "operaciones": 22,
+        "nominal_minimo_millones": 97.0,
+        "operaciones_5a": 17,
+        "cotizadas_5a": 2,
+        "mediana_pb_5a": 398.2,
         "minimo_pb_5a": 388.0,
-        "maximo_pb_5a": 395.0,
-        "metodo": "diferencial decimal (por magnitud)"
+        "maximo_pb_5a": 407.3,
+        "ultima_pb_5a": 398.2,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       },
       "anterior": {
         "fecha": "2026-12-03",
         "emisor": "Oracle",
-        "operaciones": 16,
-        "nominal_millones": 74.0,
-        "operaciones_5a": 3,
-        "mediana_pb_5a": 353.0,
-        "minimo_pb_5a": 353.0,
-        "maximo_pb_5a": 375.0,
-        "metodo": "diferencial decimal (por magnitud)"
-      }
-    },
-    "Microsoft": {
-      "ultima": {
-        "fecha": "2026-12-03",
-        "emisor": "Microsoft",
-        "operaciones": 2,
-        "nominal_millones": 7.0,
-        "operaciones_5a": 1,
-        "mediana_pb_5a": 47.5,
-        "minimo_pb_5a": 47.5,
-        "maximo_pb_5a": 47.5,
-        "metodo": "diferencial decimal (por magnitud)"
-      },
-      "anterior": {
-        "fecha": "2026-11-24",
-        "emisor": "Microsoft",
-        "operaciones": 4,
-        "nominal_millones": 20.0,
-        "operaciones_5a": 2,
-        "mediana_pb_5a": 51.5,
-        "minimo_pb_5a": 51.5,
-        "maximo_pb_5a": 51.5,
-        "metodo": "diferencial decimal (por magnitud)"
+        "operaciones": 19,
+        "nominal_minimo_millones": 89.0,
+        "operaciones_5a": 8,
+        "cotizadas_5a": 1,
+        "mediana_pb_5a": 374.4,
+        "minimo_pb_5a": 368.0,
+        "maximo_pb_5a": 378.1,
+        "ultima_pb_5a": 375.1,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
       }
     }
   }
