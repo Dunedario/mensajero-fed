@@ -1,5 +1,5 @@
 fecha,emisor,operaciones,nominal_minimo_millones,operaciones_5a,cotizadas_5a,mediana_pb_5a,minimo_pb_5a,maximo_pb_5a,ultima_pb_5a,metodo
-2025-11-19,Oracle,1,0.3,0,0,,,,,
+2025-11-19,Oracle,2,0.8,0,0,,,,,
 2026-09-02,Nvidia,1,1.0,1,0,131.4,131.4,131.4,131.4,pago → modelo (nominal exacto)
 2026-09-22,Oracle,3,15.0,0,0,,,,,
 2026-10-26,Amazon,2,10.0,0,0,,,,,
@@ -78,11 +78,16 @@ fecha,emisor,operaciones,nominal_minimo_millones,operaciones_5a,cotizadas_5a,med
 2026-12-03,Amazon,6,23.0,6,1,91.1,88.9,92.0,89.9,pago → modelo (nominal exacto)
 2026-12-03,Meta,16,67.0,10,0,116.2,114.2,117.2,115.2,"pago → modelo (nominal topado, 5 M)"
 2026-12-03,Microsoft,2,7.0,2,1,46.4,45.4,47.5,45.4,cotizado: diferencial decimal (por magnitud)
-2026-12-03,Nvidia,9,38.0,7,0,128.3,127.3,129.3,128.3,"pago → modelo (nominal topado, 5 M)"
+2026-12-03,Nvidia,9,38.0,7,0,81.7,80.7,82.6,81.7,"pago → modelo (nominal topado, 5 M)"
 2026-12-03,Oracle,19,89.0,8,1,374.4,368.0,378.1,375.1,"pago → modelo (nominal topado, 5 M)"
 2026-12-04,Alphabet,14,55.9,11,3,92.5,88.9,93.4,92.5,"pago → modelo (nominal topado, 5 M)"
 2026-12-04,Amazon,2,10.0,2,1,91.2,90.9,91.5,91.5,"pago → modelo (nominal topado, 5 M)"
 2026-12-04,Meta,5,25.0,4,1,117.2,117.0,120.2,117.0,"pago → modelo (nominal topado, 5 M)"
 2026-12-04,Microsoft,4,18.0,3,0,46.4,45.9,47.4,47.4,"pago → modelo (nominal topado, 5 M)"
-2026-12-04,Nvidia,13,62.0,12,2,135.4,132.4,139.4,137.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-04,Nvidia,15,72.0,14,2,75.5,71.2,137.0,137.0,"pago → modelo (nominal topado, 5 M)"
 2026-12-04,Oracle,22,97.0,17,2,398.2,388.0,407.3,398.2,"pago → modelo (nominal topado, 5 M)"
+2026-12-07,Alphabet,13,60.2,8,2,94.5,91.9,94.9,94.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-07,Meta,4,20.0,3,0,119.2,119.2,120.3,120.3,"pago → modelo (nominal topado, 5 M)"
+2026-12-07,Microsoft,5,24.0,5,0,47.3,45.3,48.4,47.3,"pago → modelo (nominal topado, 5 M)"
+2026-12-07,Nvidia,15,72.0,12,0,69.1,67.7,71.5,68.6,"pago → modelo (nominal topado, 5 M)"
+2026-12-07,Oracle,13,46.4,8,0,422.0,412.9,424.1,422.0,"pago → modelo (nominal topado, 5 M)"
