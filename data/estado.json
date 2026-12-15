@@ -1,13 +1,13 @@
 {
-  "ejecucion_utc": "2026-12-14T08:43:40Z",
+  "ejecucion_utc": "2026-12-15T08:13:38Z",
   "fuente": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "revision": "2026-12-05 · prima ACM y cinta de la DTCC",
   "http": 200,
-  "bytes": 10183680,
-  "sha256": "81ec2d186bd6fb259d7fc47691d833e7ad11b950d52d97f467a8fe03077fcccc",
+  "bytes": 10184704,
+  "sha256": "5f2d5d21ba9b22e885daab57ab51b76d3ff68242058f1312fe28d63417c4b59b",
   "avisos": [],
   "resultado": "OK",
-  "ultima_fecha": "2026-12-10",
-  "filas": 16337
+  "ultima_fecha": "2026-12-11",
+  "filas": 16338
 }
