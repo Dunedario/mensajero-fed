@@ -121,3 +121,9 @@ fecha,emisor,operaciones,nominal_minimo_millones,operaciones_5a,cotizadas_5a,med
 2026-12-14,Microsoft,5,12.0,2,1,45.4,45.2,45.5,45.5,pago → modelo (nominal exacto)
 2026-12-14,Nvidia,4,16.0,4,0,75.2,74.3,78.1,74.3,"pago → modelo (nominal topado, 5 M)"
 2026-12-14,Oracle,20,84.8,14,1,386.2,267.4,392.2,379.1,"pago → modelo (nominal topado, 5 M)"
+2026-12-15,Alphabet,6,22.0,5,3,90.0,89.5,91.4,91.4,cotizado: diferencial decimal (por magnitud)
+2026-12-15,Amazon,8,29.0,5,1,89.8,87.8,90.9,90.0,"pago → modelo (nominal topado, 5 M)"
+2026-12-15,Meta,6,20.0,5,0,100.5,100.0,101.0,101.0,pago → modelo (nominal exacto)
+2026-12-15,Microsoft,3,11.0,3,2,45.0,44.1,45.0,45.0,cotizado: diferencial decimal (por magnitud)
+2026-12-15,Nvidia,5,25.0,5,1,135.0,132.5,138.6,133.5,"pago → modelo (nominal topado, 5 M)"
+2026-12-15,Oracle,27,112.3,15,1,378.4,371.3,383.5,375.0,"pago → modelo (nominal topado, 5 M)"
