@@ -1,0 +1,26 @@
+{
+  "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv": {
+    "sha256": "435fca1f034d9a254c07182eb0a5973274249ad6eca4107a6efe49891d31c60f",
+    "bytes": 4650672,
+    "etag": "\"c89fdf08189dd1:0\"",
+    "last_modified": "Fri, 11 Dec 2026 15:05:04 GMT",
+    "descargado_utc": "2026-12-18T01:32:42Z",
+    "procesado": true
+  },
+  "https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/Holston_Laubach_Williams_current_estimates.xlsx": {
+    "sha256": "10bbbcfd2d2462e65bb9c221aa6212ac15a68fddba3b89d8857938d808f95ace",
+    "bytes": 179230,
+    "etag": null,
+    "last_modified": null,
+    "descargado_utc": "2026-12-18T01:32:44Z",
+    "procesado": true
+  },
+  "https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/Laubach_Williams_current_estimates.xlsx": {
+    "sha256": "8805e0fe70dd2701ac92eecda8c632457754ffffa5a6d66728be56917092841a",
+    "bytes": 138029,
+    "etag": null,
+    "last_modified": null,
+    "descargado_utc": "2026-12-18T01:32:47Z",
+    "procesado": true
+  }
+}

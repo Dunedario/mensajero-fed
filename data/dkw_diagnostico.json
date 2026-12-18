@@ -1,0 +1,225 @@
+{
+  "actualizado_utc": "2026-12-18T01:32:42Z",
+  "bytes": 4650672,
+  "sha256": "435fca1f034d9a254c07182eb0a5973274249ad6eca4107a6efe49891d31c60f",
+  "lineas_previas": [
+    "Components of 5- and 10-year nominal yields and inflation compensation and 5-to-10-year nominal forward rate and forward inflation compensation.",
+    "Source: ",
+    "D'Amico, Kim, and Wei (2018), \"Tips from TIPS: The Informational Content of Treasury Inflation-Protected Security Prices,\" ",
+    "updated by Kim, Walsh, and Wei (2019), FEDS notes, \"Tips from TIPS: Update and Discussions.\"",
+    "The latest data can be downloaded from :",
+    "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
+    "Notes: ",
+    "Data are updated monthly; all rates are in percentage points.",
+    "This release is based on a model re-estimation using data through November 12, 2025.  Other changes relative to the Kim, Walsh, and Wei (2019) FEDS note include using 1-year survey inflation forecasts from Blue Chip Financial Forecasts (monthly) instead of 1-year survey inflation forecasts from Survey of Professional Forecasters (quarterly) and adding 15- and 20-year nominal and TIPS yields to the estimation.",
+    "This is not an official Federal Reserve statistical release. Because this is a staff research product and not an official statistical release, it is subject to delay, revision, or methodological changes without advance notice."
+  ],
+  "cabecera": [
+    "date",
+    "exp.real.short.rate.5",
+    "exp.inflation.5",
+    "real.term.prem.5",
+    "inflation.risk.prem.5",
+    "tips.liq.prem.5",
+    "nominal.yield.raw.5",
+    "nominal.yield.fitted.5",
+    "ic.raw.5",
+    "ic.fitted.5",
+    "exp.real.short.rate.10",
+    "exp.inflation.10",
+    "real.term.prem.10",
+    "inflation.risk.prem.10",
+    "tips.liq.prem.10",
+    "nominal.yield.raw.10",
+    "nominal.yield.fitted.10",
+    "ic.raw.10",
+    "ic.fitted.10",
+    "exp.real.short.rate.5f5",
+    "exp.inflation.5f5",
+    "real.term.prem.5f5",
+    "inflation.risk.prem.5f5",
+    "tips.liq.prem.5f5",
+    "nominal.yield.raw.5f5",
+    "nominal.yield.fitted.5f5",
+    "ic.raw.5f5",
+    "ic.fitted.5f5"
+  ],
+  "columnas_numericas": [
+    "exp.real.short.rate.5",
+    "exp.inflation.5",
+    "real.term.prem.5",
+    "inflation.risk.prem.5",
+    "tips.liq.prem.5",
+    "nominal.yield.raw.5",
+    "nominal.yield.fitted.5",
+    "ic.raw.5",
+    "ic.fitted.5",
+    "exp.real.short.rate.10",
+    "exp.inflation.10",
+    "real.term.prem.10",
+    "inflation.risk.prem.10",
+    "tips.liq.prem.10",
+    "nominal.yield.raw.10",
+    "nominal.yield.fitted.10",
+    "ic.raw.10",
+    "ic.fitted.10",
+    "exp.real.short.rate.5f5",
+    "exp.inflation.5f5",
+    "real.term.prem.5f5",
+    "inflation.risk.prem.5f5",
+    "tips.liq.prem.5f5",
+    "nominal.yield.raw.5f5",
+    "nominal.yield.fitted.5f5",
+    "ic.raw.5f5",
+    "ic.fitted.5f5"
+  ],
+  "lectura_de_columnas": {
+    "exp.real.short.rate.5": {
+      "horizonte": "5",
+      "componente": null
+    },
+    "exp.inflation.5": {
+      "horizonte": "5",
+      "componente": null
+    },
+    "real.term.prem.5": {
+      "horizonte": "5",
+      "componente": null
+    },
+    "inflation.risk.prem.5": {
+      "horizonte": "5",
+      "componente": null
+    },
+    "tips.liq.prem.5": {
+      "horizonte": "5",
+      "componente": "prima_liquidez_tips"
+    },
+    "nominal.yield.raw.5": {
+      "horizonte": "5",
+      "componente": "rendimiento_nominal"
+    },
+    "nominal.yield.fitted.5": {
+      "horizonte": "5",
+      "componente": "rendimiento_nominal"
+    },
+    "ic.raw.5": {
+      "horizonte": "5",
+      "componente": "compensacion_inflacion"
+    },
+    "ic.fitted.5": {
+      "horizonte": "5",
+      "componente": "compensacion_inflacion"
+    },
+    "exp.real.short.rate.10": {
+      "horizonte": "10",
+      "componente": null
+    },
+    "exp.inflation.10": {
+      "horizonte": "10",
+      "componente": null
+    },
+    "real.term.prem.10": {
+      "horizonte": "10",
+      "componente": null
+    },
+    "inflation.risk.prem.10": {
+      "horizonte": "10",
+      "componente": null
+    },
+    "tips.liq.prem.10": {
+      "horizonte": "10",
+      "componente": "prima_liquidez_tips"
+    },
+    "nominal.yield.raw.10": {
+      "horizonte": "10",
+      "componente": "rendimiento_nominal"
+    },
+    "nominal.yield.fitted.10": {
+      "horizonte": "10",
+      "componente": "rendimiento_nominal"
+    },
+    "ic.raw.10": {
+      "horizonte": "10",
+      "componente": "compensacion_inflacion"
+    },
+    "ic.fitted.10": {
+      "horizonte": "10",
+      "componente": "compensacion_inflacion"
+    },
+    "exp.real.short.rate.5f5": {
+      "horizonte": "5a10",
+      "componente": null
+    },
+    "exp.inflation.5f5": {
+      "horizonte": "5a10",
+      "componente": null
+    },
+    "real.term.prem.5f5": {
+      "horizonte": "5a10",
+      "componente": null
+    },
+    "inflation.risk.prem.5f5": {
+      "horizonte": "5a10",
+      "componente": null
+    },
+    "tips.liq.prem.5f5": {
+      "horizonte": "5a10",
+      "componente": "prima_liquidez_tips"
+    },
+    "nominal.yield.raw.5f5": {
+      "horizonte": "5a10",
+      "componente": "rendimiento_nominal"
+    },
+    "nominal.yield.fitted.5f5": {
+      "horizonte": "5a10",
+      "componente": "rendimiento_nominal"
+    },
+    "ic.raw.5f5": {
+      "horizonte": "5a10",
+      "componente": "compensacion_inflacion"
+    },
+    "ic.fitted.5f5": {
+      "horizonte": "5a10",
+      "componente": "compensacion_inflacion"
+    }
+  },
+  "mediana_absoluta_ultimo_ano": {
+    "exp.real.short.rate.5": 0.9925,
+    "exp.inflation.5": 2.7125,
+    "real.term.prem.5": 0.4411,
+    "inflation.risk.prem.5": 0.05,
+    "tips.liq.prem.5": 0.4527,
+    "nominal.yield.raw.5": 4.1977,
+    "nominal.yield.fitted.5": 4.2045,
+    "ic.raw.5": 2.3865,
+    "ic.fitted.5": 2.332,
+    "exp.real.short.rate.10": 1.0396,
+    "exp.inflation.10": 2.7406,
+    "real.term.prem.10": 0.7036,
+    "inflation.risk.prem.10": 0.0922,
+    "tips.liq.prem.10": 0.3824,
+    "nominal.yield.raw.10": 4.5527,
+    "nominal.yield.fitted.10": 4.571,
+    "ic.raw.10": 2.3446,
+    "ic.fitted.10": 2.4716,
+    "exp.real.short.rate.5f5": 1.0871,
+    "exp.inflation.5f5": 2.7701,
+    "real.term.prem.5f5": 0.9777,
+    "inflation.risk.prem.5f5": 0.1416,
+    "tips.liq.prem.5f5": 0.3025,
+    "nominal.yield.raw.5f5": 4.931,
+    "nominal.yield.fitted.5f5": 4.9733,
+    "ic.raw.5f5": 2.3012,
+    "ic.fitted.5f5": 2.6193
+  },
+  "primeras_filas": [
+    "1983-01-03,3.7092000246048,4.30189990997314,1.90209996700287,0.262600421905518,NA,10.2174,10.1758003234863,NA,NA,3.51239991188049,4.06780004501343,2.42079997062683,0.443899631500244,NA,10.4219,10.444899559021,NA,NA,3.31559979915619,3.83370018005371,2.93949997425079,0.625198841094971,NA,10.6264,10.7139987945557,NA,NA",
+    "1983-01-04,3.72089982032776,4.3157000541687,1.91910004615784,0.26609992980957,NA,10.2676,10.2217998504639,NA,NA,3.52810025215149,4.07950019836426,2.43969988822937,0.448299407958984,NA,10.4746,10.4955997467041,NA,NA,3.33530068397522,3.84330034255981,2.9602997303009,0.630498886108398,NA,10.6816,10.7693996429443,NA,NA",
+    "1983-01-05,3.71289992332458,4.31139993667603,1.91659998893738,0.266400337219238,NA,10.2495,10.2073001861572,NA,NA,3.52060008049011,4.07560014724731,2.43519997596741,0.4475998878479,NA,10.4539,10.4790000915527,NA,NA,3.32830023765564,3.8398003578186,2.95379996299744,0.628799438476562,NA,10.6583,10.7506999969482,NA,NA"
+  ],
+  "ultimas_filas": [
+    "2026-11-26,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA",
+    "2026-11-27,1.3206000328064,2.8289999961853,0.513800024986267,0.0565000772476196,0.80129998922348,4.7228,4.71990013122559,2.14490006713867,2.08420008420944,1.27999997138977,2.83209991455078,0.782999992370605,0.103800058364868,0.653400003910065,4.9847,4.99889993667603,2.1433000919342,2.28249996900558,1.23939990997314,2.83519983291626,1.05219995975494,0.151100039482117,0.505500018596649,5.2466,5.27789974212646,2.14170011672974,2.48079985380173",
+    "2026-11-30,1.32859998941422,2.82699990272522,0.512600004673004,0.0577002763748169,0.797100007534027,4.73,4.72590017318726,2.14950011253357,2.08760017156601,1.28099989891052,2.82909989356995,0.776700019836426,0.10230016708374,0.652700006961823,4.9667,4.98909997940063,2.1351000492096,2.27870005369186,1.23339980840683,2.83119988441467,1.04080003499985,0.146900057792664,0.508300006389618,5.2034,5.25229978561401,2.12069998588562,2.46979993581772"
+  ]
+}

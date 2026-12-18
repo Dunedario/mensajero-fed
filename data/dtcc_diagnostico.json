@@ -1,99 +1,105 @@
 {
-  "ejecucion_utc": "2026-12-17T07:14:59Z",
+  "ejecucion_utc": "2026-12-18T01:32:37Z",
   "muestras_del_informe": [
     {
-      "Dissemination Identifier": "6929498723000000101",
-      "Action type": "NEWT",
+      "Dissemination Identifier": "6947397368000000101",
+      "Original Dissemination Identifier": "6892322451000000201",
+      "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T08:28:05Z",
-      "Amendment indicator": "FALSE",
+      "Event timestamp": "2026-12-16T23:57:59Z",
+      "Amendment indicator": "TRUE",
       "Asset Class": "CR",
-      "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T08:28:05Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2031-12-20",
-      "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "3,000,000",
-      "Notional currency-Leg 1": "EUR",
-      "Fixed rate-Leg 1": "0.05",
-      "Post-priced swap indicator": "false",
-      "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "342365.00000",
-      "Fixed rate payment frequency period-Leg 1": "MNTH",
-      "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Other payment type": "UFRO",
-      "Other payment currency": "EUR",
-      "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "FJ75BP",
-      "Underlier ID source-Leg 1": "REDID",
-      "Underlying Asset Name": "FORVIA",
-      "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZ6BGS0TGQJX",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "SHORT TERM NOTES EUR 2.3750 REGS/CALL/PRRED"
-    },
-    {
-      "Dissemination Identifier": "6929715432000000101",
-      "Action type": "NEWT",
-      "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T08:35:58Z",
-      "Asset Class": "CR",
-      "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T08:35:57Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2031-12-20",
+      "Cleared": "N",
+      "Execution Timestamp": "2026-12-14T18:43:26Z",
+      "Effective Date": "2026-09-21",
+      "Expiration Date": "2027-12-20",
       "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "BILT",
+      "Platform identifier": "XOFF",
       "Notional amount-Leg 1": "5,000,000+",
       "Notional currency-Leg 1": "USD",
       "Fixed rate-Leg 1": "0.01",
       "Post-priced swap indicator": "false",
+      "Spread notation-Leg 1": "3",
       "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "156368.63766",
       "Fixed rate payment frequency period-Leg 1": "MNTH",
+      "Floating rate payment frequency period-Leg 1": "MNTH",
       "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Other payment type": "UFRO",
-      "Other payment currency": "USD",
+      "Floating rate payment frequency period multiplier-Leg 1": "3",
+      "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US712219AG90;7I343AAE7",
-      "Underlier ID source-Leg 1": "ISIN;REDID",
+      "Underlier ID-Leg 1": "549300CAZKPF4HKMPX17",
+      "Underlier ID source-Leg 1": "LEI",
       "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZLG5J9T46KT",
-      "UPI FISN": "NA/CDS Sov SN Sr",
-      "UPI Underlier Name": "BD DTD 10/28/1997"
+      "Unique Product Identifier": "QZZQVCGGM5HF",
+      "UPI FISN": "NA/CDS Corp SN Jr",
+      "UPI Underlier Name": "PETROLEOS MEXICANOS EPE"
     },
     {
-      "Dissemination Identifier": "6923260894000000501",
-      "Original Dissemination Identifier": "1595428100",
+      "Dissemination Identifier": "6947399911000000101",
+      "Original Dissemination Identifier": "6911977157000000201",
+      "Action type": "CORR",
+      "Event timestamp": "2026-12-16T23:58:28Z",
+      "Amendment indicator": "FALSE",
+      "Asset Class": "CR",
+      "Cleared": "N",
+      "Execution Timestamp": "2026-12-14T19:14:58Z",
+      "Effective Date": "2026-09-21",
+      "Expiration Date": "2028-12-20",
+      "Non-standardized term indicator": "FALSE",
+      "Platform identifier": "XOFF",
+      "Notional amount-Leg 1": "5,000,000+",
+      "Notional currency-Leg 1": "USD",
+      "Fixed rate-Leg 1": "0.01",
+      "Post-priced swap indicator": "false",
+      "Spread notation-Leg 1": "3",
+      "Fixed rate day count convention-leg 1": "A004",
+      "Fixed rate payment frequency period-Leg 1": "MNTH",
+      "Floating rate payment frequency period-Leg 1": "MNTH",
+      "Fixed rate payment frequency period multiplier-Leg 1": "3",
+      "Floating rate payment frequency period multiplier-Leg 1": "3",
+      "Settlement currency-Leg 1": "USD",
+      "Custom basket indicator": "false",
+      "Underlier ID-Leg 1": "549300CAZKPF4HKMPX17",
+      "Underlier ID source-Leg 1": "LEI",
+      "Package indicator": "FALSE",
+      "Unique Product Identifier": "QZZQVCGGM5HF",
+      "UPI FISN": "NA/CDS Corp SN Jr",
+      "UPI Underlier Name": "PETROLEOS MEXICANOS EPE"
+    },
+    {
+      "Dissemination Identifier": "6947635439000000201",
+      "Original Dissemination Identifier": "4067880013000000201",
       "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T01:09:26Z",
+      "Event timestamp": "2026-12-17T00:23:28Z",
       "Amendment indicator": "TRUE",
       "Asset Class": "CR",
       "Cleared": "N",
-      "Execution Timestamp": "2025-07-03T19:21:03Z",
-      "Effective Date": "2023-08-14",
-      "Expiration Date": "2027-03-02",
+      "Execution Timestamp": "2026-07-07T21:28:12Z",
+      "Effective Date": "2026-11-20",
+      "Expiration Date": "2033-06-25",
       "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "XXXX",
-      "Notional amount-Leg 1": "2,000,000",
-      "Notional amount-Leg 2": "2,000,000",
+      "Platform identifier": "XOFF",
+      "Notional amount-Leg 1": "5,000,000+",
       "Notional currency-Leg 1": "USD",
-      "Notional currency-Leg 2": "USD",
-      "Spread-Leg 1": "0",
+      "Spread-Leg 1": "0.011",
       "Post-priced swap indicator": "false",
       "Spread notation-Leg 1": "3",
+      "Floating rate day count convention-leg 1": "A004",
+      "Floating rate payment frequency period-Leg 1": "MNTH",
+      "Floating rate payment frequency period multiplier-Leg 1": "1",
       "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "34966LAD6",
+      "Underlier ID-Leg 1": "43110HAF6",
       "Underlier ID source-Leg 1": "CUSIP",
+      "Underlying Asset Name": "Highline Warren/Highline Aftermarket 2/25 TL_320822",
       "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZTKB48FX7D0",
-      "UPI FISN": "NA/Ot Ot Oth"
+      "Unique Product Identifier": "QZ7DJ6TKR76N",
+      "UPI FISN": "NA/Cr Sw Oth Oth Corp Cs"
     }
   ],
-  "filas_con_algun_isin": 2951,
-  "ultimo_fichero": "SEC_CUMULATIVE_CREDITS_2026_12_16.csv",
+  "filas_con_algun_isin": 1042,
+  "ultimo_fichero": "SEC_CUMULATIVE_CREDITS_2026_12_17.csv",
   "cabecera": [
     "Dissemination Identifier",
     "Original Dissemination Identifier",
@@ -206,7 +212,7 @@
     "UPI FISN",
     "UPI Underlier Name"
   ],
-  "filas_leidas": 3862,
+  "filas_leidas": 2203,
   "mapa_de_columnas": {
     "ejecucion": "Execution Timestamp",
     "accion": "Action type",
@@ -231,620 +237,596 @@
     "Asset Class": [
       [
         "CR",
-        3862
+        2203
       ]
     ],
     "Underlier ID-Leg 1": [
       [
-        "XSSNRREFOBL0",
-        77
-      ],
-      [
-        "6FHABIAB5",
-        37
-      ],
-      [
-        "US11132VAY56",
-        29
-      ],
-      [
         "549300CAZKPF4HKMPX17",
+        217
+      ],
+      [
+        "XSSNRREFOBL0",
+        54
+      ],
+      [
+        "XS2937307929",
+        30
+      ],
+      [
+        "XS2486825669",
         27
       ],
       [
-        "US74277YAB20",
+        "US706451BG56",
         19
       ],
       [
-        "XA68371YAP80",
-        19
-      ],
-      [
-        "US17276YAJ55",
-        19
-      ],
-      [
-        "24780DAJ6",
-        16
-      ],
-      [
-        "US78466DBJ28",
-        16
-      ],
-      [
-        "US38349FAC05",
+        "US91087BAM28",
         14
       ],
       [
-        "XAL2465BAW62",
+        "5H865CSN1",
         14
       ],
       [
-        "US98919XAH44",
+        "NVA645",
+        14
+      ],
+      [
+        "789AAEAE3",
         13
-      ],
-      [
-        "US68389XBN49",
-        13
-      ],
-      [
-        "US75025KAM09",
-        13
-      ],
-      [
-        "US01309QAD07",
-        13
-      ],
-      [
-        "US44966KAB17",
-        12
-      ],
-      [
-        "43110HAF6",
-        12
-      ],
-      [
-        "PP7D7EAM7",
-        12
-      ],
-      [
-        "XAL9635LAG94",
-        12
-      ],
-      [
-        "9C4569",
-        12
       ],
       [
         "US040114HX11",
+        13
+      ],
+      [
+        "LX300577",
+        13
+      ],
+      [
+        "XS2332552541",
         12
       ],
       [
-        "4CECCQSN1",
+        "5H865C",
         12
       ],
       [
-        "FR0014006ND8",
-        12
+        "19DDHI",
+        11
       ],
       [
-        "US02351XAB47",
-        12
+        "38BD8LSN1",
+        11
       ],
       [
-        "3I68EEAB5",
-        12
+        "USU63768AB83",
+        10
+      ],
+      [
+        "US195325DZ51",
+        10
+      ],
+      [
+        "GH8ABUAA5",
+        9
+      ],
+      [
+        "0C205PSN1",
+        9
+      ],
+      [
+        "US07556QBT13",
+        9
+      ],
+      [
+        "US00130HCG83",
+        9
+      ],
+      [
+        "US465410BY32",
+        8
+      ],
+      [
+        "254900STKLK2DBJJZ530",
+        8
+      ],
+      [
+        "04206KAB5",
+        7
+      ],
+      [
+        "UZEAAGSN1",
+        7
       ]
     ],
     "Underlier ID source-Leg 1": [
       [
         "ISIN",
-        2261
-      ],
-      [
-        "CUSIP",
-        672
+        739
       ],
       [
         "REDID",
-        611
+        607
       ],
       [
-        "ISIN;REDID",
-        71
+        "CUSIP",
+        383
       ],
       [
         "LEI",
-        35
+        242
       ],
       [
         "SingleOther",
-        34
+        48
+      ],
+      [
+        "ISIN;REDID",
+        33
       ],
       [
         "INDEX;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther;Si",
-        13
+        11
       ],
       [
         "Bloomberg",
-        10
-      ],
-      [
-        "BASKET",
-        8
-      ],
-      [
-        "INDEX;CUSIP",
         3
       ],
       [
-        "BLOOMBERG",
+        "INDEX;SingleOther;SingleOther;SingleOther;SingleOther",
         2
       ],
       [
-        "INDEX;Basket",
+        "BASKET",
         2
       ],
       [
-        "ISIN;ISIN;ISIN;ISIN",
+        "ISIN;ISIN;ISIN;ISIN;ISIN",
         1
-      ],
-      [
-        "INDEX;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther",
-        1
-      ],
-      [
-        "INDEX;SingleOther;SingleOther",
-        1
-      ],
-      [
-        "INDEX;CUSIP;CUSIP;CUSIP",
-        1
-      ]
-    ],
-    "Underlying Asset Name": [
-      [
-        "REPUBLIC OF PANAMA",
-        39
-      ],
-      [
-        "STELLANTIS N.V.",
-        35
-      ],
-      [
-        "ARGENTINE REPUBLIC",
-        12
-      ],
-      [
-        "FR0014006ND8",
-        11
-      ],
-      [
-        "FRENCH REPUBLIC",
-        11
-      ],
-      [
-        "KB HOME",
-        10
-      ],
-      [
-        "Freeport-McMoRan Inc.",
-        10
-      ],
-      [
-        "Federative Republic of Brazil",
-        10
-      ],
-      [
-        "US01309QAD07",
-        10
-      ],
-      [
-        "ORACLE CORPORATION",
-        10
-      ],
-      [
-        "Stellantis N.V.",
-        9
-      ],
-      [
-        "Argentine Republic",
-        8
-      ],
-      [
-        "EG TREASURY BILL/VAR20270615GTD",
-        8
-      ],
-      [
-        "Egypt Treasury Bills",
-        8
-      ],
-      [
-        "ALPHABET INC.",
-        7
-      ],
-      [
-        "NVIDIA Corporation",
-        7
-      ],
-      [
-        "Walgreens Boots Alliance;Inc.",
-        7
-      ],
-      [
-        "VOLKSWAGEN AKTIENGESELLSCHAFT",
-        7
-      ],
-      [
-        "United Mexican States",
-        7
-      ],
-      [
-        "Republic of Colombia",
-        7
-      ],
-      [
-        "Guggenheim Partners 11/24 TLB_318245",
-        7
-      ],
-      [
-        "US07556QBT13",
-        6
-      ],
-      [
-        "RADIATE HOLDCO 1L (6-FLFO TERM LOANS",
-        6
-      ],
-      [
-        "Cleveland-Cliffs Inc.",
-        6
-      ],
-      [
-        "JP367240BP19",
-        6
       ]
     ],
     "Unique Product Identifier": [
       [
-        "QZTKB48FX7D0",
-        505
-      ],
-      [
         "QZ7DJ6TKR76N",
-        393
-      ],
-      [
-        "QZ68RP655BL3",
-        40
-      ],
-      [
-        "QZRR0D5S3SHF",
-        30
+        399
       ],
       [
         "QZZQVCGGM5HF",
-        29
+        236
       ],
       [
-        "QZC3KTGMC3S1",
-        29
+        "QZQWL8QTK7LV",
+        39
       ],
       [
-        "QZLLP4DLLL6B",
+        "QZTKB48FX7D0",
+        31
+      ],
+      [
+        "QZ23QFDWHXCJ",
         27
       ],
       [
-        "QZLDJXXCP5RJ",
-        25
+        "QZ9223GLRKRF",
+        22
       ],
       [
-        "QZ9GRS9GB6M2",
-        19
-      ],
-      [
-        "QZQHRSQ5JRK4",
-        19
-      ],
-      [
-        "QZF4LWTFPQZC",
-        19
+        "QZRR0D5S3SHF",
+        21
       ],
       [
         "QZLLPC7HGHG0",
+        20
+      ],
+      [
+        "QZRRLXTZJHTT",
+        20
+      ],
+      [
+        "QZLLP4DLLL6B",
+        19
+      ],
+      [
+        "QZV5PBG9J27Q",
+        19
+      ],
+      [
+        "QZLDJXXCP5RJ",
         17
       ],
       [
-        "QZR78QW7DZQJ",
-        16
-      ],
-      [
-        "QZ1GXNC7HSJ2",
-        15
+        "QZDN99PRQFRT",
+        17
       ],
       [
         "QZR7K6PS6GKM",
-        15
+        16
       ],
       [
-        "QZSN715VCZNF",
-        15
-      ],
-      [
-        "QZGD06P9FNWX",
+        "QZWRFZJK4BVQ",
         14
       ],
       [
-        "QZDN99PRQFRT",
-        14
-      ],
-      [
-        "QZTT3CX7GNN1",
-        14
-      ],
-      [
-        "QZ26DQT7F35T",
+        "QZCSQJJPWT6M",
         13
       ],
       [
-        "QZ0P4L0NGW4W",
-        13
-      ],
-      [
-        "QZ31T2MJ9058",
+        "QZ8N9VZSX4VT",
         12
       ],
       [
-        "QZB8PNJ1BZZ4",
+        "QZLFRCLDRTRH",
         12
       ],
       [
-        "QZ85T96924W2",
-        12
+        "QZZ0KLWHMTFD",
+        11
       ],
       [
-        "QZR5BJJT01TT",
-        12
+        "QZ9TP4BJLFFX",
+        10
+      ],
+      [
+        "QZ18G5ZN6GQ2",
+        10
+      ],
+      [
+        "QZF4LWTFPQZC",
+        9
+      ],
+      [
+        "QZM76HGHB1SW",
+        9
+      ],
+      [
+        "QZ17PQ7RBBM4",
+        9
+      ],
+      [
+        "QZRCTMLN0P9X",
+        9
       ]
     ],
     "UPI FISN": [
       [
-        "NA/CDS Corp SN",
-        1349
-      ],
-      [
         "NA/CDS Corp SN Sr",
-        1276
-      ],
-      [
-        "NA/Ot Ot Oth",
-        505
+        1046
       ],
       [
         "NA/Cr Sw Oth Oth Corp Cs",
-        393
-      ],
-      [
-        "NA/CDS Sov SN Sr",
-        207
-      ],
-      [
-        "NA/CDS Corp Basket",
-        35
+        399
       ],
       [
         "NA/CDS Corp SN Jr",
-        29
+        236
+      ],
+      [
+        "NA/CDS Corp SN",
+        175
+      ],
+      [
+        "NA/CDS Sov SN Sr",
+        170
+      ],
+      [
+        "NA/Ot Ot Oth",
+        31
       ],
       [
         "NA/CDS Corp SN Sub",
+        23
+      ],
+      [
+        "NA/Cr Sw SN CDS Corp Ph",
+        22
+      ],
+      [
+        "NA/CDS Corp Basket",
+        21
+      ],
+      [
+        "NA/Cr Sw Oth TRtn Corp Cs",
         19
       ],
       [
-        "NA/Cr Sw SN TRtn Corp Cs",
-        10
-      ],
-      [
         "CR SWP/SN TRTN CORP CASH",
+        18
+      ],
+      [
+        "NA/CDS Sov SN Jr",
+        11
+      ],
+      [
+        "CR SWP/SN CDS CORP PHYS",
         10
       ],
       [
-        "NA/CDS Corp Oth Mz",
-        4
-      ],
-      [
-        "CR SWP/SN CDS CORP AUCT",
-        4
+        "NA/Cr Sw Oth TRtn Corp Ph",
+        7
       ],
       [
         "NA/CDS Corp Oth",
-        4
+        6
       ],
       [
         "NA/CDS Corp Oth Sr",
         3
       ],
       [
-        "NA/CDS Sov SN Jr",
-        3
+        "CR SWP/OTHR TRTN CORP CASH",
+        2
+      ],
+      [
+        "NA/Cr Sw SN CDS Sov Ph",
+        1
+      ],
+      [
+        "CR SWP/SN CDS CORP AUCT",
+        1
+      ],
+      [
+        "NA/Cr Sw SN TRtn Corp Cs",
+        1
       ],
       [
         "NA/Oth Oth Nstd",
-        2
-      ],
-      [
-        "NA/Cr Sw Oth TRtn Corp Cs",
-        2
-      ],
-      [
-        "CR SWP/SN CDS CORP PHYS",
-        2
-      ],
-      [
-        "NA/Cr Sw SN CDS Corp Ph",
-        2
-      ],
-      [
-        "CR SWP/SN OTHR CORP CASH",
-        1
-      ],
-      [
-        "NA/Swaps Oth Nstd",
-        1
-      ],
-      [
-        "CR SWP/SN CDS CORP CASH",
         1
       ]
     ],
     "UPI Underlier Name": [
       [
-        "No name obtainable",
-        1363
+        "PETROLEOS MEXICANOS EPE",
+        236
       ],
       [
         "SR NT",
-        250
+        196
       ],
       [
-        "SR NT 144A",
-        188
+        "No name obtainable",
+        168
       ],
       [
         "NT",
-        170
+        126
       ],
       [
-        "US$ GLOBAL BD",
-        42
+        "SR NT 144A",
+        85
       ],
       [
-        "Basket",
-        39
+        "MEDIUM TERM NOTES EUR 3.3750 S.STLA009",
+        46
       ],
       [
         "GLOBAL BD",
-        34
+        32
       ],
       [
-        "SR SECD NT 144A",
-        31
-      ],
-      [
-        "PETROLEOS MEXICANOS EPE",
-        29
-      ],
-      [
-        "BD",
+        "EUR 4,25 VOLVO CAR AB (REGS/5) 22-2028",
         28
       ],
       [
-        "STELLANTIS N.V.",
+        "Basket",
         27
       ],
       [
         "GLOBAL NT",
-        22
+        25
       ],
       [
-        "MEDIUM TERM NOTES EUR 3.3750 S.STLA009",
-        17
+        "BD",
+        21
+      ],
+      [
+        "STELLANTIS N.V.",
+        19
       ],
       [
         "GTD SR NT",
-        14
+        18
+      ],
+      [
+        "SR SECD NT 144A",
+        15
       ],
       [
         "Egypt Treasury Bill Government of Egypt",
+        15
+      ],
+      [
+        "Republic of the Philippines",
         13
       ],
       [
-        "ALPHABET INC.",
+        "GBP 5,75 BRITISH TELECOM PLC 99-2028",
+        13
+      ],
+      [
+        "SR NT FXD/FLTG",
         12
       ],
       [
-        "BOND",
+        "SR GTD NT 144A",
         12
       ],
       [
-        "ACCOR 2,375PCT21 29112028",
+        "SHORT TERM NOTES EUR 1.6250",
         12
       ],
       [
-        "SR PRIORITY GTD NT 144A",
-        11
+        "GTD SR NT REG S",
+        12
       ],
       [
-        "SR GLOBAL NT",
-        11
+        "BD DTD 10/28/1997",
+        9
       ],
       [
-        "4,25%03-25042019 OAT",
-        11
+        "TRANCHE # SR 00801 VAR DTD 01/23/2024",
+        9
       ],
       [
         "USD 4,75 SAUDI ARABIA (REGS/29) 24-2030",
-        11
+        9
       ],
       [
         "MEDIUM TERM NOTES EUR 0.6250 S.001STLA/CALL",
         9
+      ]
+    ],
+    "Underlying Asset Name": [
+      [
+        "XS2486825669",
+        27
       ],
       [
-        "SR NT CONV",
+        "XS2937307929",
+        27
+      ],
+      [
+        "STELLANTIS N.V.",
+        16
+      ],
+      [
+        "Stellantis N.V.",
+        15
+      ],
+      [
+        "COREWEAVE (11/26) TR-DDTL",
+        13
+      ],
+      [
+        "Marb Bondco PLC",
+        12
+      ],
+      [
+        "BRITISH TELECOMMUNICATIONS LIMITED",
+        11
+      ],
+      [
+        "XS2332552541",
+        11
+      ],
+      [
+        "UNITED MEXICAN STATES",
+        11
+      ],
+      [
+        "Lennar Corp",
+        11
+      ],
+      [
+        "TURKIYE VAKIFLAR BANKASI TAO",
+        10
+      ],
+      [
+        "US040114HX11",
+        9
+      ],
+      [
+        "US00130HCG83",
+        9
+      ],
+      [
+        "United Mexican States",
         8
       ],
       [
-        "SR NT FIXED/FLTG",
+        "META PLATFORMS;INC.",
         8
+      ],
+      [
+        "US07556QBT13",
+        8
+      ],
+      [
+        "Alro Steel 9/26 TLB_335062",
+        7
+      ],
+      [
+        "Cleveland-Cliffs Inc.",
+        7
+      ],
+      [
+        "Argentine Republic",
+        7
+      ],
+      [
+        "Constant Contact T/L (2/21)_286747",
+        7
+      ],
+      [
+        "Meh 7/25 TL_325638",
+        6
+      ],
+      [
+        "Egypt Treasury Bills",
+        6
+      ],
+      [
+        "Paramount Global",
+        6
+      ],
+      [
+        "Wells Fargo & Company",
+        6
+      ],
+      [
+        "REPUBLIC OF ITALY",
+        6
       ]
     ],
     "Maturity date of the underlier": [
       [
         "2031-12-20",
-        418
+        130
       ],
       [
         "2030-12-20",
-        45
+        125
       ],
       [
         "2031-06-20",
         30
       ],
       [
-        "2028-12-20",
-        10
-      ],
-      [
         "2027-12-20",
-        8
-      ],
-      [
-        "2036-12-20",
-        8
-      ],
-      [
-        "2029-12-20",
-        5
-      ],
-      [
-        "2029-06-20",
-        4
+        20
       ],
       [
         "2027-06-20",
-        3
+        11
       ],
       [
-        "2029-08-15",
-        2
+        "2028-12-20",
+        9
       ],
       [
-        "2033-04-29",
-        2
+        "2029-06-20",
+        7
       ],
       [
         "2030-06-20",
+        7
+      ],
+      [
+        "2036-12-20",
+        3
+      ],
+      [
+        "2029-12-20",
+        3
+      ],
+      [
+        "2033-12-20",
+        2
+      ],
+      [
+        "2033-05-13",
         2
       ],
       [
@@ -852,11 +834,11 @@
         2
       ],
       [
-        "2033-12-20",
+        "2031-02-03",
         1
       ],
       [
-        "2033-05-13",
+        "2030-12-31",
         1
       ],
       [
@@ -864,53 +846,107 @@
         1
       ],
       [
-        "2033-06-20",
+        "2031-11-04",
+        1
+      ],
+      [
+        "2031-10-23",
+        1
+      ],
+      [
+        "2028-03-27",
         1
       ]
     ]
   },
   "coincidencias_muestra": [
     {
-      "emisor": "Alphabet",
-      "pista": "nombre",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6945443005000000101",
-      "Original Dissemination Identifier": "6945330083000000101",
-      "Action type": "EROR",
-      "Event timestamp": "2026-12-16T21:11:55Z",
-      "Asset Class": "CR",
-      "Execution Timestamp": "2026-12-16T20:41:52Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2036-12-20",
-      "Fixed rate-Leg 1": "0.01",
-      "Other payment amount": "14677.05000",
-      "Other payment type": "UFRO",
-      "Other payment currency": "USD",
-      "Unique Product Identifier": "QZB8PNJ1BZZ4",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "ALPHABET INC."
-    },
-    {
-      "emisor": "Alphabet",
-      "pista": "nombre",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6945330083000000101",
+      "emisor": "Oracle",
+      "pista": "RED",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6969168829000000101",
       "Action type": "NEWT",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T20:41:52Z",
+      "Event timestamp": "2026-12-17T20:57:51Z",
       "Asset Class": "CR",
       "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T20:41:52Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2036-12-20",
+      "Execution Timestamp": "2026-12-17T20:53:19Z",
+      "Effective Date": "2026-12-18",
+      "Expiration Date": "2028-12-20",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "2,000,000",
+      "Notional amount-Leg 1": "5,000,000+",
       "Notional currency-Leg 1": "USD",
       "Fixed rate-Leg 1": "0.01",
       "Post-priced swap indicator": "false",
       "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "14677.05000",
+      "Other payment amount": "127299.57000",
+      "Fixed rate payment frequency period-Leg 1": "MNTH",
+      "Fixed rate payment frequency period multiplier-Leg 1": "3",
+      "Other payment type": "UFRO",
+      "Other payment currency": "USD",
+      "Custom basket indicator": "false",
+      "Underlier ID-Leg 1": "6EC42LSN1",
+      "Underlier ID source-Leg 1": "REDID",
+      "Package indicator": "FALSE",
+      "Unique Product Identifier": "QZF4LWTFPQZC",
+      "UPI FISN": "NA/CDS Corp SN Sr",
+      "UPI Underlier Name": "NT"
+    },
+    {
+      "emisor": "Meta",
+      "pista": "RED",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6969220975000000101",
+      "Action type": "NEWT",
+      "Event type": "TRAD",
+      "Event timestamp": "2026-12-17T21:08:12Z",
+      "Asset Class": "CR",
+      "Cleared": "I",
+      "Execution Timestamp": "2026-12-17T20:05:11Z",
+      "Effective Date": "2026-12-18",
+      "Expiration Date": "2031-12-20",
+      "Non-standardized term indicator": "FALSE",
+      "Platform identifier": "BILT",
+      "Notional amount-Leg 1": "5,000,000+",
+      "Notional currency-Leg 1": "USD",
+      "Fixed rate-Leg 1": "0.01",
+      "Post-priced swap indicator": "false",
+      "Fixed rate day count convention-leg 1": "A004",
+      "Other payment amount": "11615.53384",
+      "Fixed rate payment frequency period-Leg 1": "MNTH",
+      "Fixed rate payment frequency period multiplier-Leg 1": "3",
+      "Other payment type": "UFRO",
+      "Other payment currency": "USD",
+      "Custom basket indicator": "false",
+      "Underlier ID-Leg 1": "UZEAAGSN1",
+      "Underlier ID source-Leg 1": "REDID",
+      "Package indicator": "FALSE",
+      "Unique Product Identifier": "QZM76HGHB1SW",
+      "UPI FISN": "NA/CDS Corp SN Sr",
+      "UPI Underlier Name": "No name obtainable"
+    },
+    {
+      "emisor": "Amazon",
+      "pista": "nombre",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6968149529000000101",
+      "Action type": "NEWT",
+      "Event type": "TRAD",
+      "Event timestamp": "2026-12-17T19:14:21Z",
+      "Asset Class": "CR",
+      "Cleared": "I",
+      "Execution Timestamp": "2026-12-17T19:14:21Z",
+      "Effective Date": "2026-12-18",
+      "Expiration Date": "2036-12-20",
+      "Non-standardized term indicator": "FALSE",
+      "Platform identifier": "BILT",
+      "Notional amount-Leg 1": "850,000",
+      "Notional currency-Leg 1": "USD",
+      "Fixed rate-Leg 1": "0.01",
+      "Post-priced swap indicator": "false",
+      "Fixed rate day count convention-leg 1": "A004",
+      "Other payment amount": "1122.80000",
       "Fixed rate payment frequency period-Leg 1": "MNTH",
       "Fixed rate payment frequency period multiplier-Leg 1": "3",
       "Other payment type": "UFRO",
@@ -919,151 +955,113 @@
       "Custom basket indicator": "false",
       "Underlier ID-Leg 1": "XSSNRREFOBL0",
       "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "ALPHABET INC.",
+      "Underlying Asset Name": "AMAZON.COM;INC.",
       "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZB8PNJ1BZZ4",
+      "Unique Product Identifier": "QZM8B19BHFFN",
       "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "ALPHABET INC."
-    },
-    {
-      "emisor": "Nvidia",
-      "pista": "ISIN",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6940569365000000101",
-      "Action type": "NEWT",
-      "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T15:38:39Z",
-      "Asset Class": "CR",
-      "Cleared": "N",
-      "Execution Timestamp": "2026-12-16T15:38:39Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2031-12-20",
-      "Maturity date of the underlier": "2031-12-20",
-      "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "5,000,000+",
-      "Notional currency-Leg 1": "USD",
-      "Fixed rate-Leg 1": "0.01",
-      "Post-priced swap indicator": "false",
-      "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "63149.25000",
-      "Fixed rate payment frequency period-Leg 1": "MNTH",
-      "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Other payment type": "UFRO",
-      "Other payment currency": "USD",
-      "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US67066GAN43",
-      "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "US67066GAN43",
-      "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZTT3CX7GNN1",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "NT"
-    },
-    {
-      "emisor": "Microsoft",
-      "pista": "ISIN",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6944397568000000301",
-      "Action type": "NEWT",
-      "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T18:31:13Z",
-      "Asset Class": "CR",
-      "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T18:31:13Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2036-12-20",
-      "Maturity date of the underlier": "2036-12-20",
-      "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "700,000",
-      "Notional currency-Leg 1": "USD",
-      "Fixed rate-Leg 1": "0.01",
-      "Post-priced swap indicator": "false",
-      "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "20759.30000",
-      "Fixed rate payment frequency period-Leg 1": "MNTH",
-      "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Other payment type": "UFRO",
-      "Other payment currency": "USD",
-      "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US594918BC73",
-      "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "US594918BC73",
-      "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZ2FSXVTG1JL",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "NT"
+      "UPI Underlier Name": "AMAZON.COM, INC."
     },
     {
       "emisor": "Oracle",
-      "pista": "ISIN",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6943809303000000101",
+      "pista": "RED",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6968150552000000201",
       "Action type": "NEWT",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T18:00:14Z",
+      "Event timestamp": "2026-12-17T19:17:07Z",
       "Asset Class": "CR",
-      "Cleared": "N",
-      "Execution Timestamp": "2026-12-16T18:00:14Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2033-12-20",
-      "Maturity date of the underlier": "2033-12-20",
+      "Cleared": "I",
+      "Execution Timestamp": "2026-12-17T19:17:07Z",
+      "Effective Date": "2026-12-18",
+      "Expiration Date": "2031-12-20",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "5,000,000+",
+      "Notional amount-Leg 1": "4,000,000",
       "Notional currency-Leg 1": "USD",
       "Fixed rate-Leg 1": "0.01",
       "Post-priced swap indicator": "false",
       "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "758613.17000",
+      "Other payment amount": "403338.90549",
       "Fixed rate payment frequency period-Leg 1": "MNTH",
       "Fixed rate payment frequency period multiplier-Leg 1": "3",
       "Other payment type": "UFRO",
       "Other payment currency": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US68389XBN49",
-      "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "US68389XBN49",
+      "Underlier ID-Leg 1": "6EC42LSN1",
+      "Underlier ID source-Leg 1": "REDID",
       "Package indicator": "FALSE",
       "Unique Product Identifier": "QZF4LWTFPQZC",
       "UPI FISN": "NA/CDS Corp SN Sr",
       "UPI Underlier Name": "NT"
     },
     {
-      "emisor": "Nvidia",
-      "pista": "ISIN",
-      "fecha_informe": "2026-12-16",
-      "Dissemination Identifier": "6940411581000000101",
-      "Action type": "NEWT",
+      "emisor": "Oracle",
+      "pista": "RED",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6968216757000000101",
+      "Original Dissemination Identifier": "6968150552000000201",
+      "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-16T14:49:09Z",
+      "Event timestamp": "2026-12-17T19:26:25Z",
+      "Amendment indicator": "TRUE",
       "Asset Class": "CR",
-      "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T14:49:09Z",
-      "Effective Date": "2026-12-17",
+      "Cleared": "N",
+      "Execution Timestamp": "2026-12-17T19:26:25Z",
+      "Effective Date": "2026-12-18",
       "Expiration Date": "2031-12-20",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "5,000,000+",
+      "Notional amount-Leg 1": "4,000,000",
       "Notional currency-Leg 1": "USD",
       "Fixed rate-Leg 1": "0.01",
       "Post-priced swap indicator": "false",
       "Fixed rate day count convention-leg 1": "A004",
-      "Other payment amount": "65267.32065",
+      "Other payment amount": "403338.90549",
       "Fixed rate payment frequency period-Leg 1": "MNTH",
       "Fixed rate payment frequency period multiplier-Leg 1": "3",
       "Other payment type": "UFRO",
       "Other payment currency": "USD",
       "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US67066GAN43",
-      "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "NVIDIA Corporation",
+      "Underlier ID-Leg 1": "6EC42LSN1",
+      "Underlier ID source-Leg 1": "REDID",
       "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZTT3CX7GNN1",
+      "Unique Product Identifier": "QZF4LWTFPQZC",
       "UPI FISN": "NA/CDS Corp SN Sr",
       "UPI Underlier Name": "NT"
+    },
+    {
+      "emisor": "Amazon",
+      "pista": "RED",
+      "fecha_informe": "2026-12-17",
+      "Dissemination Identifier": "6969239039000000201",
+      "Action type": "NEWT",
+      "Event type": "TRAD",
+      "Event timestamp": "2026-12-17T21:13:10Z",
+      "Asset Class": "CR",
+      "Cleared": "N",
+      "Execution Timestamp": "2026-12-17T21:13:10Z",
+      "Effective Date": "2026-12-17",
+      "Expiration Date": "2036-12-20",
+      "Non-standardized term indicator": "FALSE",
+      "Platform identifier": "BILT",
+      "Notional amount-Leg 1": "3,000,000",
+      "Notional currency-Leg 1": "USD",
+      "Fixed rate-Leg 1": "0.01",
+      "Post-priced swap indicator": "false",
+      "Fixed rate day count convention-leg 1": "A004",
+      "Other payment amount": "21860.06000",
+      "Fixed rate payment frequency period-Leg 1": "MNTH",
+      "Fixed rate payment frequency period multiplier-Leg 1": "3",
+      "Other payment type": "UFRO",
+      "Other payment currency": "USD",
+      "Custom basket indicator": "false",
+      "Underlier ID-Leg 1": "0C5448AB5",
+      "Underlier ID source-Leg 1": "REDID",
+      "Package indicator": "FALSE",
+      "Unique Product Identifier": "QZM8B19BHFFN",
+      "UPI FISN": "NA/CDS Corp SN Sr",
+      "UPI Underlier Name": "AMAZON.COM, INC."
     }
   ]
 }

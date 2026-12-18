@@ -1,0 +1,27 @@
+{
+  "actualizado_utc": "2026-12-18T01:32:47Z",
+  "version": "tipos_reales v1 (18-dic-2026)",
+  "unidades": "puntos porcentuales (tipo real, anual)",
+  "modelos": {
+    "HLW": {
+      "economia": "Estados Unidos",
+      "ultimo_trimestre": "2026Q3",
+      "rstar": 1.0939,
+      "trimestre_anterior": "2026Q2",
+      "rstar_anterior": 1.0762,
+      "rstar_hace_un_ano": 1.1097,
+      "primer_trimestre": "1961Q1",
+      "trimestres": 263
+    },
+    "LW": {
+      "economia": "Estados Unidos",
+      "ultimo_trimestre": "2026Q3",
+      "rstar": 1.5369,
+      "trimestre_anterior": "2026Q2",
+      "rstar_anterior": 1.5875,
+      "rstar_hace_un_ano": 1.5894,
+      "primer_trimestre": "1961Q1",
+      "trimestres": 263
+    }
+  }
+}
