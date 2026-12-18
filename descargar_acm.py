@@ -13,8 +13,8 @@ También en su propio recinto, y con el reloj de toda la ejecución: si la cinta
 tiempo, se acorta o no empieza, y lo deja escrito en data/reales_estado.json.
 
 Desde el 18-dic-2026 cierra la ejecución El Corro del Brent (corro_brent.py): las posiciones de los
-fondos en el crudo (los dos informes semanales de la CFTC), el interés abierto y, de FRED, el Brent,
-el WTI y el OVX. En su propio recinto y con el mismo reloj; lo deja escrito en data/corro_estado.json.
+fondos en el crudo (los dos informes semanales de la CFTC), el interés abierto y los precios del Brent
+y del WTI de la EIA. En su propio recinto y con el mismo reloj; lo deja escrito en data/corro_estado.json.
 """
 import hashlib
 import io
@@ -30,7 +30,7 @@ import pandas as pd
 
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-REVISION = "2026-12-18 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*) y El Corro del Brent"
+REVISION = "2026-12-18 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*) y El Corro del Brent (v1.0.2)"
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
 INICIO = time.monotonic()

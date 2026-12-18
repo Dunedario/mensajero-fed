@@ -85,14 +85,14 @@ El interés abierto (los contratos vivos) se lee junto al precio de la misma sem
 
 - Fuentes:
   - CFTC, informe desagregado, por su API pública: solo futuros, https://publicreporting.cftc.gov/resource/72hh-3qpy.json; futuros y opciones, https://publicreporting.cftc.gov/resource/kh3c-gbw2.json. Espejo de la primera, con la última semana: https://www.cftc.gov/dea/futures/petroleum_sf.htm
-  - FRED (Fed de San Luis): el Brent y el WTI al contado de la EIA (`DCOILBRENTEU` y `DCOILWTICO`) y el OVX, la volatilidad implícita del petróleo (`OVXCLS`). Espejo de los dos precios: https://github.com/datasets/oil-prices
+  - Precios: el Brent y el WTI al contado de la EIA (U.S. Energy Information Administration), tomados del espejo público https://github.com/datasets/oil-prices, que copia cada día los ficheros de la EIA (`RBRTEd.xls` y `RWTCd.xls`).
 - Programa: `corro_brent.py` (lo llama `descargar_acm.py` el último, en su propio recinto y con el reloj de toda la ejecución). Solo usa la biblioteca estándar de Python.
 
 Archivos que produce:
 
 - `data/corro_cot.csv`: una fila por informe y mercado, con el interés abierto, los contratos comprados, vendidos y en diferencial de cada grupo, el neto de los fondos y el número de fondos a cada lado. Mercados: `WTI_NYMEX`, `WTI_ICE` y `BRENT_NYMEX` (solo futuros) y los mismos acabados en `_OPC` (futuros y opciones). La historia arranca en enero de 2025 y crece sola.
-- `data/corro_precios.csv`: Brent y WTI al contado y OVX, por fecha.
-- `data/corro_resumen.json`: la lectura. `manos` (cada mercado y base: neto de los fondos, su cambio en uno y en cuatro informes y su sitio en las últimas 52 semanas), `manos_enteras` (la suma de los tres mercados en cada base y la delta de las opciones, con el interés abierto de opciones), `aforo` (el cambio semanal del interés abierto con el del precio), `miedo` (el OVX y la volatilidad realizada del Brent), `relojes` (el precio de hoy frente al de hace 21, 63, 126 y 252 sesiones) y `tabla_de_pulso` (cada pieza con su dato, su fecha y su vía).
+- `data/corro_precios.csv`: Brent y WTI al contado, por fecha.
+- `data/corro_resumen.json`: la lectura. `manos` (cada mercado y base: neto de los fondos, su cambio en uno y en cuatro informes y su sitio en las últimas 52 semanas), `manos_enteras` (la suma de los tres mercados en cada base y la delta de las opciones, con su reparto entre los grupos —quién la lleva y quién está enfrente— y con el interés abierto de opciones), `aforo` (el cambio semanal del interés abierto con el del precio), `miedo` (la volatilidad realizada del Brent y del WTI: lo que el precio se ha movido de verdad), `brecha_brent_wti` (el Brent al contado menos el WTI al contado), `relojes` (el precio de hoy frente al de hace 21, 63, 126 y 252 sesiones) y `tabla_de_pulso` (cada pieza con su dato, su fecha y su vía).
 - `data/corro_estado.json` y `data/corro_diagnostico.json`: resultado de la ejecución y muestras de cada fuente.
 
 Cómo trabaja: a la CFTC le pide solo los informes posteriores a los que ya tiene (con tres semanas de solape) y solo los campos que usa; si la API de solo futuros falla, lee la última semana en la página de texto. Reconoce los campos por su nombre. Si una fuente rechaza la descarga o responde con algo que no es el fichero, no insiste ni vuelve a ella en la misma ejecución, y las demás siguen.
@@ -101,10 +101,11 @@ Lo que no trae, y por qué:
 
 - El Brent de ICE, que es el mercado mayor. ICE Futures Europe publica su propio informe de posiciones, pero las condiciones de acceso a su web dicen que su contenido no se reproduce sin permiso expreso, y este repositorio es público.
 - Los precios de las opciones (el sesgo entre las de compra y las de venta, y el coste de las muy lejanas). Cboe rechaza el acceso automático a su cadena de opciones, y las condiciones de uso de datos de CME prohíben el acceso con robots, el archivo y la publicación de sus datos.
+- El OVX (la volatilidad implícita del petróleo, un índice de Cboe) ni ningún dato tomado de FRED, la base de datos de la Fed de San Luis. Sus condiciones de uso prohíben guardar o archivar su contenido en otra base de datos y restringen la extracción automática. La versión 1.0.1 llegó a pedirle un fichero una vez (18-dic-2026, 15:12 UTC); no supo leerlo y no se guardó nada suyo. El OVX se lee en sesión, no aquí.
 
-Limitaciones: el informe es semanal y sale con varios días de retraso; solo cuenta lo que pasa por bolsa, no las permutas privadas; la delta de las opciones mezcla opciones de compra compradas con opciones de venta vendidas, porque las dos pesan hacia el mismo lado; los precios son al contado (EIA, con unos tres días de retraso), no los de los futuros; el OVX mide el WTI a través de las opciones de un fondo cotizado; y los cuatro relojes son una estimación sencilla de por dónde andan los seguidores de tendencia, no un dato de mercado.
+Limitaciones: el informe es semanal y sale con varios días de retraso; solo cuenta lo que pasa por bolsa, no las permutas privadas; la delta de las opciones mezcla opciones de compra compradas con opciones de venta vendidas, porque las dos pesan hacia el mismo lado; los precios son al contado (EIA, con unos tres días de retraso), no los de los futuros; el interés abierto de opciones cae cada mes al vencer las opciones y se rehace después, así que su cambio semanal solo se compara con la misma altura del mes; y los cuatro relojes son una estimación sencilla de por dónde andan los seguidores de tendencia, no un dato de mercado.
 
-Fuentes y derechos: U.S. Commodity Futures Trading Commission y U.S. Energy Information Administration, dominio público de Estados Unidos. OVX: © Chicago Board Options Exchange, «CBOE Crude Oil ETF Volatility Index [OVXCLS]», obtenido de FRED, Federal Reserve Bank of St. Louis (serie con derechos de autor y cita obligada).
+Fuentes y derechos: U.S. Commodity Futures Trading Commission y U.S. Energy Information Administration, dominio público de Estados Unidos. Los precios de la EIA se toman del espejo `datasets/oil-prices`, publicado con la licencia Open Data Commons Public Domain Dedication and License (PDDL) 1.0. Regla de la casa: de una fuente no se pide nada sin haber leído antes sus condiciones de uso.
 
 ---
 

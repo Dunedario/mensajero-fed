@@ -15,10 +15,12 @@ Qué trae y por qué:
   precio y aforo que suben juntos es dinero nuevo que compra; precio que sube con aforo que baja,
   vendedores que cierran; precio que baja con aforo que sube, dinero nuevo que vende; y los dos
   bajando, compradores que se van. El aforo de opciones sale también de restar las dos bases.
-- EL PRECIO DEL MIEDO Y LOS CUATRO RELOJES. De FRED (la Fed de San Luis): el Brent y el WTI al
-  contado de la EIA y el OVX, la volatilidad implícita del petróleo que calcula Cboe. Con el Brent
-  se ponen en hora cuatro relojes de tendencia: el precio de hoy frente al de hace 21, 63, 126 y
-  252 sesiones. Es una ESTIMACIÓN de por dónde andan los seguidores de tendencia, no un dato.
+- LOS PRECIOS, EL PRECIO DEL MIEDO Y LOS CUATRO RELOJES. El Brent y el WTI al contado de la EIA (la
+  agencia de energía de EE. UU.), leídos en el espejo público de GitHub datasets/oil-prices, que
+  copia cada día los ficheros de la EIA. Con ellos se calcula la volatilidad realizada (lo que el
+  precio se ha movido de verdad), la diferencia entre el Brent y el WTI, y se ponen en hora cuatro
+  relojes de tendencia: el precio de hoy frente al de hace 21, 63, 126 y 252 sesiones. Los relojes
+  son una ESTIMACIÓN de por dónde andan los seguidores de tendencia, no un dato.
 
 Lo que NO trae, y por qué:
 - El Brent de ICE, el mercado mayor. ICE publica su informe de posiciones, pero las condiciones de
@@ -26,13 +28,19 @@ Lo que NO trae, y por qué:
 - Los precios de las opciones (El Sesgo y La Cola Derecha). Cboe rechaza el acceso automático a su
   cadena de opciones, y las condiciones de CME prohíben el acceso con robots, el archivo y la
   publicación de sus datos.
-El Mensajero no se disfraza, no rodea un rechazo y solo guarda datos de dominio público o con
-permiso de cita.
+- El OVX (la volatilidad implícita del petróleo, un índice de Cboe) ni ningún dato tomado de FRED, la
+  base de datos de la Fed de San Luis. Las condiciones de uso de FRED prohíben guardar o archivar
+  su contenido en otra base de datos y restringen la extracción automática. El OVX se lee en
+  sesión; aquí no se guarda.
+El Mensajero no se disfraza, no rodea un rechazo y solo guarda datos de dominio público. De una
+fuente no se pide nada sin haber leído antes sus condiciones de uso.
 
-Versión 1.0.1 (18-dic-2026). Visto antes de escribirla: un registro completo de cada una de las dos
-API de la CFTC, con sus nombres de campo. El fichero de FRED no se pudo ver desde el taller: el
-programa lo lee con cautela y deja un diagnóstico. La versión 1.0, del mismo día, leía además el
-histórico de ICE; se retiró antes de subirse, al leer sus condiciones.
+Versión 1.0.2 (18-dic-2026). La 1.0.1, del mismo día, pedía además a FRED los dos precios y el OVX.
+En su primera ejecución (15:12 UTC) la CFTC respondió bien en sus dos bases (612 informes) y FRED
+devolvió un archivo comprimido que el programa no supo leer: no se guardó nada suyo y los precios
+llegaron por el espejo. Al ir a arreglarlo se leyeron las condiciones de FRED, y la vía se retiró.
+La 1.0, también del mismo día, leía el histórico de ICE; se retiró antes de subirse, al leer las
+suyas.
 
 Ética, la misma del resto del Mensajero: se identifica con su nombre; espera entre peticiones; pide
 solo lo que le falta; y si un sitio rechaza la descarga (401, 403, 407, 429, 451) o responde con
@@ -46,14 +54,15 @@ Archivos que produce (en data/):
 - corro_cot.csv: una fila por informe y mercado (fecha, abiertos, largos, cortos y diferenciales
   de cada grupo, neto de los fondos y número de fondos a cada lado). Los mercados acabados en
   «_OPC» son la base de futuros con opciones. Es la historia; crece sola.
-- corro_precios.csv: Brent y WTI al contado y OVX, por fecha.
-- corro_resumen.json: la lectura (manos, delta de las opciones, aforo, miedo y relojes) y la
-  tabla de pulso.
+- corro_precios.csv: Brent y WTI al contado, por fecha.
+- corro_resumen.json: la lectura (manos, delta de las opciones y su reparto por grupos, aforo,
+  miedo, diferencia entre el Brent y el WTI y relojes) y la tabla de pulso.
 - corro_estado.json y corro_diagnostico.json: resultado de la ejecución y muestras de cada fuente.
 
-Fuentes y derechos: CFTC y EIA, dominio público de Estados Unidos. OVX: © Chicago Board Options
-Exchange, «CBOE Crude Oil ETF Volatility Index [OVXCLS]», obtenido de FRED, Federal Reserve Bank
-of St. Louis (serie con derechos de autor y cita obligada).
+Fuentes y derechos: U.S. Commodity Futures Trading Commission (CFTC) y U.S. Energy Information
+Administration (EIA), dominio público de Estados Unidos. Los precios de la EIA se toman del espejo
+github.com/datasets/oil-prices, publicado con la licencia Open Data Commons Public Domain
+Dedication and License (PDDL) 1.0.
 """
 import csv
 import hashlib
@@ -72,7 +81,7 @@ from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
 
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-VERSION = "corro_brent v1.0.1 (18-dic-2026)"
+VERSION = "corro_brent v1.0.2 (18-dic-2026)"
 DATA = Path(__file__).resolve().parent / "data"
 
 CFTC_APIS = [  # la API pública de la CFTC, informe desagregado: dirección, sufijo del mercado y base
@@ -80,15 +89,21 @@ CFTC_APIS = [  # la API pública de la CFTC, informe desagregado: dirección, su
     ("https://publicreporting.cftc.gov/resource/kh3c-gbw2.json", "_OPC", "futuros y opciones"),
 ]
 CFTC_PAGINA = "https://www.cftc.gov/dea/futures/petroleum_sf.htm"   # espejo: última semana, solo futuros
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv"
-SERIES_FRED = {"brent": "DCOILBRENTEU", "wti": "DCOILWTICO", "ovx": "OVXCLS"}
-ESPEJO_EIA = {  # las mismas series de la EIA, en un espejo público de GitHub, si FRED no responde
+SERIES_PRECIOS = ("brent", "wti")
+ESPEJO_EIA = {  # el Brent y el WTI al contado de la EIA (dominio público), en su espejo público de GitHub
     "brent": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv",
     "wti": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/wti-daily.csv",
 }
 MERCADOS_CFTC = {"067651": "WTI_NYMEX", "067411": "WTI_ICE", "06765T": "BRENT_NYMEX"}
 NODOS = ["WTI_NYMEX", "WTI_ICE", "BRENT_NYMEX"]   # Las Manos, enteras: los tres mercados de la CFTC
 PRECIO_DE = {"WTI_NYMEX": "wti", "WTI_ICE": "wti", "BRENT_NYMEX": "brent"}
+VIA_PRECIOS = "EIA, por el espejo datasets/oil-prices de GitHub"
+RETRASO_MAXIMO = 10       # días sin precio nuevo a partir de los cuales el espejo se da por parado
+GRUPOS = (("prod", "productores_y_comerciantes"), ("permutas", "intermediarios_de_permutas"),
+          ("fondos", "fondos"), ("otros", "otros_declarantes"))
+SIN_OVX = ("la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión")
+NOTA_AFORO_DE_OPCIONES = ("el aforo de opciones cae cada mes al vencer las opciones y se rehace después: su cambio "
+                          "semanal se compara con la misma altura del mes, no con la semana anterior sin más")
 NOMBRES = {"WTI_NYMEX": "WTI de Nueva York", "WTI_ICE": "WTI de ICE", "BRENT_NYMEX": "Brent financiero de NYMEX"}
 SIN_BRENT_DE_ICE = ("el Brent de ICE, el mercado mayor, no está aquí: ICE no permite reproducir su informe sin "
                     "permiso; su cifra se añade en la lectura citando a la prensa, que lo da con opciones")
@@ -428,7 +443,7 @@ def traer_pagina_cftc(tabla, registro, limite, vetados, diagnostico):
 
 
 # ---------------------------------------------------------------------------------------------
-# Precios: FRED y, de espejo, las series de la EIA en GitHub
+# Precios: el Brent y el WTI al contado de la EIA, en su espejo público de GitHub
 # ---------------------------------------------------------------------------------------------
 def cargar_precios():
     precios = {}
@@ -438,7 +453,7 @@ def cargar_precios():
     with open(ruta, newline="", encoding="utf-8") as entrada:
         for fila in csv.DictReader(entrada):
             if es_fecha(fila.get("fecha")):
-                precios[fila["fecha"]] = {clave: decimal(fila.get(clave)) for clave in SERIES_FRED}
+                precios[fila["fecha"]] = {clave: decimal(fila.get(clave)) for clave in SERIES_PRECIOS}
     return precios
 
 
@@ -447,10 +462,10 @@ def guardar_precios(precios):
     fechas = sorted(f for f, v in precios.items() if any(x is not None for x in v.values()))[-FILAS_PRECIOS:]
     with open(DATA / "corro_precios.csv", "w", newline="", encoding="utf-8") as salida:
         escritor = csv.writer(salida)
-        escritor.writerow(["fecha"] + list(SERIES_FRED))
+        escritor.writerow(["fecha"] + list(SERIES_PRECIOS))
         for fecha in fechas:
             escritor.writerow([fecha] + ["" if precios[fecha].get(c) is None else precios[fecha][c]
-                                         for c in SERIES_FRED])
+                                         for c in SERIES_PRECIOS])
 
 
 def leer_serie_csv(texto, columnas):
@@ -474,41 +489,36 @@ def traer_precios(precios, registro, limite, vetados, diagnostico, hoy):
     desde = (hoy - timedelta(days=3 * 366)).isoformat()
     if precios:  # quince días de solape, por si la EIA corrige
         desde = (date.fromisoformat(max(precios)) - timedelta(days=15)).isoformat()
-    obtenidas, vias, avisos = {clave: {} for clave in SERIES_FRED}, {}, []
-    try:
-        url = FRED + "?" + urlencode({"id": ",".join(SERIES_FRED.values()), "cosd": desde})
-        contenido, info = pedir(url, {}, registro, limite, vetados, False)
-        if contenido is not None:
-            texto = decodificar(contenido)
-            if parece_html(texto):
-                raise NoEsElFichero("FRED respondió con una página web")
-            series, cabecera = leer_serie_csv(texto, SERIES_FRED)
-            diagnostico["fred"] = {"cabecera": cabecera, "valores": {k: len(v) for k, v in series.items()}}
-            for clave, serie in series.items():
-                if serie:
-                    obtenidas[clave], vias[clave] = serie, "FRED"
-        else:
-            avisos.append(f"FRED: HTTP {info.get('http')}")
-    except Exception as e:  # FRED no debe impedir que se pruebe el espejo
-        avisos.append(f"FRED: {type(e).__name__}: {e}")
-    for clave, url in ESPEJO_EIA.items():
-        if obtenidas[clave]:
-            continue
+    obtenidas, vias, avisos, muestras = {clave: {} for clave in SERIES_PRECIOS}, {}, [], {}
+    for numero, (clave, url) in enumerate(ESPEJO_EIA.items()):
         try:
-            time.sleep(PAUSA)
+            if numero:
+                time.sleep(PAUSA)
             contenido, info = pedir(url, {}, registro, limite, vetados, False)
             if contenido is None:
-                avisos.append(f"espejo de {clave}: HTTP {info.get('http')}")
+                avisos.append(f"{clave}: HTTP {info.get('http')}")
                 continue
-            series, _ = leer_serie_csv(decodificar(contenido), {clave: "PRICE"})
-            serie = {f: v for f, v in series[clave].items() if f >= desde}
-            if serie:
-                obtenidas[clave], vias[clave] = serie, "espejo de la EIA en GitHub"
-        except Exception as e:
-            avisos.append(f"espejo de {clave}: {type(e).__name__}: {e}")
+            texto = decodificar(contenido)
+            if parece_html(texto):
+                raise NoEsElFichero("el espejo respondió con una página web")
+            series, cabecera = leer_serie_csv(texto, {clave: "PRICE"})
+            completa = series[clave]
+            muestras[clave] = {"cabecera": cabecera, "valores": len(completa),
+                               "ultima_fecha": max(completa) if completa else None}
+            serie = {f: v for f, v in completa.items() if f >= desde}
+            if not serie:
+                avisos.append(f"{clave}: el fichero del espejo no trae precios desde {desde}")
+                continue
+            obtenidas[clave], vias[clave] = serie, VIA_PRECIOS
+            retraso = (hoy - date.fromisoformat(max(serie))).days
+            if retraso > RETRASO_MAXIMO:
+                avisos.append(f"{clave}: el espejo lleva {retraso} días sin precio nuevo (último, {max(serie)})")
+        except Exception as e:  # un precio no debe impedir el otro
+            avisos.append(f"{clave}: {type(e).__name__}: {e}")
+    diagnostico["precios"] = muestras
     for clave, serie in obtenidas.items():
         for fecha, valor in serie.items():
-            precios.setdefault(fecha, {c: None for c in SERIES_FRED})[clave] = valor
+            precios.setdefault(fecha, {c: None for c in SERIES_PRECIOS})[clave] = valor
     ultimas = {clave: (max(serie) if serie else None) for clave, serie in obtenidas.items()}
     resultado = "OK" if all(obtenidas.values()) else "PARCIAL" if any(obtenidas.values()) else "SIN DATOS"
     return {"resultado": resultado, "vias": vias, "ultimas_fechas": ultimas, "avisos": avisos}
@@ -626,31 +636,64 @@ def sumar_manos(tabla):
         serie = [(d, con_opciones[d]["fondos_neto"] - futuros[d]["fondos_neto"],
                   con_opciones[d]["abiertos"] - futuros[d]["abiertos"]) for d in comunes]
         fecha, delta, aforo = serie[-1]
+        grupos = {}
+        for clave, nombre in GRUPOS:  # quién lleva la delta de las opciones, grupo a grupo
+            lados = [fila.get(clave + lado) for fila in (con_opciones[fecha], futuros[fecha]) for lado in ("_largo", "_corto")]
+            if all(v is not None for v in lados):
+                grupos[nombre] = (lados[0] - lados[1]) - (lados[2] - lados[3])
         deltas[nodo] = {
             "nombre": NOMBRES.get(nodo, nodo), "fecha": fecha, "delta_de_opciones": delta,
             "cambio_1_informe": delta - serie[-2][1] if len(serie) > 1 else None,
             "cambio_4_informes": delta - serie[-5][1] if len(serie) > 4 else None,
             "percentil_52_informes": percentil([v for _, v, _ in serie[-52:]], delta),
+            "delta_por_grupo": grupos or None,
             "aforo_de_opciones": aforo, "cambio_aforo_de_opciones": aforo - serie[-2][2] if len(serie) > 1 else None,
+            "aforo_de_opciones_percentil_52_informes": percentil([a for _, _, a in serie[-52:]], aforo),
         }
     lectura["delta_de_opciones"] = deltas or None
     lectura["delta_de_opciones_nota"] = NOTA_DELTA
+    lectura["aforo_de_opciones_nota"] = NOTA_AFORO_DE_OPCIONES
     return lectura
 
 
+def realizada(serie, sesiones):
+    """Volatilidad realizada, anualizada y en %, con los cambios diarios de las últimas «sesiones»."""
+    if len(serie) <= sesiones or any(v <= 0 for _, v in serie[-sesiones - 1:]):
+        return None
+    cambios = [math.log(serie[i][1] / serie[i - 1][1]) for i in range(len(serie) - sesiones, len(serie))]
+    return redondo(statistics.pstdev(cambios) * math.sqrt(252) * 100, 1)
+
+
 def leer_miedo(precios):
-    ovx, brent = columna(precios, "ovx"), columna(precios, "brent")
+    """El Precio del Miedo, la mitad que se puede guardar: lo que el precio se ha movido de verdad."""
+    brent, wti = columna(precios, "brent"), columna(precios, "wti")
     lectura = {}
-    if ovx:
-        valores = [v for _, v in ovx]
-        lectura.update(ovx=valores[-1], ovx_fecha=ovx[-1][0],
-                       ovx_cambio_5_sesiones=redondo(valores[-1] - valores[-6]) if len(valores) > 5 else None,
-                       ovx_percentil_252=percentil(valores[-252:], valores[-1]))
     if len(brent) > 21:
-        cambios = [math.log(brent[i][1] / brent[i - 1][1]) for i in range(len(brent) - 21, len(brent))]
-        lectura.update(realizada_21_sesiones=redondo(statistics.pstdev(cambios) * math.sqrt(252) * 100, 1),
+        lectura.update(realizada_21_sesiones=realizada(brent, 21), realizada_63_sesiones=realizada(brent, 63),
                        realizada_fecha=brent[-1][0], realizada_sobre="Brent al contado de la EIA")
+    if len(wti) > 21:
+        lectura.update(wti_realizada_21_sesiones=realizada(wti, 21), wti_realizada_63_sesiones=realizada(wti, 63),
+                       wti_realizada_fecha=wti[-1][0])
+    if lectura:
+        lectura["implicita"] = SIN_OVX
     return lectura or None
+
+
+def leer_brecha(precios):
+    """El Brent al contado menos el WTI al contado, por fecha común: lo que vale de más el mismo
+    barril al otro lado del Atlántico."""
+    comunes = [(f, redondo(v["brent"] - v["wti"])) for f, v in sorted(precios.items())
+               if v.get("brent") is not None and v.get("wti") is not None]
+    if len(comunes) < 2:
+        return None
+    valores = [v for _, v in comunes]
+    fecha, ultima = comunes[-1]
+    return {"fecha": fecha, "brent": precios[fecha]["brent"], "wti": precios[fecha]["wti"], "brecha": ultima,
+            "hace_5_sesiones": valores[-6] if len(valores) > 5 else None,
+            "hace_21_sesiones": valores[-22] if len(valores) > 21 else None,
+            "maximo_63_sesiones": max(valores[-63:]), "minimo_63_sesiones": min(valores[-63:]),
+            "percentil_252_sesiones": percentil(valores[-252:], ultima),
+            "nota": "Brent al contado menos WTI al contado (EIA), en dólares por barril, restados por fecha común"}
 
 
 def leer_relojes(precios):
@@ -679,9 +722,12 @@ def leer_relojes(precios):
 
 def tabla_de_pulso(suma, aforo, miedo, relojes):
     filas = []
-    if miedo and miedo.get("ovx") is not None:
-        filas.append({"pieza": "El Precio del Miedo", "dato": f"OVX {miedo['ovx']}", "fecha": miedo["ovx_fecha"],
-                      "via": "FRED (OVXCLS, © Cboe)"})
+    if miedo and miedo.get("realizada_21_sesiones") is not None:
+        larga = miedo.get("realizada_63_sesiones")
+        filas.append({"pieza": "El Precio del Miedo", "fecha": miedo["realizada_fecha"],
+                      "dato": f"volatilidad realizada del Brent al contado: {miedo['realizada_21_sesiones']} % en 21 sesiones"
+                              + ("" if larga is None else f" y {larga} % en 63") + "; " + SIN_OVX,
+                      "via": "cálculo propio con el precio de la EIA"})
     else:
         filas.append({"pieza": "El Precio del Miedo", "dato": None, "fecha": None, "via": "SIN PULSO"})
     for pieza in ("El Sesgo", "La Cola Derecha"):
@@ -707,7 +753,7 @@ def tabla_de_pulso(suma, aforo, miedo, relojes):
     if relojes:
         lados = ", ".join(f"{k}: {v['lado']}" for k, v in relojes["relojes"].items() if v)
         filas.append({"pieza": "Los Autómatas (Los Cuatro Relojes)", "dato": lados, "fecha": relojes["fecha"],
-                      "via": "ESTIMACIÓN propia sobre el Brent al contado (FRED o su espejo)"})
+                      "via": "ESTIMACIÓN propia sobre el Brent al contado de la EIA"})
     else:
         filas.append({"pieza": "Los Autómatas (Los Cuatro Relojes)", "dato": None, "fecha": None, "via": "SIN PULSO"})
     ancla = aforo.get("WTI_NYMEX")
@@ -726,9 +772,10 @@ def resumir(tabla, precios, ejecucion):
     suma = sumar_manos(tabla) if tabla else None
     miedo, relojes = leer_miedo(precios), leer_relojes(precios)
     return {"actualizado_utc": ejecucion, "version": VERSION, "unidades": "contratos de 1.000 barriles; precios en dólares",
-            "manos": manos, "manos_enteras": suma, "aforo": aforo, "miedo": miedo, "relojes": relojes,
+            "manos": manos, "manos_enteras": suma, "aforo": aforo, "miedo": miedo,
+            "brecha_brent_wti": leer_brecha(precios), "relojes": relojes,
             "opciones": {"estado": "SIN PRECIO", "motivo": SIN_OPCIONES},
-            "derechos": "CFTC y EIA: dominio público de EE. UU.; OVX: © Chicago Board Options Exchange, vía FRED",
+            "derechos": "CFTC y EIA: dominio público de EE. UU.; precios de la EIA por el espejo datasets/oil-prices (PDDL 1.0)",
             "tabla_de_pulso": tabla_de_pulso(suma, aforo, miedo, relojes)}
 
 
