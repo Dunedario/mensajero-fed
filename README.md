@@ -75,6 +75,37 @@ Referencias:
 - Holston, K., Laubach, T. y Williams, J. C. (2017), «Measuring the Natural Rate of Interest: International Trends and Determinants», *Journal of International Economics*, 108, S59-S75.
 - Holston, K., Laubach, T. y Williams, J. C. (2023), «Measuring the Natural Rate of Interest after COVID-19», *Federal Reserve Bank of New York Staff Reports*, n.º 1063 (la versión del modelo que publica hoy la Fed de Nueva York).
 
+## 4. El Corro del Brent: quién está dentro del mercado del crudo (desde el 18-dic-2026)
+
+El corro era el círculo de agentes que contrataban a viva voz en el parqué de la bolsa: mirarlo era saber quién estaba dentro y de qué lado. Este módulo hace lo mismo con el petróleo. Cada semana, la CFTC (el regulador de los mercados de futuros de Estados Unidos) publica el informe de posiciones de los operadores (COT, «Commitments of Traders»): cuántos contratos tienen comprados y vendidos los fondos («managed money»), los productores y comerciantes, los bancos de permutas y el resto. El programa lee los tres mercados de crudo de ese informe —el WTI de Nueva York, el WTI de ICE y el Brent financiero de NYMEX— en sus dos versiones: la de solo futuros y la de futuros con opciones.
+
+La resta de las dos versiones es la pieza más fina. La CFTC cuenta cada opción por su delta, es decir, por lo que pesa como si fuera un futuro. Si los fondos salen vendidos en la versión de solo futuros y comprados en la que incluye opciones, es que su apuesta al alza la llevan en opciones y los futuros vendidos son, en buena parte, su cobertura. Esa diferencia, la delta de las opciones, dice cuánta posición en opciones llevan los fondos y hacia qué lado.
+
+El interés abierto (los contratos vivos) se lee junto al precio de la misma semana: precio y contratos que suben a la vez es dinero nuevo que compra; precio que sube con contratos que bajan, vendedores que cierran; precio que baja con contratos que suben, dinero nuevo que vende; y los dos bajando, compradores que se van.
+
+- Fuentes:
+  - CFTC, informe desagregado, por su API pública: solo futuros, https://publicreporting.cftc.gov/resource/72hh-3qpy.json; futuros y opciones, https://publicreporting.cftc.gov/resource/kh3c-gbw2.json. Espejo de la primera, con la última semana: https://www.cftc.gov/dea/futures/petroleum_sf.htm
+  - FRED (Fed de San Luis): el Brent y el WTI al contado de la EIA (`DCOILBRENTEU` y `DCOILWTICO`) y el OVX, la volatilidad implícita del petróleo (`OVXCLS`). Espejo de los dos precios: https://github.com/datasets/oil-prices
+- Programa: `corro_brent.py` (lo llama `descargar_acm.py` el último, en su propio recinto y con el reloj de toda la ejecución). Solo usa la biblioteca estándar de Python.
+
+Archivos que produce:
+
+- `data/corro_cot.csv`: una fila por informe y mercado, con el interés abierto, los contratos comprados, vendidos y en diferencial de cada grupo, el neto de los fondos y el número de fondos a cada lado. Mercados: `WTI_NYMEX`, `WTI_ICE` y `BRENT_NYMEX` (solo futuros) y los mismos acabados en `_OPC` (futuros y opciones). La historia arranca en enero de 2025 y crece sola.
+- `data/corro_precios.csv`: Brent y WTI al contado y OVX, por fecha.
+- `data/corro_resumen.json`: la lectura. `manos` (cada mercado y base: neto de los fondos, su cambio en uno y en cuatro informes y su sitio en las últimas 52 semanas), `manos_enteras` (la suma de los tres mercados en cada base y la delta de las opciones, con el interés abierto de opciones), `aforo` (el cambio semanal del interés abierto con el del precio), `miedo` (el OVX y la volatilidad realizada del Brent), `relojes` (el precio de hoy frente al de hace 21, 63, 126 y 252 sesiones) y `tabla_de_pulso` (cada pieza con su dato, su fecha y su vía).
+- `data/corro_estado.json` y `data/corro_diagnostico.json`: resultado de la ejecución y muestras de cada fuente.
+
+Cómo trabaja: a la CFTC le pide solo los informes posteriores a los que ya tiene (con tres semanas de solape) y solo los campos que usa; si la API de solo futuros falla, lee la última semana en la página de texto. Reconoce los campos por su nombre. Si una fuente rechaza la descarga o responde con algo que no es el fichero, no insiste ni vuelve a ella en la misma ejecución, y las demás siguen.
+
+Lo que no trae, y por qué:
+
+- El Brent de ICE, que es el mercado mayor. ICE Futures Europe publica su propio informe de posiciones, pero las condiciones de acceso a su web dicen que su contenido no se reproduce sin permiso expreso, y este repositorio es público.
+- Los precios de las opciones (el sesgo entre las de compra y las de venta, y el coste de las muy lejanas). Cboe rechaza el acceso automático a su cadena de opciones, y las condiciones de uso de datos de CME prohíben el acceso con robots, el archivo y la publicación de sus datos.
+
+Limitaciones: el informe es semanal y sale con varios días de retraso; solo cuenta lo que pasa por bolsa, no las permutas privadas; la delta de las opciones mezcla opciones de compra compradas con opciones de venta vendidas, porque las dos pesan hacia el mismo lado; los precios son al contado (EIA, con unos tres días de retraso), no los de los futuros; el OVX mide el WTI a través de las opciones de un fondo cotizado; y los cuatro relojes son una estimación sencilla de por dónde andan los seguidores de tendencia, no un dato de mercado.
+
+Fuentes y derechos: U.S. Commodity Futures Trading Commission y U.S. Energy Information Administration, dominio público de Estados Unidos. OVX: © Chicago Board Options Exchange, «CBOE Crude Oil ETF Volatility Index [OVXCLS]», obtenido de FRED, Federal Reserve Bank of St. Louis (serie con derechos de autor y cita obligada).
+
 ---
 
 Solo contiene datos públicos y el programa que los descarga. No contiene datos personales ni de ninguna cartera.

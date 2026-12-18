@@ -11,6 +11,10 @@ Desde el 18-dic-2026, lo último, lee los tipos reales por dentro (tipos_reales.
 descomposición D'Amico-Kim-Wei de la Junta de la Fed y el tipo natural r* de la Fed de Nueva York.
 También en su propio recinto, y con el reloj de toda la ejecución: si la cinta ha gastado mucho
 tiempo, se acorta o no empieza, y lo deja escrito en data/reales_estado.json.
+
+Desde el 18-dic-2026 cierra la ejecución El Corro del Brent (corro_brent.py): las posiciones de los
+fondos en el crudo (los dos informes semanales de la CFTC), el interés abierto y, de FRED, el Brent,
+el WTI y el OVX. En su propio recinto y con el mismo reloj; lo deja escrito en data/corro_estado.json.
 """
 import hashlib
 import io
@@ -26,11 +30,12 @@ import pandas as pd
 
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-REVISION = "2026-12-18 · prima ACM, cinta de la DTCC y tipos reales (DKW y r*)"
+REVISION = "2026-12-18 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*) y El Corro del Brent"
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
 INICIO = time.monotonic()
 FIN_TIPOS_REALES = 12 * 60  # segundos desde el arranque; el flujo de GitHub corta a los 15 minutos
+FIN_CORRO = 13 * 60 + 30   # El Corro del Brent, el último: deja minuto y medio para guardar los datos
 
 
 def ahora():
@@ -124,6 +129,7 @@ def main():
     print(json.dumps(estado, ensure_ascii=False))
     leer_la_cinta()
     leer_los_tipos_reales()
+    leer_el_corro()
     return 0
 
 
@@ -137,12 +143,21 @@ def leer_la_cinta():
 
 
 def leer_los_tipos_reales():
-    """Los tipos reales (DKW) y el tipo natural (r*) van también en su propio recinto, los últimos."""
+    """Los tipos reales (DKW) y el tipo natural (r*) van también en su propio recinto, tras la cinta."""
     try:
         import tipos_reales
         tipos_reales.main(hasta=INICIO + FIN_TIPOS_REALES)
     except Exception as e:
         print(f"Tipos reales: {type(e).__name__}: {e}")
+
+
+def leer_el_corro():
+    """El Corro del Brent (posiciones, aforo y precios del crudo) cierra la ejecución, en su propio recinto."""
+    try:
+        import corro_brent
+        corro_brent.main(hasta=INICIO + FIN_CORRO)
+    except Exception as e:
+        print(f"Corro del Brent: {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
