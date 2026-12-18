@@ -1,0 +1,55 @@
+{
+  "cftc_api": {
+    "registros": 306,
+    "filas_leidas": 306,
+    "de_otra_base": 0,
+    "desde": "2025-01-01",
+    "con_seleccion": true,
+    "claves": [
+      "cftc_contract_market_code",
+      "futonly_or_combined",
+      "m_money_positions_long_all",
+      "m_money_positions_short_all",
+      "m_money_positions_spread",
+      "open_interest_all",
+      "other_rept_positions_long",
+      "other_rept_positions_short",
+      "other_rept_positions_spread",
+      "prod_merc_positions_long",
+      "prod_merc_positions_short",
+      "report_date_as_yyyy_mm_dd",
+      "swap__positions_short_all",
+      "swap__positions_spread_all",
+      "swap_positions_long_all",
+      "traders_m_money_long_all",
+      "traders_m_money_short_all"
+    ]
+  },
+  "cftc_api_opc": {
+    "registros": 306,
+    "filas_leidas": 306,
+    "de_otra_base": 0,
+    "desde": "2025-01-01",
+    "con_seleccion": true,
+    "claves": [
+      "cftc_contract_market_code",
+      "futonly_or_combined",
+      "m_money_positions_long_all",
+      "m_money_positions_short_all",
+      "m_money_positions_spread",
+      "open_interest_all",
+      "other_rept_positions_long",
+      "other_rept_positions_short",
+      "other_rept_positions_spread",
+      "prod_merc_positions_long",
+      "prod_merc_positions_short",
+      "report_date_as_yyyy_mm_dd",
+      "swap__positions_short_all",
+      "swap__positions_spread_all",
+      "swap_positions_long_all",
+      "traders_m_money_long_all",
+      "traders_m_money_short_all"
+    ]
+  },
+  "actualizado_utc": "2026-12-18T15:12:43Z"
+}

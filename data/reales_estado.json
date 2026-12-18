@@ -1,16 +1,11 @@
 {
-  "ejecucion_utc": "2026-12-18T07:19:37Z",
+  "ejecucion_utc": "2026-12-18T15:12:38Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "version": "tipos_reales v1.1 (18-dic-2026)",
   "peticiones": [
     {
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
-      "http": 200,
-      "bytes": 4650672,
-      "tipo": "application/octet-stream",
-      "etag": "\"c89fdf08189dd1:0\"",
-      "last_modified": "Fri, 11 Dec 2026 15:05:04 GMT",
-      "sha256": "435fca1f034d9a254c07182eb0a5973274249ad6eca4107a6efe49891d31c60f"
+      "http": 304
     },
     {
       "url": "https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/Holston_Laubach_Williams_current_estimates.xlsx",
@@ -32,29 +27,18 @@
     }
   ],
   "dkw": {
-    "resultado": "OK",
-    "ultima_fecha": "2026-11-30",
-    "filas": 11456,
-    "columnas": 27,
-    "unidades": "puntos porcentuales",
-    "cuadres_buenos": 12,
-    "cuadres_probados": 12,
-    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv"
+    "resultado": "SIN CAMBIOS",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
+    "como": "la Fed respondió que no ha cambiado (304)"
   },
   "rstar": {
     "HLW": {
-      "resultado": "OK",
-      "ultimo_trimestre": "2026Q3",
-      "rstar": 1.0939,
-      "filas": 263,
-      "aviso": null
+      "resultado": "SIN CAMBIOS",
+      "como": "misma huella que el último fichero leído"
     },
     "LW": {
-      "resultado": "OK",
-      "ultimo_trimestre": "2026Q3",
-      "rstar": 1.5369,
-      "filas": 263,
-      "aviso": "sin etiqueta de país; LW es un modelo solo de Estados Unidos"
+      "resultado": "SIN CAMBIOS",
+      "como": "misma huella que el último fichero leído"
     }
   },
   "resultado": "OK"

@@ -1,0 +1,324 @@
+{
+  "actualizado_utc": "2026-12-18T15:12:43Z",
+  "version": "corro_brent v1.0.1 (18-dic-2026)",
+  "unidades": "contratos de 1.000 barriles; precios en dólares",
+  "manos": {
+    "BRENT_NYMEX": {
+      "nombre": "Brent financiero de NYMEX (solo futuros)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 3273,
+      "fondos_corto": 1752,
+      "fondos_neto": 1521,
+      "fondos_dif": 4072,
+      "fondos_n_largo": null,
+      "fondos_n_corto": null,
+      "abiertos": 222221,
+      "neto_pct_abiertos": 0.68,
+      "cambio_1_informe": -273,
+      "cambio_4_informes": -2978,
+      "percentil_52_informes": 2
+    },
+    "BRENT_NYMEX_OPC": {
+      "nombre": "Brent financiero de NYMEX (futuros y opciones)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 3089,
+      "fondos_corto": 1860,
+      "fondos_neto": 1229,
+      "fondos_dif": 4760,
+      "fondos_n_largo": null,
+      "fondos_n_corto": null,
+      "abiertos": 254681,
+      "neto_pct_abiertos": 0.48,
+      "cambio_1_informe": 87,
+      "cambio_4_informes": -1862,
+      "percentil_52_informes": 8
+    },
+    "WTI_ICE": {
+      "nombre": "WTI de ICE (solo futuros)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 11927,
+      "fondos_corto": 19540,
+      "fondos_neto": -7613,
+      "fondos_dif": 16515,
+      "fondos_n_largo": null,
+      "fondos_n_corto": 6,
+      "abiertos": 707975,
+      "neto_pct_abiertos": -1.08,
+      "cambio_1_informe": -508,
+      "cambio_4_informes": -7825,
+      "percentil_52_informes": 81
+    },
+    "WTI_ICE_OPC": {
+      "nombre": "WTI de ICE (futuros y opciones)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 12550,
+      "fondos_corto": 12805,
+      "fondos_neto": -255,
+      "fondos_dif": 29921,
+      "fondos_n_largo": 5,
+      "fondos_n_corto": 5,
+      "abiertos": 864741,
+      "neto_pct_abiertos": -0.03,
+      "cambio_1_informe": -977,
+      "cambio_4_informes": -8652,
+      "percentil_52_informes": 71
+    },
+    "WTI_NYMEX": {
+      "nombre": "WTI de Nueva York (solo futuros)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 140312,
+      "fondos_corto": 147987,
+      "fondos_neto": -7675,
+      "fondos_dif": 275065,
+      "fondos_n_largo": 51,
+      "fondos_n_corto": 34,
+      "abiertos": 1846367,
+      "neto_pct_abiertos": -0.42,
+      "cambio_1_informe": -1755,
+      "cambio_4_informes": -23489,
+      "percentil_52_informes": 2
+    },
+    "WTI_NYMEX_OPC": {
+      "nombre": "WTI de Nueva York (futuros y opciones)",
+      "fuente": "CFTC",
+      "fecha": "2026-12-14",
+      "informes": 102,
+      "fondos_largo": 139374,
+      "fondos_corto": 98628,
+      "fondos_neto": 40746,
+      "fondos_dif": 418252,
+      "fondos_n_largo": 59,
+      "fondos_n_corto": 33,
+      "abiertos": 2372070,
+      "neto_pct_abiertos": 1.72,
+      "cambio_1_informe": -3671,
+      "cambio_4_informes": -20073,
+      "percentil_52_informes": 8
+    }
+  },
+  "manos_enteras": {
+    "nota": "el Brent de ICE, el mercado mayor, no está aquí: ICE no permite reproducir su informe sin permiso; su cifra se añade en la lectura citando a la prensa, que lo da con opciones",
+    "solo_futuros": {
+      "fecha": "2026-12-14",
+      "partes": {
+        "WTI_NYMEX": -7675,
+        "WTI_ICE": -7613,
+        "BRENT_NYMEX": 1521
+      },
+      "faltan": [],
+      "completo": true,
+      "neto_wti": -15288,
+      "neto_brent_nymex": 1521,
+      "neto_agregado": -13767
+    },
+    "con_opciones": {
+      "fecha": "2026-12-14",
+      "partes": {
+        "WTI_NYMEX": 40746,
+        "WTI_ICE": -255,
+        "BRENT_NYMEX": 1229
+      },
+      "faltan": [],
+      "completo": true,
+      "neto_wti": 40491,
+      "neto_brent_nymex": 1229,
+      "neto_agregado": 41720
+    },
+    "delta_de_opciones": {
+      "WTI_NYMEX": {
+        "nombre": "WTI de Nueva York",
+        "fecha": "2026-12-14",
+        "delta_de_opciones": 48421,
+        "cambio_1_informe": -1916,
+        "cambio_4_informes": 3416,
+        "percentil_52_informes": 73,
+        "aforo_de_opciones": 525703,
+        "cambio_aforo_de_opciones": 33008
+      },
+      "WTI_ICE": {
+        "nombre": "WTI de ICE",
+        "fecha": "2026-12-14",
+        "delta_de_opciones": 7358,
+        "cambio_1_informe": -469,
+        "cambio_4_informes": -827,
+        "percentil_52_informes": 42,
+        "aforo_de_opciones": 156766,
+        "cambio_aforo_de_opciones": 4063
+      },
+      "BRENT_NYMEX": {
+        "nombre": "Brent financiero de NYMEX",
+        "fecha": "2026-12-14",
+        "delta_de_opciones": -292,
+        "cambio_1_informe": 360,
+        "cambio_4_informes": 1116,
+        "percentil_52_informes": 40,
+        "aforo_de_opciones": 32460,
+        "cambio_aforo_de_opciones": 2268
+      }
+    },
+    "delta_de_opciones_nota": "neto de los fondos con opciones menos su neto en solo futuros; positiva = en opciones llevan más compra que venta (opciones de compra compradas u opciones de venta vendidas); la CFTC cuenta cada opción por su delta"
+  },
+  "aforo": {
+    "BRENT_NYMEX": {
+      "nombre": "Brent financiero de NYMEX (solo futuros)",
+      "fecha": "2026-12-14",
+      "fecha_anterior": "2026-12-08",
+      "abiertos": 222221,
+      "cambio_abiertos": 9418,
+      "cambio_abiertos_pct": 4.43,
+      "precio": "brent",
+      "precio_fecha": "2026-12-14",
+      "cambio_precio_pct": -16.85,
+      "lectura": "DINERO NUEVO QUE VENDE"
+    },
+    "WTI_ICE": {
+      "nombre": "WTI de ICE (solo futuros)",
+      "fecha": "2026-12-14",
+      "fecha_anterior": "2026-12-08",
+      "abiertos": 707975,
+      "cambio_abiertos": -12116,
+      "cambio_abiertos_pct": -1.68,
+      "precio": "wti",
+      "precio_fecha": "2026-12-14",
+      "cambio_precio_pct": -5.96,
+      "lectura": "SALIDA DE COMPRADORES"
+    },
+    "WTI_NYMEX": {
+      "nombre": "WTI de Nueva York (solo futuros)",
+      "fecha": "2026-12-14",
+      "fecha_anterior": "2026-12-08",
+      "abiertos": 1846367,
+      "cambio_abiertos": -13452,
+      "cambio_abiertos_pct": -0.72,
+      "precio": "wti",
+      "precio_fecha": "2026-12-14",
+      "cambio_precio_pct": -5.96,
+      "lectura": "SALIDA DE COMPRADORES"
+    }
+  },
+  "miedo": {
+    "realizada_21_sesiones": 51.8,
+    "realizada_fecha": "2026-12-15",
+    "realizada_sobre": "Brent al contado de la EIA"
+  },
+  "relojes": {
+    "sobre": "Brent al contado de la EIA (el futuro puede diferir)",
+    "fecha": "2026-12-15",
+    "precio": 83.33,
+    "relojes": {
+      "21": {
+        "lado": "corto",
+        "precio_de_referencia": 92.9,
+        "fecha_de_referencia": "2026-11-16",
+        "distancia_pct": -10.3,
+        "umbral_de_las_5_sesiones_siguientes": [
+          92.94,
+          92.88,
+          95.17,
+          92.76,
+          91.2
+        ]
+      },
+      "63": {
+        "lado": "corto",
+        "precio_de_referencia": 121.18,
+        "fecha_de_referencia": "2026-09-17",
+        "distancia_pct": -31.23,
+        "umbral_de_las_5_sesiones_siguientes": [
+          119.66,
+          116.15,
+          114.89,
+          117.45,
+          120.92
+        ]
+      },
+      "126": {
+        "lado": "largo",
+        "precio_de_referencia": 80.46,
+        "fecha_de_referencia": "2026-06-19",
+        "distancia_pct": 3.57,
+        "umbral_de_las_5_sesiones_siguientes": [
+          76.49,
+          75.69,
+          72.09,
+          73.74,
+          70.16
+        ]
+      },
+      "252": {
+        "lado": "largo",
+        "precio_de_referencia": 59.93,
+        "fecha_de_referencia": "2025-12-16",
+        "distancia_pct": 39.05,
+        "umbral_de_las_5_sesiones_siguientes": [
+          60.61,
+          60.69,
+          61.35,
+          62.22,
+          63.7
+        ]
+      }
+    },
+    "compuesto": 0.0,
+    "naturaleza": "ESTIMACIÓN: réplica sencilla de los seguidores de tendencia, no un dato de mercado"
+  },
+  "opciones": {
+    "estado": "SIN PRECIO",
+    "motivo": "sin precio propio: Cboe rechaza el acceso automático a su cadena de opciones y las condiciones de CME prohíben el acceso con robots y la publicación de sus datos; El Sesgo y La Cola Derecha se leen por la prensa, y aquí queda la delta de las opciones de los fondos, que es posición y no precio"
+  },
+  "derechos": "CFTC y EIA: dominio público de EE. UU.; OVX: © Chicago Board Options Exchange, vía FRED",
+  "tabla_de_pulso": [
+    {
+      "pieza": "El Precio del Miedo",
+      "dato": null,
+      "fecha": null,
+      "via": "SIN PULSO"
+    },
+    {
+      "pieza": "El Sesgo",
+      "dato": null,
+      "fecha": null,
+      "via": "SIN PULSO PROPIO: sin precio propio: Cboe rechaza el acceso automático a su cadena de opciones y las condiciones de CME prohíben el acceso con robots y la publicación de sus datos; El Sesgo y La Cola Derecha se leen por la prensa, y aquí queda la delta de las opciones de los fondos, que es posición y no precio"
+    },
+    {
+      "pieza": "La Cola Derecha",
+      "dato": null,
+      "fecha": null,
+      "via": "SIN PULSO PROPIO: sin precio propio: Cboe rechaza el acceso automático a su cadena de opciones y las condiciones de CME prohíben el acceso con robots y la publicación de sus datos; El Sesgo y La Cola Derecha se leen por la prensa, y aquí queda la delta de las opciones de los fondos, que es posición y no precio"
+    },
+    {
+      "pieza": "La Delta de las Opciones",
+      "fecha": "2026-12-14",
+      "dato": "WTI de Nueva York: +48421 contratos (-1916 en la semana)",
+      "via": "CFTC, resta de sus dos informes"
+    },
+    {
+      "pieza": "Las Manos, enteras",
+      "fecha": "2026-12-14",
+      "dato": "neto de los fondos en el crudo de la CFTC: solo futuros -13767; con opciones +41720; el Brent de ICE, el mercado mayor, no está aquí: ICE no permite reproducir su informe sin permiso; su cifra se añade en la lectura citando a la prensa, que lo da con opciones",
+      "via": "CFTC"
+    },
+    {
+      "pieza": "Los Autómatas (Los Cuatro Relojes)",
+      "dato": "21: corto, 63: corto, 126: largo, 252: largo",
+      "fecha": "2026-12-15",
+      "via": "ESTIMACIÓN propia sobre el Brent al contado (FRED o su espejo)"
+    },
+    {
+      "pieza": "El Aforo (semanal)",
+      "fecha": "2026-12-14",
+      "dato": "WTI de Nueva York (solo futuros): 1846367 contratos, -13452 en la semana → SALIDA DE COMPRADORES",
+      "via": "CFTC, con el precio de la EIA"
+    }
+  ]
+}
