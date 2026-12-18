@@ -6,6 +6,11 @@ deja constancia del rechazo en data/estado.json y termina.
 Desde el 5-dic-2026, al terminar, lee también la cinta pública de la DTCC (cinta_dtcc.py): las
 operaciones de CDS de seis grandes emisores. Va después de la Fed y en su propio recinto: si falla,
 la prima ACM ya está guardada y el fallo queda escrito en data/dtcc_estado.json.
+
+Desde el 18-dic-2026, lo último, lee los tipos reales por dentro (tipos_reales.py): la
+descomposición D'Amico-Kim-Wei de la Junta de la Fed y el tipo natural r* de la Fed de Nueva York.
+También en su propio recinto, y con el reloj de toda la ejecución: si la cinta ha gastado mucho
+tiempo, se acorta o no empieza, y lo deja escrito en data/reales_estado.json.
 """
 import hashlib
 import io
@@ -21,9 +26,11 @@ import pandas as pd
 
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-REVISION = "2026-12-05 · prima ACM y cinta de la DTCC"
+REVISION = "2026-12-18 · prima ACM, cinta de la DTCC y tipos reales (DKW y r*)"
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
+INICIO = time.monotonic()
+FIN_TIPOS_REALES = 12 * 60  # segundos desde el arranque; el flujo de GitHub corta a los 15 minutos
 
 
 def ahora():
@@ -116,6 +123,7 @@ def main():
     guardar_json("estado.json", estado)
     print(json.dumps(estado, ensure_ascii=False))
     leer_la_cinta()
+    leer_los_tipos_reales()
     return 0
 
 
@@ -126,6 +134,15 @@ def leer_la_cinta():
         cinta_dtcc.main()
     except Exception as e:
         print(f"Cinta DTCC: {type(e).__name__}: {e}")
+
+
+def leer_los_tipos_reales():
+    """Los tipos reales (DKW) y el tipo natural (r*) van también en su propio recinto, los últimos."""
+    try:
+        import tipos_reales
+        tipos_reales.main(hasta=INICIO + FIN_TIPOS_REALES)
+    except Exception as e:
+        print(f"Tipos reales: {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
