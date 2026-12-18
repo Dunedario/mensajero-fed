@@ -40,6 +40,41 @@ Limitaciones: la cinta de la DTCC no es todo el mercado (otra parte se comunica 
 
 Datos: DTCC Data Repository (U.S.) LLC, difusión pública conforme al Reglamento SBSR de la SEC.
 
+## 3. Los tipos reales por dentro (DKW) y el tipo natural r* (desde el 18-dic-2026)
+
+El tipo de interés real a diez años (el rendimiento de los TIPS, los bonos del Tesoro ligados a la inflación) suma piezas que se mueven por razones distintas: el tipo real a corto que el mercado espera de la Fed y la prima por plazo real, que es lo que se cobra por prestar a largo. Al otro lado de la balanza, la inflación descontada suma la inflación esperada y la prima por el riesgo de inflación, y en los TIPS se cuela además una prima de liquidez. La descomposición de D'Amico, Kim y Wei (DKW), que mantiene la Junta de la Reserva Federal, separa esas piezas. El tipo natural r* sirve de vara de medir: es el tipo real que ni frena ni empuja la economía. Lo estiman los modelos de Holston, Laubach y Williams (HLW) y de Laubach y Williams (LW), que publica la Fed de Nueva York. Un tipo real por encima de r* aprieta; por debajo, afloja.
+
+- Fuentes:
+  - DKW (diaria desde 1983; la Fed la pone al día una vez al mes, hacia el cuarto día hábil): https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv
+  - HLW (trimestral): https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/Holston_Laubach_Williams_current_estimates.xlsx
+  - LW (trimestral): https://www.newyorkfed.org/medialibrary/media/research/economists/williams/data/Laubach_Williams_current_estimates.xlsx
+- Programa: `tipos_reales.py` (lo llama `descargar_acm.py` al final, en su propio recinto y con el reloj de toda la ejecución).
+
+Archivos que produce:
+
+- `data/dkw_bruto.csv`: el fichero de la Fed, tal cual.
+- `data/dkw_ultimos.csv`: las últimas 600 sesiones.
+- `data/dkw_resumen.json`: por columna, plazo, pieza y medida reconocidos (dato de mercado, «raw», o ajuste del modelo, «fitted»), último valor, variaciones a 1, 3 y 12 meses y máximo y mínimo de 52 semanas; y los cuadres: si las piezas suman lo que deben.
+- `data/dkw_diagnostico.json`: cabecera, columnas y muestras.
+- `data/rstar_hlw_<hoja>.csv` y `data/rstar_lw_<hoja>.csv`: cada hoja de los Excel, celda a celda.
+- `data/rstar.csv`: la serie de r* de Estados Unidos de cada modelo.
+- `data/rstar_resumen.json` y `data/rstar_diagnostico.json`: último trimestre de cada modelo, columnas de r* encontradas, con su país, y primeras filas de cada hoja.
+- `data/reales_fuentes.json` y `data/reales_estado.json`: huella de cada fichero leído y resultado de la ejecución.
+
+Cómo trabaja: antes de descargar, pregunta a la Fed si el fichero ha cambiado; si no, no lo baja. Reconoce las columnas por su nombre y lo comprueba con los cuadres. Si una fuente rechaza la descarga o responde con algo que no es el fichero, no insiste ni vuelve a ella en la misma ejecución.
+
+Qué traen los ficheros, comprobado con la primera ejecución (18-dic-2026): el de DKW tiene 27 columnas. Para los plazos de 5 y 10 años y para el plazo a plazo de 5 a 10 años da las cinco piezas: tipo real a corto esperado, prima por plazo real, inflación esperada, prima de riesgo de inflación y prima de liquidez de los TIPS. Da además el rendimiento nominal y la compensación por inflación, como dato de mercado y como ajuste del modelo. Dos identidades se cumplen al pie de la letra: el rendimiento nominal del modelo es la suma del tipo real esperado, la prima real, la inflación esperada y la prima de riesgo de inflación; y la compensación del modelo es la inflación esperada más la prima de riesgo de inflación menos la prima de liquidez. El Excel de HLW trae r* de una cola para Estados Unidos, Canadá y la zona del euro, con los países en la fila de debajo de «Natural Rate (r*)»; el de LW, solo de Estados Unidos, de una y de dos colas. La versión 1.1 del programa se ajustó a ese formato.
+
+Limitaciones: las piezas de DKW son estimaciones de un modelo, no precios de mercado, y su inflación esperada se apoya en encuestas a previsores (Blue Chip, mensual, desde la reestimación de noviembre de 2025, según el propio fichero). r* es trimestral, se revisa con cada dato nuevo y sus márgenes de error son muy anchos.
+
+Referencias:
+
+- D'Amico, S., Kim, D. H. y Wei, M. (2018), «Tips from TIPS: The Informational Content of Treasury Inflation-Protected Security Prices», *Journal of Financial and Quantitative Analysis*, 53(1), 395-436.
+- Laubach, T. y Williams, J. C. (2003), «Measuring the Natural Rate of Interest», *Review of Economics and Statistics*, 85(4), 1063-1070.
+- Kim, D. H., Walsh, C. y Wei, M. (2019), «Tips from TIPS: Update and Discussions», *FEDS Notes*, Junta de Gobernadores de la Reserva Federal, 21 de mayo de 2019.
+- Holston, K., Laubach, T. y Williams, J. C. (2017), «Measuring the Natural Rate of Interest: International Trends and Determinants», *Journal of International Economics*, 108, S59-S75.
+- Holston, K., Laubach, T. y Williams, J. C. (2023), «Measuring the Natural Rate of Interest after COVID-19», *Federal Reserve Bank of New York Staff Reports*, n.º 1063 (la versión del modelo que publica hoy la Fed de Nueva York).
+
 ---
 
 Solo contiene datos públicos y el programa que los descarga. No contiene datos personales ni de ninguna cartera.

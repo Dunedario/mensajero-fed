@@ -13,8 +13,13 @@ Qué trae y por qué:
 Primera versión (18-dic-2026). Desde el taller del comité no se ven estos ficheros (la red del
 espacio de trabajo no llega a la Fed), así que el programa no da nada por supuesto: guarda las
 fuentes tal cual, reconoce las columnas por su nombre con cautela, comprueba si las piezas suman lo
-que deben (los cuadres) y escribe un diagnóstico con cabeceras y muestras para que el comité
-confirme el formato en la primera ejecución.
+que deben (los cuadres) y escribe un diagnóstico con cabeceras y muestras.
+
+Versión 1.1 (18-dic-2026), ajustada al formato real que trajo la primera ejecución: lee los nombres
+con puntos de DKW («exp.real.short.rate.5»), distingue el dato observado («raw») del ajustado por
+el modelo («fitted»), busca el país de cada columna de r* también en la fila de debajo de su
+cabecera («Natural Rate (r*)» sobre US, Canada y Euro Area) y vuelve a procesar las fuentes cuando
+cambia la versión del programa, aunque la Fed no haya cambiado el fichero.
 
 Ética, la misma del resto del Mensajero: se identifica siempre con su propio nombre; pregunta antes
 si el fichero ha cambiado (If-None-Match e If-Modified-Since) para no bajarlo en balde; espera entre
@@ -55,7 +60,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-VERSION = "tipos_reales v1 (18-dic-2026)"
+VERSION = "tipos_reales v1.1 (18-dic-2026)"
 DATA = Path(__file__).resolve().parent / "data"
 DKW_URLS = [
     "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
@@ -159,7 +164,7 @@ def pedir(url, fuentes, registro, limite, vetados, condicional):
         return None, {"http": "no pedido", "motivo": vetados[sitio]}
     cabeceras = {"User-Agent": AGENTE, "Accept": "*/*"}
     previo = fuentes.get(url, {})
-    if condicional and previo.get("procesado"):
+    if condicional and previo.get("procesado") and previo.get("version") == VERSION:
         if previo.get("etag"):
             cabeceras["If-None-Match"] = previo["etag"]
         if previo.get("last_modified"):
@@ -202,13 +207,15 @@ def pedir(url, fuentes, registro, limite, vetados, condicional):
 def anotar_fuente(fuentes, url, info, procesado):
     fuentes[url] = {"sha256": info.get("sha256"), "bytes": info.get("bytes"), "etag": info.get("etag"),
                     "last_modified": info.get("last_modified"), "descargado_utc": ahora(),
-                    "procesado": procesado}
+                    "procesado": procesado, "version": VERSION}
 
 
 def ya_procesado(fuentes, url, info):
-    """El servidor no siempre contesta 304: si la huella es la del último fichero leído, no se rehace nada."""
+    """El servidor no siempre contesta 304: si la huella es la del último fichero leído con esta misma
+    versión del programa, no se rehace nada."""
     previo = fuentes.get(url, {})
-    return bool(previo.get("procesado")) and previo.get("sha256") == info.get("sha256")
+    return (bool(previo.get("procesado")) and previo.get("sha256") == info.get("sha256")
+            and previo.get("version") == VERSION)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -297,8 +304,24 @@ def horizonte_de(nombre):
     return numeros[0] if numeros else None
 
 
+def normalizado(nombre):
+    """Minúsculas y separadores (puntos y guiones bajos) convertidos en espacios: «exp.real.short.rate.5»
+    se lee «exp real short rate 5»."""
+    return re.sub(r"[._]+", " ", nombre.lower())
+
+
+def medida_de(nombre):
+    """«observada» para el dato de mercado («raw»), «modelo» para el ajustado («fitted»); si no, None."""
+    n = normalizado(nombre)
+    if re.search(r"\b(raw|observed|actual|market)\b", n):
+        return "observada"
+    if re.search(r"\b(fitted|model|implied|estimated)\b", n):
+        return "modelo"
+    return None
+
+
 def componente_de(nombre):
-    n = nombre.lower()
+    n = normalizado(nombre)
     ajustada = bool(PATRON_AJUSTADA.search(n))
     for componente, patron in COMPONENTES:
         if componente == "prima_liquidez_tips" and ajustada:
@@ -320,20 +343,31 @@ def valor_en(serie, objetivo):
 
 
 def cuadres(lecturas, filas, escala):
-    """Comprueba las identidades del modelo con las últimas 250 filas, plazo a plazo. Para la prima
-    de liquidez prueba las tres posibilidades (suma, resta, no está) y se queda con la que mejor
-    cuadra. Cuadra si la mediana del residuo no pasa de 0,01 y el máximo de 0,05 (en puntos
-    porcentuales; cien veces más si el fichero va en puntos básicos): margen para el redondeo."""
+    """Comprueba las identidades del modelo con las últimas 250 filas, plazo a plazo y para cada total.
+    El total del modelo («fitted», o sin indicación) debe cuadrar exactamente: mediana del residuo hasta
+    0,01 y máximo hasta 0,05 (en puntos porcentuales; cien veces más si el fichero va en puntos
+    básicos). El observado («raw») difiere del modelo por su error de ajuste: se da por coherente si la
+    mediana de ese error no pasa de 0,5. Para la prima de liquidez prueba las tres posibilidades (suma,
+    resta, no está) y se queda con la que mejor cuadra."""
+    totales = dict(IDENTIDADES)
     por_plazo = {}
     for nombre, lectura in lecturas.items():
         if lectura["horizonte"] and lectura["componente"]:
-            por_plazo.setdefault(lectura["horizonte"], {}).setdefault(lectura["componente"], nombre)
+            por_plazo.setdefault(lectura["horizonte"], []).append(
+                (nombre, lectura["componente"], lectura.get("medida")))
     ultimas = filas[-250:]
     resultado = {}
-    for plazo, piezas in sorted(por_plazo.items()):
-        for total, sumandos in IDENTIDADES:
-            if total not in piezas:
+    for plazo, columnas in sorted(por_plazo.items()):
+        piezas, medidas = {}, {}
+        for nombre, componente, medida in columnas:
+            if componente in totales:
                 continue
+            if componente not in piezas or (medida == "modelo" and medidas[componente] != "modelo"):
+                piezas[componente], medidas[componente] = nombre, medida
+        for total, componente, medida in columnas:
+            if componente not in totales:
+                continue
+            sumandos = totales[componente]
             presentes = [(c, s) for c, s in sumandos if c in piezas]
             variantes = [[]]
             for c, s in presentes:
@@ -346,25 +380,35 @@ def cuadres(lecturas, filas, escala):
                     continue
                 residuos = []
                 for _, valores in ultimas:
-                    t = valores.get(piezas[total])
+                    t = valores.get(total)
                     partes = [valores.get(piezas[c]) for c, _ in activos]
                     if t is None or any(p is None for p in partes):
                         continue
                     residuos.append(t - sum(s * p for (_, s), p in zip(activos, partes)))
                 if not residuos:
                     continue
-                medida = statistics.median(abs(r) for r in residuos)
-                if mejor is None or medida < mejor["residuo_mediano"]:
-                    mejor = {"total": piezas[total],
+                tamano = statistics.median(abs(r) for r in residuos)
+                if mejor is None or tamano < mejor["residuo_mediano"]:
+                    mejor = {"total": total,
                              "suma": " ".join(("+ " if s > 0 else "- ") + piezas[c] for c, s in activos),
                              "fuera": [piezas[c] for c, s in variante if s == 0],
-                             "filas": len(residuos), "residuo_mediano": round(medida, 5),
-                             "residuo_maximo": round(max(abs(r) for r in residuos), 5)}
-            if mejor:
+                             "filas": len(residuos), "residuo_mediano": round(tamano, 5),
+                             "residuo_maximo": round(max(abs(r) for r in residuos), 5),
+                             "residuo_medio": round(statistics.fmean(residuos), 5)}
+            if not mejor:
+                continue
+            if medida == "observada":
+                mejor["tipo"] = "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)"
+                mejor["cuadra"] = mejor["residuo_mediano"] <= 0.5 * escala
+            else:
+                mejor["tipo"] = "exacta: identidad del modelo"
                 mejor["cuadra"] = (mejor["residuo_mediano"] <= 0.01 * escala
                                    and mejor["residuo_maximo"] <= 0.05 * escala)
-                mejor["faltan"] = [c for c, _ in sumandos if c not in piezas]
-                resultado[f"{plazo} · {total}"] = mejor
+            mejor["faltan"] = [c for c, _ in sumandos if c not in piezas]
+            clave = f"{plazo} · {componente}" + (f" · {medida}" if medida else "")
+            if clave in resultado:
+                clave += f" · {total}"
+            resultado[clave] = mejor
     return resultado
 
 
@@ -388,7 +432,8 @@ def procesar_dkw(contenido, info):
     numericas = [n for n in nombres if sum(1 for _, v in filas[-250:] if v.get(n) is not None) >= 5]
     if not numericas:
         raise NoEsElFichero("ninguna columna con números")
-    lecturas = {n: {"horizonte": horizonte_de(n), "componente": componente_de(n)} for n in numericas}
+    lecturas = {n: {"horizonte": horizonte_de(n), "componente": componente_de(n), "medida": medida_de(n)}
+                for n in numericas}
     tamano = {}
     for n in numericas:
         valores = [abs(v[n]) for _, v in filas[-250:] if v.get(n) is not None]
@@ -412,7 +457,7 @@ def procesar_dkw(contenido, info):
         if not actual:
             continue
         datos_n = {"horizonte": lecturas[n]["horizonte"], "componente": lecturas[n]["componente"],
-                   "fecha": actual[0].isoformat(), "ultimo": redondo(actual[1])}
+                   "medida": lecturas[n]["medida"], "fecha": actual[0].isoformat(), "ultimo": redondo(actual[1])}
         for etiqueta, dias in (("1_mes", 30), ("3_meses", 91), ("12_meses", 365)):
             antes = valor_en(serie, ultima - timedelta(days=dias))
             datos_n["variacion_" + etiqueta] = redondo(actual[1] - antes[1]) if antes else None
@@ -585,7 +630,8 @@ def pais_de_bloque(etiquetas):
 def serie_bajo(celdas, fusion, r, c):
     columna_fecha = 0
     for cc in range(c - 1, -1, -1):
-        if PATRON_COLUMNA_FECHA.search(texto_de(celda(celdas, fusion, r, cc))):
+        if (PATRON_COLUMNA_FECHA.search(texto_de(celda(celdas, fusion, r, cc)))
+                or PATRON_COLUMNA_FECHA.search(texto_de(celda(celdas, fusion, r + 1, cc)))):
             columna_fecha = cc
             break
     serie, vacias = [], 0
@@ -603,16 +649,32 @@ def serie_bajo(celdas, fusion, r, c):
 
 
 def candidatas_rstar(hojas):
-    """Todas las columnas con cabecera de r* y al menos ocho trimestres debajo, con su país. El país
-    sale del propio rótulo («r* (U.S.)»), de las etiquetas de encima repartidas por bloques o, en
-    último término, del nombre de la hoja. De las dos reglas de reparto vale la que da a cada
-    columna un país distinto; si ninguna lo logra, la de la izquierda."""
+    """Todas las columnas con cabecera de r* y al menos ocho trimestres debajo, con su país. Una
+    cabecera puede abarcar varias columnas, con los países en la fila de debajo («Natural Rate (r*)»
+    sobre US, Canada y Euro Area): entonces cada columna es una candidata, con el país que lleva
+    debajo. Si no, el país sale del propio rótulo («r* (U.S.)»), de las etiquetas de encima repartidas
+    por bloques o, en último término, del nombre de la hoja. De las dos reglas de reparto vale la que
+    da a cada columna un país distinto; si ninguna lo logra, la de la izquierda."""
     encontradas = []
     for titulo, celdas, fusion in hojas:
         for r, fila in enumerate(celdas):
-            columnas = [c for c, v in enumerate(fila) if es_cabecera_rstar(v)]
-            if not columnas:
+            cabeceras = [c for c, v in enumerate(fila) if es_cabecera_rstar(v)]
+            if not cabeceras:
                 continue
+            debajo = celdas[r + 1] if r + 1 < len(celdas) else []
+
+            def pais_debajo(cc):
+                return un_pais(debajo[cc]) if cc < len(debajo) and isinstance(debajo[cc], str) else None
+
+            columnas = []
+            for c in cabeceras:
+                columnas.append((c, c, pais_debajo(c)))
+                cc = c + 1
+                while (cc < len(debajo) and (cc >= len(fila) or fila[cc] is None or fusion.get((r, cc)) == fila[c])
+                       and pais_debajo(cc)):
+                    columnas.append((cc, c, pais_debajo(cc)))
+                    cc += 1
+            todas = [col for col, _, _ in columnas]
             arriba = range(max(0, r - FILAS_ARRIBA), r)
             ancho = max([len(celdas[rr]) for rr in arriba] + [len(fila)])
             vistas = []
@@ -621,25 +683,29 @@ def candidatas_rstar(hojas):
                     t = texto_de(celda(celdas, fusion, rr, cc))
                     if t and len(t) <= 60:
                         vistas.append((rr, cc, t))
-            repartos = {regla: repartir(columnas, vistas, regla) for regla in ("izquierda", "derecha")}
-            paises = {regla: {c: pais_de_bloque(repartos[regla][c]) for c in columnas} for regla in repartos}
+            repartos = {regla: repartir(todas, vistas, regla) for regla in ("izquierda", "derecha")}
+            paises = {regla: {c: pais_de_bloque(repartos[regla][c]) for c in todas} for regla in repartos}
 
             def limpio(asignados):
-                valores = [asignados[c] for c in columnas]
+                valores = [asignados[c] for c in todas]
                 return all(valores) and len(set(valores)) == len(valores)
 
             regla = next((g for g in ("izquierda", "derecha") if limpio(paises[g])), "izquierda")
-            for c in columnas:
-                serie = serie_bajo(celdas, fusion, r, c)
+            for col, cab, abajo in columnas:
+                serie = serie_bajo(celdas, fusion, r, col)
                 if len(serie) < 8:
                     continue
-                etiquetas = [fila[c]] + [t for _, _, t in repartos[regla][c]][:8] + [titulo]
+                etiquetas = ([fila[cab]] + ([texto_de(debajo[col])] if abajo else [])
+                             + [t for _, _, t in repartos[regla][col]][:8] + [titulo])
                 junto = " | ".join(etiquetas)
                 encontradas.append({
-                    "hoja": titulo, "fila": r + 1, "columna": c + 1, "cabecera": fila[c],
+                    "hoja": titulo, "fila": r + 1, "columna": col + 1, "cabecera": fila[cab],
                     "etiquetas": etiquetas,
-                    "economia": un_pais(fila[c]) or paises[regla][c] or un_pais(titulo),
-                    "reparto": regla if len(columnas) > 1 else None,
+                    "economia": abajo or un_pais(fila[cab]) or paises[regla][col] or un_pais(titulo),
+                    "pais_por": ("la fila de debajo" if abajo else "el rótulo" if un_pais(fila[cab])
+                                 else "las etiquetas de encima" if paises[regla][col]
+                                 else "la hoja" if un_pais(titulo) else None),
+                    "reparto": regla if len(todas) > 1 else None,
                     "una_cola": bool(PATRON_UNA_COLA.search(junto)), "dos_colas": bool(PATRON_DOS_COLAS.search(junto)),
                     "serie": serie,
                 })
