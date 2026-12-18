@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-18T15:12:43Z",
-  "version": "corro_brent v1.0.1 (18-dic-2026)",
+  "actualizado_utc": "2026-12-18T15:40:36Z",
+  "version": "corro_brent v1.0.2 (18-dic-2026)",
   "unidades": "contratos de 1.000 barriles; precios en dólares",
   "manos": {
     "BRENT_NYMEX": {
@@ -142,8 +142,15 @@
         "cambio_1_informe": -1916,
         "cambio_4_informes": 3416,
         "percentil_52_informes": 73,
+        "delta_por_grupo": {
+          "productores_y_comerciantes": 447,
+          "intermediarios_de_permutas": -93355,
+          "fondos": 48421,
+          "otros_declarantes": 42453
+        },
         "aforo_de_opciones": 525703,
-        "cambio_aforo_de_opciones": 33008
+        "cambio_aforo_de_opciones": 33008,
+        "aforo_de_opciones_percentil_52_informes": 21
       },
       "WTI_ICE": {
         "nombre": "WTI de ICE",
@@ -152,8 +159,15 @@
         "cambio_1_informe": -469,
         "cambio_4_informes": -827,
         "percentil_52_informes": 42,
+        "delta_por_grupo": {
+          "productores_y_comerciantes": 13284,
+          "intermediarios_de_permutas": -33169,
+          "fondos": 7358,
+          "otros_declarantes": 12658
+        },
         "aforo_de_opciones": 156766,
-        "cambio_aforo_de_opciones": 4063
+        "cambio_aforo_de_opciones": 4063,
+        "aforo_de_opciones_percentil_52_informes": 19
       },
       "BRENT_NYMEX": {
         "nombre": "Brent financiero de NYMEX",
@@ -162,11 +176,19 @@
         "cambio_1_informe": 360,
         "cambio_4_informes": 1116,
         "percentil_52_informes": 40,
+        "delta_por_grupo": {
+          "productores_y_comerciantes": -1019,
+          "intermediarios_de_permutas": 2843,
+          "fondos": -292,
+          "otros_declarantes": -1560
+        },
         "aforo_de_opciones": 32460,
-        "cambio_aforo_de_opciones": 2268
+        "cambio_aforo_de_opciones": 2268,
+        "aforo_de_opciones_percentil_52_informes": 12
       }
     },
-    "delta_de_opciones_nota": "neto de los fondos con opciones menos su neto en solo futuros; positiva = en opciones llevan más compra que venta (opciones de compra compradas u opciones de venta vendidas); la CFTC cuenta cada opción por su delta"
+    "delta_de_opciones_nota": "neto de los fondos con opciones menos su neto en solo futuros; positiva = en opciones llevan más compra que venta (opciones de compra compradas u opciones de venta vendidas); la CFTC cuenta cada opción por su delta",
+    "aforo_de_opciones_nota": "el aforo de opciones cae cada mes al vencer las opciones y se rehace después: su cambio semanal se compara con la misma altura del mes, no con la semana anterior sin más"
   },
   "aforo": {
     "BRENT_NYMEX": {
@@ -208,8 +230,25 @@
   },
   "miedo": {
     "realizada_21_sesiones": 51.8,
+    "realizada_63_sesiones": 71.4,
     "realizada_fecha": "2026-12-15",
-    "realizada_sobre": "Brent al contado de la EIA"
+    "realizada_sobre": "Brent al contado de la EIA",
+    "wti_realizada_21_sesiones": 41.0,
+    "wti_realizada_63_sesiones": 60.8,
+    "wti_realizada_fecha": "2026-12-15",
+    "implicita": "la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión"
+  },
+  "brecha_brent_wti": {
+    "fecha": "2026-12-15",
+    "brent": 83.33,
+    "wti": 77.73,
+    "brecha": 5.6,
+    "hace_5_sesiones": 17.15,
+    "hace_21_sesiones": 3.21,
+    "maximo_63_sesiones": 37.62,
+    "minimo_63_sesiones": 0.11,
+    "percentil_252_sesiones": 38,
+    "nota": "Brent al contado menos WTI al contado (EIA), en dólares por barril, restados por fecha común"
   },
   "relojes": {
     "sobre": "Brent al contado de la EIA (el futuro puede diferir)",
@@ -276,13 +315,13 @@
     "estado": "SIN PRECIO",
     "motivo": "sin precio propio: Cboe rechaza el acceso automático a su cadena de opciones y las condiciones de CME prohíben el acceso con robots y la publicación de sus datos; El Sesgo y La Cola Derecha se leen por la prensa, y aquí queda la delta de las opciones de los fondos, que es posición y no precio"
   },
-  "derechos": "CFTC y EIA: dominio público de EE. UU.; OVX: © Chicago Board Options Exchange, vía FRED",
+  "derechos": "CFTC y EIA: dominio público de EE. UU.; precios de la EIA por el espejo datasets/oil-prices (PDDL 1.0)",
   "tabla_de_pulso": [
     {
       "pieza": "El Precio del Miedo",
-      "dato": null,
-      "fecha": null,
-      "via": "SIN PULSO"
+      "fecha": "2026-12-15",
+      "dato": "volatilidad realizada del Brent al contado: 51.8 % en 21 sesiones y 71.4 % en 63; la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión",
+      "via": "cálculo propio con el precio de la EIA"
     },
     {
       "pieza": "El Sesgo",
@@ -312,7 +351,7 @@
       "pieza": "Los Autómatas (Los Cuatro Relojes)",
       "dato": "21: corto, 63: corto, 126: largo, 252: largo",
       "fecha": "2026-12-15",
-      "via": "ESTIMACIÓN propia sobre el Brent al contado (FRED o su espejo)"
+      "via": "ESTIMACIÓN propia sobre el Brent al contado de la EIA"
     },
     {
       "pieza": "El Aforo (semanal)",

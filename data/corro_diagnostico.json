@@ -1,9 +1,9 @@
 {
   "cftc_api": {
-    "registros": 306,
-    "filas_leidas": 306,
+    "registros": 12,
+    "filas_leidas": 12,
     "de_otra_base": 0,
-    "desde": "2025-01-01",
+    "desde": "2026-11-23",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -26,10 +26,10 @@
     ]
   },
   "cftc_api_opc": {
-    "registros": 306,
-    "filas_leidas": 306,
+    "registros": 12,
+    "filas_leidas": 12,
     "de_otra_base": 0,
-    "desde": "2025-01-01",
+    "desde": "2026-11-23",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -47,9 +47,26 @@
       "swap__positions_short_all",
       "swap__positions_spread_all",
       "swap_positions_long_all",
-      "traders_m_money_long_all",
-      "traders_m_money_short_all"
+      "traders_m_money_long_all"
     ]
   },
-  "actualizado_utc": "2026-12-18T15:12:43Z"
+  "precios": {
+    "brent": {
+      "cabecera": [
+        "DATE",
+        "PRICE"
+      ],
+      "valores": 9152,
+      "ultima_fecha": "2026-12-15"
+    },
+    "wti": {
+      "cabecera": [
+        "DATE",
+        "PRICE"
+      ],
+      "valores": 9566,
+      "ultima_fecha": "2026-12-15"
+    }
+  },
+  "actualizado_utc": "2026-12-18T15:40:36Z"
 }
