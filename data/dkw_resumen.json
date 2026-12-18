@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-18T01:32:42Z",
-  "version": "tipos_reales v1 (18-dic-2026)",
+  "actualizado_utc": "2026-12-18T07:19:38Z",
+  "version": "tipos_reales v1.1 (18-dic-2026)",
   "fuente": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
   "primera_fecha": "1983-01-03",
   "ultima_fecha": "2026-11-30",
@@ -10,7 +10,8 @@
   "columnas": {
     "exp.real.short.rate.5": {
       "horizonte": "5",
-      "componente": null,
+      "componente": "tipo_real_esperado",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 1.3286,
       "variacion_1_mes": 0.0774,
@@ -23,7 +24,8 @@
     },
     "exp.inflation.5": {
       "horizonte": "5",
-      "componente": null,
+      "componente": "inflacion_esperada",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 2.827,
       "variacion_1_mes": 0.0077,
@@ -36,7 +38,8 @@
     },
     "real.term.prem.5": {
       "horizonte": "5",
-      "componente": null,
+      "componente": "prima_plazo_real",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.5126,
       "variacion_1_mes": -0.0355,
@@ -49,7 +52,8 @@
     },
     "inflation.risk.prem.5": {
       "horizonte": "5",
-      "componente": null,
+      "componente": "prima_riesgo_inflacion",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.0577,
       "variacion_1_mes": -0.0208,
@@ -63,6 +67,7 @@
     "tips.liq.prem.5": {
       "horizonte": "5",
       "componente": "prima_liquidez_tips",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.7971,
       "variacion_1_mes": 0.2405,
@@ -76,6 +81,7 @@
     "nominal.yield.raw.5": {
       "horizonte": "5",
       "componente": "rendimiento_nominal",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 4.73,
       "variacion_1_mes": 0.0496,
@@ -89,6 +95,7 @@
     "nominal.yield.fitted.5": {
       "horizonte": "5",
       "componente": "rendimiento_nominal",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 4.7259,
       "variacion_1_mes": 0.0288,
@@ -102,6 +109,7 @@
     "ic.raw.5": {
       "horizonte": "5",
       "componente": "compensacion_inflacion",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 2.1495,
       "variacion_1_mes": -0.2612,
@@ -115,6 +123,7 @@
     "ic.fitted.5": {
       "horizonte": "5",
       "componente": "compensacion_inflacion",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 2.0876,
       "variacion_1_mes": -0.2536,
@@ -127,7 +136,8 @@
     },
     "exp.real.short.rate.10": {
       "horizonte": "10",
-      "componente": null,
+      "componente": "tipo_real_esperado",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 1.281,
       "variacion_1_mes": 0.051,
@@ -140,7 +150,8 @@
     },
     "exp.inflation.10": {
       "horizonte": "10",
-      "componente": null,
+      "componente": "inflacion_esperada",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 2.8291,
       "variacion_1_mes": 0.0104,
@@ -153,7 +164,8 @@
     },
     "real.term.prem.10": {
       "horizonte": "10",
-      "componente": null,
+      "componente": "prima_plazo_real",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.7767,
       "variacion_1_mes": -0.0117,
@@ -166,7 +178,8 @@
     },
     "inflation.risk.prem.10": {
       "horizonte": "10",
-      "componente": null,
+      "componente": "prima_riesgo_inflacion",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.1023,
       "variacion_1_mes": -0.0065,
@@ -180,6 +193,7 @@
     "tips.liq.prem.10": {
       "horizonte": "10",
       "componente": "prima_liquidez_tips",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.6527,
       "variacion_1_mes": 0.18,
@@ -193,6 +207,7 @@
     "nominal.yield.raw.10": {
       "horizonte": "10",
       "componente": "rendimiento_nominal",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 4.9667,
       "variacion_1_mes": 0.0343,
@@ -206,6 +221,7 @@
     "nominal.yield.fitted.10": {
       "horizonte": "10",
       "componente": "rendimiento_nominal",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 4.9891,
       "variacion_1_mes": 0.0432,
@@ -219,6 +235,7 @@
     "ic.raw.10": {
       "horizonte": "10",
       "componente": "compensacion_inflacion",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 2.1351,
       "variacion_1_mes": -0.1557,
@@ -232,6 +249,7 @@
     "ic.fitted.10": {
       "horizonte": "10",
       "componente": "compensacion_inflacion",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 2.2787,
       "variacion_1_mes": -0.1761,
@@ -244,7 +262,8 @@
     },
     "exp.real.short.rate.5f5": {
       "horizonte": "5a10",
-      "componente": null,
+      "componente": "tipo_real_esperado",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 1.2334,
       "variacion_1_mes": 0.0246,
@@ -257,7 +276,8 @@
     },
     "exp.inflation.5f5": {
       "horizonte": "5a10",
-      "componente": null,
+      "componente": "inflacion_esperada",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 2.8312,
       "variacion_1_mes": 0.0131,
@@ -270,7 +290,8 @@
     },
     "real.term.prem.5f5": {
       "horizonte": "5a10",
-      "componente": null,
+      "componente": "prima_plazo_real",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 1.0408,
       "variacion_1_mes": 0.0121,
@@ -283,7 +304,8 @@
     },
     "inflation.risk.prem.5f5": {
       "horizonte": "5a10",
-      "componente": null,
+      "componente": "prima_riesgo_inflacion",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.1469,
       "variacion_1_mes": 0.0078,
@@ -297,6 +319,7 @@
     "tips.liq.prem.5f5": {
       "horizonte": "5a10",
       "componente": "prima_liquidez_tips",
+      "medida": null,
       "fecha": "2026-11-30",
       "ultimo": 0.5083,
       "variacion_1_mes": 0.1195,
@@ -310,6 +333,7 @@
     "nominal.yield.raw.5f5": {
       "horizonte": "5a10",
       "componente": "rendimiento_nominal",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 5.2034,
       "variacion_1_mes": 0.019,
@@ -323,6 +347,7 @@
     "nominal.yield.fitted.5f5": {
       "horizonte": "5a10",
       "componente": "rendimiento_nominal",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 5.2523,
       "variacion_1_mes": 0.0576,
@@ -336,6 +361,7 @@
     "ic.raw.5f5": {
       "horizonte": "5a10",
       "componente": "compensacion_inflacion",
+      "medida": "observada",
       "fecha": "2026-11-30",
       "ultimo": 2.1207,
       "variacion_1_mes": -0.0502,
@@ -349,6 +375,7 @@
     "ic.fitted.5f5": {
       "horizonte": "5a10",
       "componente": "compensacion_inflacion",
+      "medida": "modelo",
       "fecha": "2026-11-30",
       "ultimo": 2.4698,
       "variacion_1_mes": -0.0986,
@@ -360,5 +387,150 @@
       "fecha_minimo_52s": "2026-11-25"
     }
   },
-  "cuadres": {}
+  "cuadres": {
+    "10 · rendimiento_nominal · observada": {
+      "total": "nominal.yield.raw.10",
+      "suma": "+ exp.real.short.rate.10 + real.term.prem.10 + exp.inflation.10 + inflation.risk.prem.10",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0187,
+      "residuo_maximo": 0.0383,
+      "residuo_medio": -0.01867,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "10 · rendimiento_nominal · modelo": {
+      "total": "nominal.yield.fitted.10",
+      "suma": "+ exp.real.short.rate.10 + real.term.prem.10 + exp.inflation.10 + inflation.risk.prem.10",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": -0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    },
+    "10 · compensacion_inflacion · observada": {
+      "total": "ic.raw.10",
+      "suma": "+ exp.inflation.10 + inflation.risk.prem.10 - tips.liq.prem.10",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.1379,
+      "residuo_maximo": 0.1943,
+      "residuo_medio": -0.13611,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "10 · compensacion_inflacion · modelo": {
+      "total": "ic.fitted.10",
+      "suma": "+ exp.inflation.10 + inflation.risk.prem.10 - tips.liq.prem.10",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": 0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5 · rendimiento_nominal · observada": {
+      "total": "nominal.yield.raw.5",
+      "suma": "+ exp.real.short.rate.5 + real.term.prem.5 + exp.inflation.5 + inflation.risk.prem.5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0056,
+      "residuo_maximo": 0.027,
+      "residuo_medio": -0.00547,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5 · rendimiento_nominal · modelo": {
+      "total": "nominal.yield.fitted.5",
+      "suma": "+ exp.real.short.rate.5 + real.term.prem.5 + exp.inflation.5 + inflation.risk.prem.5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": -0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5 · compensacion_inflacion · observada": {
+      "total": "ic.raw.5",
+      "suma": "+ exp.inflation.5 + inflation.risk.prem.5 - tips.liq.prem.5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.06,
+      "residuo_maximo": 0.1331,
+      "residuo_medio": 0.05884,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5 · compensacion_inflacion · modelo": {
+      "total": "ic.fitted.5",
+      "suma": "+ exp.inflation.5 + inflation.risk.prem.5 - tips.liq.prem.5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": -0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5a10 · rendimiento_nominal · observada": {
+      "total": "nominal.yield.raw.5f5",
+      "suma": "+ exp.real.short.rate.5f5 + real.term.prem.5f5 + exp.inflation.5f5 + inflation.risk.prem.5f5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.032,
+      "residuo_maximo": 0.0704,
+      "residuo_medio": -0.03186,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5a10 · rendimiento_nominal · modelo": {
+      "total": "nominal.yield.fitted.5f5",
+      "suma": "+ exp.real.short.rate.5f5 + real.term.prem.5f5 + exp.inflation.5f5 + inflation.risk.prem.5f5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": -0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5a10 · compensacion_inflacion · observada": {
+      "total": "ic.raw.5f5",
+      "suma": "+ exp.inflation.5f5 + inflation.risk.prem.5f5 - tips.liq.prem.5f5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.3184,
+      "residuo_maximo": 0.5217,
+      "residuo_medio": -0.33106,
+      "tipo": "aproximada: dato de mercado frente a las piezas del modelo (error de ajuste)",
+      "cuadra": true,
+      "faltan": []
+    },
+    "5a10 · compensacion_inflacion · modelo": {
+      "total": "ic.fitted.5f5",
+      "suma": "+ exp.inflation.5f5 + inflation.risk.prem.5f5 - tips.liq.prem.5f5",
+      "fuera": [],
+      "filas": 239,
+      "residuo_mediano": 0.0,
+      "residuo_maximo": 0.0,
+      "residuo_medio": 0.0,
+      "tipo": "exacta: identidad del modelo",
+      "cuadra": true,
+      "faltan": []
+    }
+  }
 }

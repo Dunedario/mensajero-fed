@@ -748,18 +748,60 @@
         "cabecera": "Natural Rate (r*)",
         "etiquetas": [
           "Natural Rate (r*)",
+          "US",
           "All estimates are one-sided",
           "Final data point: 2026Q3",
           "HLW Estimates"
         ],
-        "economia": null,
-        "reparto": null,
+        "economia": "Estados Unidos",
+        "pais_por": "la fila de debajo",
+        "reparto": "izquierda",
         "una_cola": true,
         "dos_colas": false,
         "n": 263,
         "primero": "1961Q1",
         "ultimo": "2026Q3",
         "ultimo_valor": 1.0939
+      },
+      {
+        "hoja": "HLW Estimates",
+        "fila": 5,
+        "columna": 12,
+        "cabecera": "Natural Rate (r*)",
+        "etiquetas": [
+          "Natural Rate (r*)",
+          "Canada",
+          "HLW Estimates"
+        ],
+        "economia": "Canadá",
+        "pais_por": "la fila de debajo",
+        "reparto": "izquierda",
+        "una_cola": false,
+        "dos_colas": false,
+        "n": 263,
+        "primero": "1961Q1",
+        "ultimo": "2026Q3",
+        "ultimo_valor": 1.8075
+      },
+      {
+        "hoja": "HLW Estimates",
+        "fila": 5,
+        "columna": 13,
+        "cabecera": "Natural Rate (r*)",
+        "etiquetas": [
+          "Natural Rate (r*)",
+          "Euro Area",
+          "HLW Estimates"
+        ],
+        "economia": "Zona del euro",
+        "pais_por": "la fila de debajo",
+        "reparto": "izquierda",
+        "una_cola": false,
+        "dos_colas": false,
+        "n": 219,
+        "primero": "1972Q1",
+        "ultimo": "2026Q3",
+        "ultimo_valor": 0.1706
       }
     ],
     "elegida": {
@@ -768,10 +810,10 @@
       "columna": 11,
       "cabecera": "Natural Rate (r*)"
     },
-    "aviso": "sin etiqueta de país en ninguna columna: se toma la primera de r* (por cotejar)",
+    "aviso": null,
     "bytes": 179230,
     "sha256": "10bbbcfd2d2462e65bb9c221aa6212ac15a68fddba3b89d8857938d808f95ace",
-    "actualizado_utc": "2026-12-18T01:32:42Z"
+    "actualizado_utc": "2026-12-18T07:19:37Z"
   },
   "LW": {
     "hojas": [
@@ -1476,6 +1518,7 @@
           "data"
         ],
         "economia": null,
+        "pais_por": null,
         "reparto": "izquierda",
         "una_cola": true,
         "dos_colas": false,
@@ -1495,6 +1538,7 @@
           "data"
         ],
         "economia": null,
+        "pais_por": null,
         "reparto": "izquierda",
         "una_cola": false,
         "dos_colas": true,
@@ -1513,6 +1557,6 @@
     "aviso": "sin etiqueta de país; LW es un modelo solo de Estados Unidos",
     "bytes": 138029,
     "sha256": "8805e0fe70dd2701ac92eecda8c632457754ffffa5a6d66728be56917092841a",
-    "actualizado_utc": "2026-12-18T01:32:42Z"
+    "actualizado_utc": "2026-12-18T07:19:37Z"
   }
 }

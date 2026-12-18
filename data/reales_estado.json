@@ -1,7 +1,7 @@
 {
-  "ejecucion_utc": "2026-12-18T01:32:42Z",
+  "ejecucion_utc": "2026-12-18T07:19:37Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
-  "version": "tipos_reales v1 (18-dic-2026)",
+  "version": "tipos_reales v1.1 (18-dic-2026)",
   "peticiones": [
     {
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv",
@@ -37,8 +37,8 @@
     "filas": 11456,
     "columnas": 27,
     "unidades": "puntos porcentuales",
-    "cuadres_buenos": 0,
-    "cuadres_probados": 0,
+    "cuadres_buenos": 12,
+    "cuadres_probados": 12,
     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/DKW_updates.csv"
   },
   "rstar": {
@@ -47,7 +47,7 @@
       "ultimo_trimestre": "2026Q3",
       "rstar": 1.0939,
       "filas": 263,
-      "aviso": "sin etiqueta de país en ninguna columna: se toma la primera de r* (por cotejar)"
+      "aviso": null
     },
     "LW": {
       "resultado": "OK",

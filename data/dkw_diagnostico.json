@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-18T01:32:42Z",
+  "actualizado_utc": "2026-12-18T07:19:38Z",
   "bytes": 4650672,
   "sha256": "435fca1f034d9a254c07182eb0a5973274249ad6eca4107a6efe49891d31c60f",
   "lineas_previas": [
@@ -76,111 +76,138 @@
   "lectura_de_columnas": {
     "exp.real.short.rate.5": {
       "horizonte": "5",
-      "componente": null
+      "componente": "tipo_real_esperado",
+      "medida": null
     },
     "exp.inflation.5": {
       "horizonte": "5",
-      "componente": null
+      "componente": "inflacion_esperada",
+      "medida": null
     },
     "real.term.prem.5": {
       "horizonte": "5",
-      "componente": null
+      "componente": "prima_plazo_real",
+      "medida": null
     },
     "inflation.risk.prem.5": {
       "horizonte": "5",
-      "componente": null
+      "componente": "prima_riesgo_inflacion",
+      "medida": null
     },
     "tips.liq.prem.5": {
       "horizonte": "5",
-      "componente": "prima_liquidez_tips"
+      "componente": "prima_liquidez_tips",
+      "medida": null
     },
     "nominal.yield.raw.5": {
       "horizonte": "5",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "observada"
     },
     "nominal.yield.fitted.5": {
       "horizonte": "5",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "modelo"
     },
     "ic.raw.5": {
       "horizonte": "5",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "observada"
     },
     "ic.fitted.5": {
       "horizonte": "5",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "modelo"
     },
     "exp.real.short.rate.10": {
       "horizonte": "10",
-      "componente": null
+      "componente": "tipo_real_esperado",
+      "medida": null
     },
     "exp.inflation.10": {
       "horizonte": "10",
-      "componente": null
+      "componente": "inflacion_esperada",
+      "medida": null
     },
     "real.term.prem.10": {
       "horizonte": "10",
-      "componente": null
+      "componente": "prima_plazo_real",
+      "medida": null
     },
     "inflation.risk.prem.10": {
       "horizonte": "10",
-      "componente": null
+      "componente": "prima_riesgo_inflacion",
+      "medida": null
     },
     "tips.liq.prem.10": {
       "horizonte": "10",
-      "componente": "prima_liquidez_tips"
+      "componente": "prima_liquidez_tips",
+      "medida": null
     },
     "nominal.yield.raw.10": {
       "horizonte": "10",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "observada"
     },
     "nominal.yield.fitted.10": {
       "horizonte": "10",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "modelo"
     },
     "ic.raw.10": {
       "horizonte": "10",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "observada"
     },
     "ic.fitted.10": {
       "horizonte": "10",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "modelo"
     },
     "exp.real.short.rate.5f5": {
       "horizonte": "5a10",
-      "componente": null
+      "componente": "tipo_real_esperado",
+      "medida": null
     },
     "exp.inflation.5f5": {
       "horizonte": "5a10",
-      "componente": null
+      "componente": "inflacion_esperada",
+      "medida": null
     },
     "real.term.prem.5f5": {
       "horizonte": "5a10",
-      "componente": null
+      "componente": "prima_plazo_real",
+      "medida": null
     },
     "inflation.risk.prem.5f5": {
       "horizonte": "5a10",
-      "componente": null
+      "componente": "prima_riesgo_inflacion",
+      "medida": null
     },
     "tips.liq.prem.5f5": {
       "horizonte": "5a10",
-      "componente": "prima_liquidez_tips"
+      "componente": "prima_liquidez_tips",
+      "medida": null
     },
     "nominal.yield.raw.5f5": {
       "horizonte": "5a10",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "observada"
     },
     "nominal.yield.fitted.5f5": {
       "horizonte": "5a10",
-      "componente": "rendimiento_nominal"
+      "componente": "rendimiento_nominal",
+      "medida": "modelo"
     },
     "ic.raw.5f5": {
       "horizonte": "5a10",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "observada"
     },
     "ic.fitted.5f5": {
       "horizonte": "5a10",
-      "componente": "compensacion_inflacion"
+      "componente": "compensacion_inflacion",
+      "medida": "modelo"
     }
   },
   "mediana_absoluta_ultimo_ano": {
