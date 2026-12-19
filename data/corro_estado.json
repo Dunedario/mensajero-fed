@@ -1,25 +1,25 @@
 {
-  "ejecucion_utc": "2026-12-18T15:40:36Z",
+  "ejecucion_utc": "2026-12-19T07:02:58Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "version": "corro_brent v1.0.2 (18-dic-2026)",
   "peticiones": [
     {
       "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-23T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
       "http": 200,
-      "bytes": 7282,
+      "bytes": 9049,
       "tipo": "application/json;charset=utf-8",
-      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjRFeFNqa1B6WVZFcW8zc0hLRzREWEcycnFET0U---gzioe-je97nweyKBBbNZp0aaxSonZjQ--gzip--gzip\"",
-      "last_modified": "Wed, 16 Dec 2026 20:30:09 GMT",
-      "sha256": "87e627e6c65ba9ee0335140c48d6b26b869632d14c65cf367a01eb85c599d5a6"
+      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjVFeFNqa1B6WVZFcW8zc0hLRzREWEcycnFET0U---gzioe-je97nweyKBBbNZp0aaxSonZjQ--gzip--gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 20:30:16 GMT",
+      "sha256": "78e043ba1b102d5cdc547cbe43590c424fa8df8ec6d40e03659df0c82acb77d5"
     },
     {
       "url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-23T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
       "http": 200,
-      "bytes": 7287,
+      "bytes": 9086,
       "tipo": "application/json;charset=utf-8",
-      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjRmS0V4UC1ranlsUXZ4bkRHZ1IwNmFMQXp4dWM---gziqVZPAhV4WVb_b37qYxndRacAsdiA--gzip--gzip\"",
-      "last_modified": "Wed, 16 Dec 2026 20:30:09 GMT",
-      "sha256": "7a4e2af507c1eb5a10a8770f8d0799d7bbe02abe6f0098504addaaa44d1fadaf"
+      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjVmS0V4UC1ranlsUXZ4bkRHZ1IwNmFMQXp4dWM---gziqVZPAhV4WVb_b37qYxndRacAsdiA--gzip--gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 20:30:16 GMT",
+      "sha256": "6f2c6ccc87f729d4045a2c573aaff3b526f30af645908143789cbc7c8254138a"
     },
     {
       "url": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv",
@@ -43,14 +43,14 @@
   "cftc": {
     "resultado": "OK",
     "via": "API de la CFTC (solo futuros)",
-    "registros": 12,
-    "informes_nuevos": 0
+    "registros": 15,
+    "informes_nuevos": 3
   },
   "cftc_opc": {
     "resultado": "OK",
     "via": "API de la CFTC (futuros y opciones)",
-    "registros": 12,
-    "informes_nuevos": 0
+    "registros": 15,
+    "informes_nuevos": 3
   },
   "precios": {
     "resultado": "OK",
@@ -69,5 +69,5 @@
     "motivo": "sin precio propio: Cboe rechaza el acceso automático a su cadena de opciones y las condiciones de CME prohíben el acceso con robots y la publicación de sus datos; El Sesgo y La Cola Derecha se leen por la prensa, y aquí queda la delta de las opciones de los fondos, que es posición y no precio"
   },
   "resultado": "OK",
-  "informes_guardados": 612
+  "informes_guardados": 618
 }
