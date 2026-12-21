@@ -1,9 +1,9 @@
 {
   "cftc_api": {
-    "registros": 15,
-    "filas_leidas": 15,
+    "registros": 12,
+    "filas_leidas": 12,
     "de_otra_base": 0,
-    "desde": "2026-11-23",
+    "desde": "2026-11-25",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -26,10 +26,10 @@
     ]
   },
   "cftc_api_opc": {
-    "registros": 15,
-    "filas_leidas": 15,
+    "registros": 12,
+    "filas_leidas": 12,
     "de_otra_base": 0,
-    "desde": "2026-11-23",
+    "desde": "2026-11-25",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -47,7 +47,8 @@
       "swap__positions_short_all",
       "swap__positions_spread_all",
       "swap_positions_long_all",
-      "traders_m_money_long_all"
+      "traders_m_money_long_all",
+      "traders_m_money_short_all"
     ]
   },
   "precios": {
@@ -68,5 +69,5 @@
       "ultima_fecha": "2026-12-15"
     }
   },
-  "actualizado_utc": "2026-12-19T07:02:58Z"
+  "actualizado_utc": "2026-12-21T07:39:18Z"
 }
