@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2026-12-24T11:11:51Z",
+  "ejecucion_utc": "2026-12-24T11:38:38Z",
   "fuente": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "revision": "2026-12-24 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*), El Corro del Brent (v1.0.2) y El Correo Diario con La Sirena (v1.0.1)",

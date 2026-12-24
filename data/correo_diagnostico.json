@@ -33,76 +33,6 @@
    "swap_positions_long_all"
   ]
  },
- "ebp": {
-  "cabecera": [
-   "date",
-   "gz_spread",
-   "ebp",
-   "est_prob"
-  ],
-  "filas": 647,
-  "columnas_leidas": {
-   "ebp": 2,
-   "probabilidad_de_recesion": 3,
-   "diferencial_gz": 1
-  },
-  "ultima_fila": [
-   "2026-11-01",
-   "1.084729713000313",
-   "-0.07229472449092134",
-   "0.1741625372468493"
-  ]
- },
- "fci_3a": {
-  "cabecera": [
-   "date",
-   "fci_g_index_baseline",
-   "ffr",
-   "10yr_treasury",
-   "mortgage_rate",
-   "bbb",
-   "stock_market",
-   "house_prices",
-   "dollar"
-  ],
-  "filas": 443,
-  "columnas_leidas": {
-   "fci_g_3a": 1
-  },
-  "ultima_fila": [
-   "2026-11-30",
-   "-0.413134065798088",
-   "-0.0107731322892341",
-   "-0.00302129123728667",
-   "0.1514772603436",
-   "-0.00258121399548789"
-  ]
- },
- "fci_1a": {
-  "cabecera": [
-   "date",
-   "fci_g_index_one_year_lookback",
-   "ffr",
-   "10yr_treasury",
-   "mortgage_rate",
-   "bbb",
-   "stock_market",
-   "house_prices",
-   "dollar"
-  ],
-  "filas": 443,
-  "columnas_leidas": {
-   "fci_g_1a": 1
-  },
-  "ultima_fila": [
-   "2026-11-30",
-   "0.160718663903856",
-   "0.0056352486666566",
-   "-0.0120078930536196",
-   "0.19505227240695",
-   "0.0913542315987588"
-  ]
- },
  "h41": {
   "miercoles": "2026-12-16",
   "filas": {
@@ -214,41 +144,7 @@
   "operaciones": 8,
   "fechas": 8
  },
- "ofr": {
-  "cabecera": [
-   "date",
-   "ofr_fsi",
-   "credit",
-   "equity_valuation",
-   "safe_assets",
-   "funding",
-   "volatility",
-   "united_states",
-   "other_advanced_economies",
-   "emerging_markets"
-  ],
-  "filas": 6828,
-  "columnas_leidas": {
-   "fsi": 1,
-   "credito": 2,
-   "valoracion_de_bolsa": 3,
-   "activos_refugio": 4,
-   "financiacion": 5,
-   "volatilidad": 6,
-   "eeuu": 7,
-   "otras_avanzadas": 8,
-   "emergentes": 9
-  },
-  "ultima_fila": [
-   "2026-12-21",
-   "-2.236",
-   "-0.77",
-   "-0.367",
-   "-0.304",
-   "-0.173"
-  ]
- },
- "actualizado_utc": "2026-12-24T11:12:06Z",
+ "actualizado_utc": "2026-12-24T11:38:53Z",
  "peticiones": [
   {
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=cftc_contract_market_code+in%28%2713874A%27%2C%271170E1%27%2C%27042601%27%2C%27043602%27%2C%27099741%27%2C%27097741%27%2C%27092741%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=8000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Copen_interest_all%2Cdealer_positions_long_all%2Cdealer_positions_short_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short",
@@ -270,30 +166,15 @@
   },
   {
    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv",
-   "http": 200,
-   "bytes": 44772,
-   "tipo": "application/octet-stream",
-   "etag": "\"74e8c6218189dd1:0\"",
-   "last_modified": "Fri, 11 Dec 2026 15:06:00 GMT",
-   "sha256": "99de1986c02484dbe21e2918f358a8d1a1d59ae4973ed4584b952575629f8d71"
+   "http": 304
   },
   {
    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/fci_g_public_monthly_3yr.csv",
-   "http": 200,
-   "bytes": 72319,
-   "tipo": "application/octet-stream",
-   "etag": "\"2644c2fa5b91dd1:0\"",
-   "last_modified": "Mon, 21 Dec 2026 15:00:12 GMT",
-   "sha256": "5f63fa4edf64678b31e97da3dc930409f4f281b811463c913b1c8c0cc262212d"
+   "http": 304
   },
   {
    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/fci_g_public_monthly_1yr.csv",
-   "http": 200,
-   "bytes": 72658,
-   "tipo": "application/octet-stream",
-   "etag": "\"7d77c7fa5b91dd1:0\"",
-   "last_modified": "Mon, 21 Dec 2026 15:00:12 GMT",
-   "sha256": "7068f133a1591bf0bc6a47a9ddeb3de57543d261f127085d25174e38a5a8b526"
+   "http": 304
   },
   {
    "url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
@@ -302,119 +183,61 @@
    "tipo": "text/html",
    "etag": null,
    "last_modified": "Thu, 17 Dec 2026 21:30:02 GMT",
-   "sha256": "83e7a38917412c63e13b64dc385ff017f7f20bfb046eb1db1901261cf387520a"
+   "sha256": "4f210a3bd60073c1dad2e184ad45c88330eb2880a8287cf0f348f72c2449ee1d"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261217/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260924/",
    "http": 200,
-   "bytes": 681261,
+   "bytes": 702351,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 17 Dec 2026 21:30:02 GMT",
-   "sha256": "0114372c3906c38a5a6b53c57d2ab7aa96933ce6a098c9419e82118ba337663f"
+   "last_modified": "Thu, 24 Sep 2026 20:30:00 GMT",
+   "sha256": "96034ac4e6e6b740974420517fd89d71d777d8e1afa6e492a9234f39ce0b17a8"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261210/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260917/",
    "http": 200,
-   "bytes": 681061,
+   "bytes": 702301,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 10 Dec 2026 21:30:08 GMT",
-   "sha256": "78ff362a303c476d07d8b219311b16e287b3019654f0546e4cbcc079ec314dbf"
+   "last_modified": "Thu, 17 Sep 2026 20:30:14 GMT",
+   "sha256": "edf2cf36d27980245ba5cb97e5d9106e94264f29128b0f4bcf21aef3c832e4cc"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261203/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260910/",
    "http": 200,
-   "bytes": 681346,
+   "bytes": 702181,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 03 Dec 2026 21:30:09 GMT",
-   "sha256": "c39c717e29c365b8aaa94c22ef71fb44a5b7332204b2887bdf05c1ab746a0a41"
+   "last_modified": "Thu, 10 Sep 2026 20:30:02 GMT",
+   "sha256": "2616ecf85824f4a44bdd44be42bc044bf4eebf924db9e4bd6f88a00cc6e5c8ad"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261126/",
-   "http": 404
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261127/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260903/",
    "http": 200,
-   "bytes": 681241,
+   "bytes": 702431,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Fri, 27 Nov 2026 21:30:12 GMT",
-   "sha256": "09ab34e9089521456dd1ff5be02070caae35ce579c9b9635cfdceb1c1d53655f"
+   "last_modified": "Thu, 03 Sep 2026 20:30:12 GMT",
+   "sha256": "d08ae07028fdf11a88b31a121f0f11af892edda096410965b17e0dde0b8cb889"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261119/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260827/",
    "http": 200,
-   "bytes": 681091,
+   "bytes": 702190,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 19 Nov 2026 21:30:01 GMT",
-   "sha256": "e356e8200d29fa936aaa4d3c2f4a88415c5803d8452cfa71a6ca27d506fcab26"
+   "last_modified": "Thu, 27 Aug 2026 20:30:02 GMT",
+   "sha256": "3081e4f07c0b4c09865fc8ee1bbebcabb782b0441559d9e52398c884bba5e76c"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20261112/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260820/",
    "http": 200,
-   "bytes": 680257,
+   "bytes": 702370,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 12 Nov 2026 21:30:12 GMT",
-   "sha256": "d0c7aec9127fb9639bba64591a0433152d7557bac22dcacfce88203e75c00017"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261105/",
-   "http": 200,
-   "bytes": 680507,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 05 Nov 2026 21:30:15 GMT",
-   "sha256": "93d837d436dc31b4e5c960e0357d04065eb7dd04cb3d556407824412e5c670e4"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261029/",
-   "http": 200,
-   "bytes": 680660,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 29 Oct 2026 20:30:03 GMT",
-   "sha256": "bd0e05c18990e95396ccc622e95337c6e4e66ebca77d98e6e19cf6ed13f5cd6d"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261022/",
-   "http": 200,
-   "bytes": 683092,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 22 Oct 2026 20:30:13 GMT",
-   "sha256": "50b7a31bd9413c6a1c76bc7c5a4df439e953b76b40f85c0bb236215307459579"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261015/",
-   "http": 200,
-   "bytes": 701994,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 15 Oct 2026 20:29:59 GMT",
-   "sha256": "6256359cf56003f48f20ff344486b865be79f8afa83641bba426d77127145efd"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261008/",
-   "http": 200,
-   "bytes": 702094,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 08 Oct 2026 20:30:04 GMT",
-   "sha256": "a6c0e1e33b78392c2ee8b24cdd696e4e55cd5574509a7a8a12b40268746293a0"
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20261001/",
-   "http": 200,
-   "bytes": 702202,
-   "tipo": "text/html",
-   "etag": null,
-   "last_modified": "Thu, 01 Oct 2026 20:30:02 GMT",
-   "sha256": "1523009987b75560dc814969b054042c1291e16d69274256a78a968fd1054a16"
+   "last_modified": "Thu, 20 Aug 2026 20:30:14 GMT",
+   "sha256": "a01cfd413ff76a1819a2114c1be57e66ae8b428e8fa77e8ec9b8996410ef801e"
   },
   {
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?fields=record_date%2Caccount_type%2Cclose_today_bal%2Copen_today_bal&filter=record_date%3Agte%3A2026-12-12&sort=record_date&format=json&page%5Bsize%5D=10000",
@@ -454,12 +277,7 @@
   },
   {
    "url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-   "http": 200,
-   "bytes": 519911,
-   "tipo": "text/csv",
-   "etag": "\"d4f59ae796958182b7139a9402f54afc\"",
-   "last_modified": "Wed, 23 Dec 2026 15:00:16 GMT",
-   "sha256": "81db6c2139407690ab6cc19485c3e77d4e6e4b700fb3474534858f509687f71a"
+   "http": 304
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ejecucion_utc": "2026-12-24T11:12:06Z",
+ "ejecucion_utc": "2026-12-24T11:38:53Z",
  "agente": "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)",
  "version": "correo_diario v1.0.1 (24-dic-2026)",
  "cftc_financieros": {
@@ -13,28 +13,22 @@
   "informes_nuevos": 0
  },
  "junta_ebp": {
-  "resultado": "OK",
-  "filas": 647,
-  "datos_nuevos": 1932,
-  "sin_cambios_en_el_fichero": false
+  "resultado": "SIN CAMBIOS",
+  "http": 304
  },
  "junta_fci_3a": {
-  "resultado": "OK",
-  "filas": 443,
-  "datos_nuevos": 442,
-  "sin_cambios_en_el_fichero": false
+  "resultado": "SIN CAMBIOS",
+  "http": 304
  },
  "junta_fci_1a": {
-  "resultado": "OK",
-  "filas": 443,
-  "datos_nuevos": 441,
-  "sin_cambios_en_el_fichero": false
+  "resultado": "SIN CAMBIOS",
+  "http": 304
  },
  "h41": {
   "resultado": "OK",
-  "informes_leidos": 13,
-  "datos_nuevos": 120,
-  "semanas_por_recuperar": 148,
+  "informes_leidos": 7,
+  "datos_nuevos": 60,
+  "semanas_por_recuperar": 142,
   "fallos": []
  },
  "tesoro": {
@@ -62,10 +56,8 @@
   "resultado": "OK"
  },
  "ofr": {
-  "resultado": "OK",
-  "filas": 6828,
-  "datos_nuevos": 53262,
-  "sin_cambios_en_el_fichero": false
+  "resultado": "SIN CAMBIOS",
+  "http": 304
  },
  "series": 108,
  "sirena": {
@@ -77,8 +69,9 @@
    "MANOS EXTREMAS · euro: los fondos apalancados están en extremo vendedor (-80125 contratos netos, el -9.43 % de los abiertos; percentil 0.6 de tres años, informe del 2026-12-21). Sola es lectura: cuenta si el precio la acompaña."
   ],
   "envio": {
-   "enviado": false,
-   "motivo": "sin credencial de GitHub: la ejecución no es la del repositorio"
+   "enviado": true,
+   "numero": 1,
+   "direccion": "https://github.com/Dunedario/mensajero-fed/issues/1"
   }
  },
  "resultado": "OK",
