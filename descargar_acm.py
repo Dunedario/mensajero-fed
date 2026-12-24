@@ -15,6 +15,13 @@ tiempo, se acorta o no empieza, y lo deja escrito en data/reales_estado.json.
 Desde el 18-dic-2026 cierra la ejecución El Corro del Brent (corro_brent.py): las posiciones de los
 fondos en el crudo (los dos informes semanales de la CFTC), el interés abierto y los precios del Brent
 y del WTI de la EIA. En su propio recinto y con el mismo reloj; lo deja escrito en data/corro_estado.json.
+
+Desde el 24-dic-2026, lo último de todo, El Correo Diario (correo_diario.py): un solo fichero con las
+series públicas que las reglas leen —posiciones de los fondos en diez mercados, la prima excedente del
+bono y el FCI-G de la Junta, el balance semanal de la Fed, la cuenta y las subastas del Tesoro, los
+tipos a un día de la Fed de Nueva York y el índice de tensión de la OFR—, ya medidas, con su tabla de
+pulso; y La Sirena (sirena.py), que abre un aviso en el repositorio cuando algo se sale de lo
+corriente. En su propio recinto y con el mismo reloj; lo deja escrito en data/correo_estado.json.
 """
 import hashlib
 import io
@@ -30,12 +37,14 @@ import pandas as pd
 
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
-REVISION = "2026-12-18 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*) y El Corro del Brent (v1.0.2)"
+REVISION = ("2026-12-24 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*), El Corro del Brent (v1.0.2) "
+            "y El Correo Diario con La Sirena (v1.0)")
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
 INICIO = time.monotonic()
 FIN_TIPOS_REALES = 12 * 60  # segundos desde el arranque; el flujo de GitHub corta a los 15 minutos
-FIN_CORRO = 13 * 60 + 30   # El Corro del Brent, el último: deja minuto y medio para guardar los datos
+FIN_CORRO = 12 * 60 + 45   # El Corro del Brent
+FIN_CORREO = 13 * 60 + 30  # El Correo Diario, el último: deja minuto y medio para guardar los datos
 
 
 def ahora():
@@ -130,6 +139,7 @@ def main():
     leer_la_cinta()
     leer_los_tipos_reales()
     leer_el_corro()
+    leer_el_correo()
     return 0
 
 
@@ -158,6 +168,15 @@ def leer_el_corro():
         corro_brent.main(hasta=INICIO + FIN_CORRO)
     except Exception as e:
         print(f"Corro del Brent: {type(e).__name__}: {e}")
+
+
+def leer_el_correo():
+    """El Correo Diario y La Sirena cierran la ejecución, en su propio recinto y con el mismo reloj."""
+    try:
+        import correo_diario
+        correo_diario.main(hasta=INICIO + FIN_CORREO)
+    except Exception as e:
+        print(f"Correo diario: {type(e).__name__}: {e}")
 
 
 if __name__ == "__main__":
