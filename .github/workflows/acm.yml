@@ -8,10 +8,13 @@ on:
     branches: [main]
     paths:
       - "descargar_acm.py"
+      - "correo_diario.py"
+      - "sirena.py"
       - ".github/workflows/**"
 
 permissions:
   contents: write
+  issues: write   # La Sirena abre un aviso cuando algo se sale de lo corriente
 
 concurrency:
   group: mensajero-acm
@@ -30,6 +33,8 @@ jobs:
         run: pip install --disable-pip-version-check pandas xlrd openpyxl
       - name: Descargar la prima ACM
         run: python descargar_acm.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # solo para que La Sirena abra avisos en este repositorio
       - name: Guardar los datos
         run: |
           git config user.name "github-actions[bot]"
