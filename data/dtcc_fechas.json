@@ -396,5 +396,19 @@
     },
     "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip",
     "lectura": 2
+  },
+  "2026-12-23": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_23.csv",
+    "filas": 1073,
+    "coincidencias": {
+      "Microsoft": 14,
+      "Oracle": 4,
+      "Meta": 4,
+      "Amazon": 4,
+      "Alphabet": 1
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip",
+    "lectura": 2
   }
 }

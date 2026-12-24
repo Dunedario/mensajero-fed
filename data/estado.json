@@ -1,13 +1,13 @@
 {
-  "ejecucion_utc": "2026-12-23T07:23:13Z",
+  "ejecucion_utc": "2026-12-24T07:23:37Z",
   "fuente": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "revision": "2026-12-18 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*) y El Corro del Brent (v1.0.2)",
   "http": 200,
-  "bytes": 10188288,
-  "sha256": "3d69a21cc2fb08f7ab2fd90cd255026301d1733a28c76b14fe068185f5fa6dc2",
+  "bytes": 10188800,
+  "sha256": "869dba7dabb6f453b56d91cef21ec1cb83be721f0aae361e221bac452f491d41",
   "avisos": [],
   "resultado": "OK",
-  "ultima_fecha": "2026-12-21",
-  "filas": 16344
+  "ultima_fecha": "2026-12-22",
+  "filas": 16345
 }

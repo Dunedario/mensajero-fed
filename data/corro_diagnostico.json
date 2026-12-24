@@ -1,7 +1,7 @@
 {
   "cftc_api": {
-    "registros": 12,
-    "filas_leidas": 12,
+    "registros": 15,
+    "filas_leidas": 15,
     "de_otra_base": 0,
     "desde": "2026-11-25",
     "con_seleccion": true,
@@ -26,8 +26,8 @@
     ]
   },
   "cftc_api_opc": {
-    "registros": 12,
-    "filas_leidas": 12,
+    "registros": 15,
+    "filas_leidas": 15,
     "de_otra_base": 0,
     "desde": "2026-11-25",
     "con_seleccion": true,
@@ -57,17 +57,17 @@
         "DATE",
         "PRICE"
       ],
-      "valores": 9152,
-      "ultima_fecha": "2026-12-15"
+      "valores": 9157,
+      "ultima_fecha": "2026-12-22"
     },
     "wti": {
       "cabecera": [
         "DATE",
         "PRICE"
       ],
-      "valores": 9566,
-      "ultima_fecha": "2026-12-15"
+      "valores": 9571,
+      "ultima_fecha": "2026-12-22"
     }
   },
-  "actualizado_utc": "2026-12-23T07:23:25Z"
+  "actualizado_utc": "2026-12-24T07:23:47Z"
 }
