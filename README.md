@@ -2,9 +2,9 @@
 
 Descarga automática de datos públicos que no se pueden leer cómodamente por otros medios y los guarda como texto (CSV y JSON), para poder leerlos sin abrir Excel ni páginas web.
 
-El programa se identifica siempre con su propio nombre (`mensajero-fed/1.1`) y, si una fuente rechaza la descarga, no insiste: deja constancia del rechazo y termina.
+El programa se identifica siempre con su propio nombre (`mensajero-fed/1.1`; El Correo Diario, `mensajero-fed/1.2`) y, si una fuente rechaza la descarga, no insiste: deja constancia del rechazo y termina.
 
-- Calendario: `.github/workflows/acm.yml` (de lunes a sábado a las 06:17 UTC; también a mano y cada vez que cambia `descargar_acm.py`).
+- Calendario: `.github/workflows/acm.yml` (de lunes a sábado a las 06:17 UTC; también a mano y cada vez que cambian `descargar_acm.py`, `correo_diario.py` o `sirena.py`).
 
 ## 1. La prima por plazo ACM (Fed de Nueva York)
 
@@ -106,6 +106,32 @@ Lo que no trae, y por qué:
 Limitaciones: el informe es semanal y sale con varios días de retraso; solo cuenta lo que pasa por bolsa, no las permutas privadas; la delta de las opciones mezcla opciones de compra compradas con opciones de venta vendidas, porque las dos pesan hacia el mismo lado; los precios son al contado (EIA, con unos tres días de retraso), no los de los futuros; el interés abierto de opciones cae cada mes al vencer las opciones y se rehace después, así que su cambio semanal solo se compara con la misma altura del mes; y los cuatro relojes son una estimación sencilla de por dónde andan los seguidores de tendencia, no un dato de mercado.
 
 Fuentes y derechos: U.S. Commodity Futures Trading Commission y U.S. Energy Information Administration, dominio público de Estados Unidos. Los precios de la EIA se toman del espejo `datasets/oil-prices`, publicado con la licencia Open Data Commons Public Domain Dedication and License (PDDL) 1.0. Regla de la casa: de una fuente no se pide nada sin haber leído antes sus condiciones de uso.
+
+## 5. El Correo Diario y La Sirena: un solo fichero al día y un aviso cuando algo se sale de lo corriente (desde el 24-dic-2026)
+
+Los cuatro módulos anteriores traen cada uno su dato. Este trae el correo de toda la casa: reúne en un solo fichero las series públicas que una mesa mira cada día, ya medidas, de modo que quien lo lee no tiene que capturar cifras una a una. No decide nada: son lecturas estadísticas sobre datos públicos, y ningún umbral de ninguna cartera vive aquí.
+
+Qué trae, y de dónde:
+
+- **El corro general.** Las posiciones de los fondos en diez mercados, del informe semanal de la CFTC: los futuros del S&P 500, del VIX (el índice del miedo), de los bonos del Tesoro a dos y a diez años, del euro, del yen y del franco suizo (informe de futuros financieros), y el oro, la plata y el cobre (informe desagregado). De cada uno, el neto de los fondos, lo que pesa sobre los contratos abiertos y en qué punto de sus tres últimos años está. Una posición extrema, sola, es una lectura: solo cuenta acompañada del precio, que no vive en este repositorio.
+- **El apetito y el viento de cara.** Dos series mensuales de la Junta de la Reserva Federal: la prima excedente del bono (EBP: lo que el crédito paga de más una vez descontado el riesgo de impago, que mide el miedo de quien presta), con la probabilidad de recesión que la Junta deduce de ella, y el índice FCI-G, que traduce las condiciones financieras en puntos de crecimiento que restan o suman.
+- **El embalse.** El balance semanal de la Reserva Federal (informe H.4.1): reservas de los bancos, cuenta del Tesoro, repo inverso, cartera de valores y billetes. Y, cada día, el saldo de la cuenta del Tesoro y las subastas de bonos (datos abiertos del Tesoro) y los tipos a un día y la ventanilla de repo inverso de la Fed de Nueva York. La historia del H.4.1 se recupera poco a poco, seis informes por ejecución, hasta tener tres años.
+- **El estrés.** El índice de tensión financiera de la OFR, la oficina de investigación financiera del Tesoro, con sus cinco familias y sus tres regiones.
+
+Con todo ello el programa calcula tres cosas. **El catalejo**: cuánto se movió cada serie en la semana, medido en lo que suele moverse (su propia historia de tres años), las diez mayores sorpresas, los máximos y mínimos de un año y las parejas de series que suelen ir juntas y esta semana se han separado. **La tabla de pulso**: los días que lleva cada fuente sin dato nuevo. Y **La Sirena** (`sirena.py`): si una fuente enmudece, una serie da una sorpresa de cuatro veces su movimiento habitual, una posición entra en el 2,5 % más extremo de sus tres años o una subasta sale floja, abre un aviso («issue») en este repositorio, que GitHub envía por correo a su dueño. Como mucho uno por ejecución, y solo con lo nuevo.
+
+- Programas: `correo_diario.py` y `sirena.py`, llamados al final de `descargar_acm.py`, en su propio recinto (si fallan, lo anterior ya está guardado) y con el reloj de toda la ejecución. Solo usan la biblioteca estándar de Python. La Sirena usa la credencial que el propio flujo de GitHub le presta para abrir avisos (`issues: write`) y no la escribe en ningún fichero.
+
+Archivos que produce:
+
+- `data/correo_diario.json`: el fichero del día: tabla de pulso, series medidas (con su nombre en palabras corrientes), catalejo, manos, subastas y avisos.
+- `data/correo_cot.csv`, `correo_junta.csv`, `correo_h41.csv`, `correo_tesoro.csv`, `correo_nyfed.csv` y `correo_ofr.csv`: la historia, una fila por serie y fecha (`serie, fecha, valor`).
+- `data/correo_subastas.csv`: las subastas de bonos y obligaciones del Tesoro, con su cobertura y el reparto entre compradores.
+- `data/correo_estado.json`, `correo_diagnostico.json` y `correo_fuentes.json`: resultado de la ejecución, muestras de cada fuente y huella de cada fichero. `data/sirena_estado.json`: los avisos en vigor.
+
+Lo que no trae, y por qué: precios de bolsa o de futuros, ni nada de FRED, de ICE, de CME o de Cboe, cuyas condiciones no dejan archivar o automatizar sus datos; eso se lee en sesión.
+
+Fuentes, derechos y condiciones leídas antes de entrar (24-dic-2026): U.S. Commodity Futures Trading Commission, dominio público; Board of Governors of the Federal Reserve System, dominio público (la EBP y el FCI-G son productos de investigación de su personal, que pueden revisarse o dejar de publicarse); U.S. Department of the Treasury, Bureau of the Fiscal Service, Fiscal Data, que ofrece sus datos sin restricción, sin clave ni registro; Federal Reserve Bank of New York, Markets Data API, cuyas condiciones permiten el acceso automático que no dañe la web y la copia y distribución de sus datos; Office of Financial Research, «OFR Financial Stress Index», obra de empleados federales, que pide que se cite.
 
 ---
 
