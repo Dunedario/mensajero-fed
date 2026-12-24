@@ -1,33 +1,33 @@
 {
- "ejecucion_utc": "2026-12-24T11:03:59Z",
+ "ejecucion_utc": "2026-12-24T11:12:06Z",
  "agente": "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)",
- "version": "correo_diario v1.0 (24-dic-2026)",
+ "version": "correo_diario v1.0.1 (24-dic-2026)",
  "cftc_financieros": {
   "resultado": "OK",
-  "registros": 1540,
-  "informes_nuevos": 1540
+  "registros": 35,
+  "informes_nuevos": 0
  },
  "cftc_materias": {
   "resultado": "OK",
-  "registros": 660,
-  "informes_nuevos": 660
+  "registros": 15,
+  "informes_nuevos": 0
  },
  "junta_ebp": {
   "resultado": "OK",
   "filas": 647,
-  "datos_nuevos": 1941,
+  "datos_nuevos": 1932,
   "sin_cambios_en_el_fichero": false
  },
  "junta_fci_3a": {
   "resultado": "OK",
   "filas": 443,
-  "datos_nuevos": 443,
+  "datos_nuevos": 442,
   "sin_cambios_en_el_fichero": false
  },
  "junta_fci_1a": {
   "resultado": "OK",
   "filas": 443,
-  "datos_nuevos": 443,
+  "datos_nuevos": 441,
   "sin_cambios_en_el_fichero": false
  },
  "h41": {
@@ -40,41 +40,40 @@
  "tesoro": {
   "cuenta": {
    "resultado": "OK",
-   "filas": 4192,
-   "datos_nuevos": 1048
+   "filas": 28,
+   "datos_nuevos": 0
   },
   "subastas": {
    "resultado": "OK",
-   "filas": 434,
-   "subastas_nuevas": 336
+   "filas": 14,
+   "subastas_nuevas": 0
   },
   "resultado": "OK"
  },
  "nyfed": {
   "tipos": {
    "resultado": "OK",
-   "datos_nuevos": 2091
+   "datos_nuevos": 0
   },
   "repo_inverso": {
    "resultado": "OK",
-   "datos_nuevos": 1044
+   "datos_nuevos": 0
   },
   "resultado": "OK"
  },
  "ofr": {
   "resultado": "OK",
   "filas": 6828,
-  "datos_nuevos": 61452,
+  "datos_nuevos": 53262,
   "sin_cambios_en_el_fichero": false
  },
  "series": 108,
  "sirena": {
-  "version": "sirena v1.0 (24-dic-2026)",
-  "vigentes": 3,
-  "nuevos": 3,
+  "version": "sirena v1.0.1 (24-dic-2026)",
+  "vigentes": 2,
+  "nuevos": 2,
   "avisos_de_hoy": [
-   "SORPRESA · contratos abiertos en el futuro del S&P 500 (E-mini) (cot.SP500.abiertos) se movió 4.4 veces lo que suele en una semana, a la baja; vale 1873642 el 2026-12-21.",
-   "SORPRESA · posición neta de los fondos en el futuro del S&P 500 (E-mini) (cot.SP500.fondos_neto) se movió 4.2 veces lo que suele en una semana, a la baja; vale -376183 el 2026-12-21.",
+   "FUENTE MUDA · Tesoro de EE. UU., Fiscal Data (subastas de bonos y obligaciones): 77 días sin dato nuevo (el último, del 2026-10-08). Conviene mirar si la fuente cambió de sitio o de formato.",
    "MANOS EXTREMAS · euro: los fondos apalancados están en extremo vendedor (-80125 contratos netos, el -9.43 % de los abiertos; percentil 0.6 de tres años, informe del 2026-12-21). Sola es lectura: cuenta si el precio la acompaña."
   ],
   "envio": {

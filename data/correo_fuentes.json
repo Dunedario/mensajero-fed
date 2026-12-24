@@ -3,31 +3,32 @@
   "etag": "\"74e8c6218189dd1:0\"",
   "last_modified": "Fri, 11 Dec 2026 15:06:00 GMT",
   "sha256": "99de1986c02484dbe21e2918f358a8d1a1d59ae4973ed4584b952575629f8d71",
-  "version": "correo_diario v1.0 (24-dic-2026)",
-  "visto_utc": "2026-12-24T11:04:01Z"
+  "version": "correo_diario v1.0.1 (24-dic-2026)",
+  "visto_utc": "2026-12-24T11:12:08Z"
  },
  "https://www.federalreserve.gov/econres/notes/feds-notes/fci_g_public_monthly_3yr.csv": {
   "etag": "\"2644c2fa5b91dd1:0\"",
   "last_modified": "Mon, 21 Dec 2026 15:00:12 GMT",
   "sha256": "5f63fa4edf64678b31e97da3dc930409f4f281b811463c913b1c8c0cc262212d",
-  "version": "correo_diario v1.0 (24-dic-2026)",
-  "visto_utc": "2026-12-24T11:04:03Z"
+  "version": "correo_diario v1.0.1 (24-dic-2026)",
+  "visto_utc": "2026-12-24T11:12:09Z"
  },
  "https://www.federalreserve.gov/econres/notes/feds-notes/fci_g_public_monthly_1yr.csv": {
   "etag": "\"7d77c7fa5b91dd1:0\"",
   "last_modified": "Mon, 21 Dec 2026 15:00:12 GMT",
   "sha256": "7068f133a1591bf0bc6a47a9ddeb3de57543d261f127085d25174e38a5a8b526",
-  "version": "correo_diario v1.0 (24-dic-2026)",
-  "visto_utc": "2026-12-24T11:04:04Z"
- },
- "h41_sin_informe": {
-  "jueves": []
+  "version": "correo_diario v1.0.1 (24-dic-2026)",
+  "visto_utc": "2026-12-24T11:12:11Z"
  },
  "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv": {
   "etag": "\"d4f59ae796958182b7139a9402f54afc\"",
   "last_modified": "Wed, 23 Dec 2026 15:00:16 GMT",
   "sha256": "81db6c2139407690ab6cc19485c3e77d4e6e4b700fb3474534858f509687f71a",
-  "version": "correo_diario v1.0 (24-dic-2026)",
-  "visto_utc": "2026-12-24T11:04:29Z"
- }
+  "version": "correo_diario v1.0.1 (24-dic-2026)",
+  "visto_utc": "2026-12-24T11:12:36Z"
+ },
+ "h41_sin_informe": {
+  "jueves": []
+ },
+ "h41_lector": "2"
 }
