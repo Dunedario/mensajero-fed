@@ -38,7 +38,7 @@ import pandas as pd
 URL = "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls"
 AGENTE = "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)"
 REVISION = ("2026-12-24 · prima ACM, cinta de la DTCC, tipos reales (DKW y r*), El Corro del Brent (v1.0.2) "
-            "y El Correo Diario con La Sirena (v1.0)")
+            "y El Correo Diario con La Sirena (v1.0.1)")
 DATA = Path(__file__).resolve().parent / "data"
 COLUMNAS_CLAVE = ["ACMTP02", "ACMTP05", "ACMTP10", "ACMY10", "ACMRNY10"]
 INICIO = time.monotonic()
