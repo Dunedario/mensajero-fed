@@ -1,31 +1,21 @@
 """Mensajero · El Correo Diario y La Sirena: un solo fichero al día con las series públicas que las
 reglas leen, ya medidas, y un aviso por correo cuando algo se sale de lo corriente.
 
-Qué trae y por qué:
-- EL CORRO GENERAL. El informe semanal de posiciones de los operadores de la CFTC, el regulador de
-  derivados de EE. UU.: cuántos contratos tienen comprados y vendidos los fondos en los futuros del
-  S&P 500, del VIX (el índice del miedo), de los bonos del Tesoro a dos y a diez años, del euro, del
-  yen y del franco suizo (informe de futuros financieros: fondos apalancados, gestores de activos e
-  intermediarios) y en el oro, la plata y el cobre (informe desagregado: fondos, productores y
-  bancos de permutas). El crudo lo lleva corro_brent.py. Una posición extrema, sola, es una
-  lectura: solo cuenta acompañada del precio, y el precio no vive en este repositorio.
-- EL APETITO Y EL VIENTO DE CARA. Dos series mensuales de la Junta de la Reserva Federal: la prima
-  excedente del bono (EBP, lo que el crédito paga de más una vez descontado el riesgo de impago;
-  mide el miedo de quien presta) con la probabilidad de recesión que la Junta deduce de ella, y el
-  índice FCI-G, que traduce las condiciones financieras en puntos de crecimiento que restan o suman.
-- EL EMBALSE. El balance semanal de la Reserva Federal (informe H.4.1): las reservas de los bancos,
-  la cuenta del Tesoro, el repo inverso, la cartera de valores y los billetes. Con él, cada día, el
-  saldo de la cuenta del Tesoro y las subastas de bonos (datos abiertos del Tesoro) y los tipos a
-  un día y la ventanilla de repo inverso de la Fed de Nueva York.
-- EL ESTRÉS. El índice de tensión financiera de la OFR, la oficina de investigación financiera del
-  Tesoro, con sus cinco familias y sus tres regiones.
-- EL CATALEJO. Con todo lo anterior, cuánto se ha movido cada serie en la semana medido en lo que
-  suele moverse (su propia historia de tres años), las diez mayores sorpresas, los máximos y
-  mínimos de un año y las parejas que suelen ir juntas y esta semana se han separado.
-- LA TABLA DE PULSO. Los días que lleva cada serie sin dato nuevo, para saber qué fuente calla.
-- LA SIRENA. Si algo de lo anterior salta (una fuente muda, una sorpresa grande, una posición que
-  entra en extremo, una subasta floja), sirena.py abre un aviso («issue») en este repositorio y
-  GitHub lo envía por correo a su dueño. Como mucho uno por ejecución, y solo con lo nuevo.
+Qué trae (el porqué de cada pieza, en el README, sección 5):
+- EL CORRO GENERAL: las posiciones de los fondos en diez mercados, del informe semanal de la CFTC, el
+  regulador de derivados de EE. UU. (S&P 500, VIX, bonos a dos y a diez años, euro, yen y franco
+  suizo, del informe de futuros financieros; oro, plata y cobre, del desagregado). El crudo lo lleva
+  corro_brent.py. Una posición extrema, sola, es una lectura: solo cuenta acompañada del precio.
+- EL APETITO Y EL VIENTO DE CARA: la prima excedente del bono (EBP), con la probabilidad de recesión
+  que la Junta de la Reserva Federal deduce de ella, y su índice FCI-G de condiciones financieras.
+- EL EMBALSE: el balance semanal de la Reserva Federal (H.4.1), la cuenta y las subastas del Tesoro y
+  los tipos a un día y el repo inverso de la Fed de Nueva York.
+- EL ESTRÉS: el índice de tensión financiera de la OFR, con sus familias y regiones.
+- EL CATALEJO: cuánto se movió cada serie en la semana medido en lo que suele moverse (su historia de
+  tres años), las diez mayores sorpresas, los máximos y mínimos de un año y las parejas separadas.
+- LA TABLA DE PULSO: los días que lleva cada fuente sin dato nuevo.
+- LA SIRENA (sirena.py): si algo de lo anterior salta, abre un aviso en este repositorio y GitHub lo
+  envía por correo a su dueño. Como mucho uno por ejecución, y solo con lo nuevo.
 
 Lo que NO hace: no decide nada. Todo son lecturas estadísticas sobre datos públicos; ningún umbral
 de ninguna cartera vive aquí. Tampoco trae precios de bolsa ni de futuros, ni nada de FRED, de ICE,
@@ -37,25 +27,21 @@ solo lo que le falta y pregunta antes si el fichero cambió; y si un sitio recha
 la misma ejecución. Reintenta una vez solo ante fallos de red o del servidor (5xx). Lo llama
 descargar_acm.py al final, con el reloj de toda la ejecución. Usa solo la biblioteca estándar.
 
-Archivos que produce (en data/):
-- correo_diario.json: EL fichero del día: pulso, series medidas, catalejo, manos, subastas y avisos.
-- correo_cot.csv, correo_junta.csv, correo_h41.csv, correo_tesoro.csv, correo_nyfed.csv y
-  correo_ofr.csv: la historia, una fila por serie y fecha (serie, fecha, valor). Crece sola.
-- correo_subastas.csv: las subastas de bonos y obligaciones del Tesoro.
-- correo_estado.json, correo_diagnostico.json y correo_fuentes.json: resultado de la ejecución,
-  muestras de cada fuente y la huella de cada fichero. sirena_estado.json, de sirena.py: los avisos en vigor.
+Archivos que produce (en data/): correo_diario.json, EL fichero del día (pulso, series medidas,
+catalejo, manos y subastas); la historia, una fila por serie y fecha, en correo_cot.csv,
+correo_junta.csv, correo_h41.csv, correo_tesoro.csv, correo_nyfed.csv y correo_ofr.csv, y las
+subastas en correo_subastas.csv; y correo_estado.json, correo_diagnostico.json y correo_fuentes.json
+(resultado de la ejecución, muestras de cada fuente y huella de cada fichero).
 
-Fuentes, derechos y condiciones leídas antes de entrar (24-dic-2026):
-- U.S. Commodity Futures Trading Commission (CFTC): dominio público; API abierta de su entorno
-  público de informes.
-- Board of Governors of the Federal Reserve System: dominio público; pide que se cite. La EBP y el
-  FCI-G son productos de investigación de su personal, que pueden revisarse o dejar de publicarse.
-- U.S. Department of the Treasury, Bureau of the Fiscal Service (Fiscal Data): su documentación
-  ofrece los datos «free, without restriction», para uso comercial o no, sin clave ni registro.
-- Federal Reserve Bank of New York (Markets Data API): sus condiciones de uso permiten el acceso
-  manual o automático que no dañe la web, y descargar, guardar, copiar y distribuir sus datos.
-- Office of Financial Research (OFR): obra de empleados federales, sin derechos de autor; pide que
-  se cite: Office of Financial Research, «OFR Financial Stress Index».
+Fuentes: CFTC, Junta de la Reserva Federal, Tesoro de EE. UU. (Fiscal Data), Fed de Nueva York
+(Markets Data API) y Office of Financial Research. Sus derechos y las condiciones de uso leídas
+antes de entrar (24-dic-2026), en el README, sección 5.
+
+Versión 1.0.1 (24-dic-2026). La 1.0, del mismo día, leyó bien todas las fuentes en su primera
+ejecución salvo el H.4.1: contó como cifras las llamadas de nota de algunas filas y tomó por fecha
+del informe la de un aviso. La 1.0.1 lee ese cuadro celda a celda, comprueba que sus cifras cuadran
+y rehace su historia; además da pulso a las subastas y deja fuera de las sorpresas los contratos
+abiertos, que caen en cada vencimiento trimestral.
 """
 import csv
 import hashlib
@@ -74,7 +60,8 @@ from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
 
 AGENTE = "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)"
-VERSION = "correo_diario v1.0 (24-dic-2026)"
+VERSION = "correo_diario v1.0.1 (24-dic-2026)"
+LECTOR_H41 = "2"          # si cambia la manera de leer el H.4.1, su historia se rehace desde cero
 DATA = Path(__file__).resolve().parent / "data"
 
 DIRECCIONES = {
@@ -151,7 +138,7 @@ FILAS_H41 = (
     ("repo_inverso", r"Reverse repurchase agreements"),
     ("repo_inverso_extranjero", r"Foreign official and international accounts"),
     ("valores_en_cartera", r"Securities held outright"),
-    ("repo", r"(?<!Reverse )(?<!reverse )Repurchase agreements"),
+    ("repo", r"Repurchase agreements"),
     ("credito_primario", r"Primary credit"),
     ("permutas_de_liquidez", r"Central bank liquidity swaps"),
     ("billetes", r"Currency in circulation"),
@@ -540,32 +527,62 @@ def traer_csv_fechado(cartero, series, diagnostico, clave, columnas, prefijo):
             "sin_cambios_en_el_fichero": bool(info.get("sin_cambios"))}
 
 
-def leer_h41(texto):
-    """Del cuadro 1 del H.4.1 saca, de cada fila, la media de la semana y el nivel del miércoles.
-    Cada fila trae cuatro cifras: media de la semana, cambio en la semana, cambio en el año y miércoles."""
-    sin_notas = re.sub(r"(?is)<(script|style|sup)\b.*?</\1>", " ", texto)   # fuera también las llamadas de nota
-    plano = html.unescape(re.sub(r"<[^>]+>", "\n", sin_notas))
-    plano = re.sub(r"[ \t\r\u00a0]+", " ", plano)
-    fechas = []
-    for m in re.finditer(r"\b([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}), (\d{4})\b", plano[:plano.find("Reserve balances") if "Reserve balances" in plano else 20000]):
-        fecha = fecha_iso(f"{m.group(1)} {m.group(2)}, {m.group(3)}")
-        if fecha and date.fromisoformat(fecha).weekday() == 2:
-            fechas.append(fecha)
-    if not fechas:
-        raise NoEsElFichero("no se encuentra la fecha del miércoles del informe")
-    miercoles, datos = max(fechas), {}
-    for nombre, etiqueta in FILAS_H41:
-        m = re.search(etiqueta, plano)
-        if not m:
+def texto_de_celda(celda):
+    sin_notas = re.sub(r"(?is)<(script|style|sup)\b.*?</\1>", " ", celda)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", sin_notas)).replace("\u00a0", " ")).strip()
+
+
+def numeros_de(celdas):
+    """Las cifras de una fila, con su signo, venga este pegado a la cifra o en la celda de al lado."""
+    numeros, signo = [], 1
+    for celda in celdas:
+        t = celda.replace(" ", "")
+        if t in ("+", "-", "\u2212", "\u2013"):
+            signo = 1 if t == "+" else -1
             continue
-        cola = plano[m.end():m.end() + 400]
-        cifras = re.findall(r"(?<![\w.])([+\-\u2212\u2013]?) ?(\d{1,3}(?:,\d{3})+|\d+)(?![\w.,]\d)", cola)
-        numeros = [(-1 if signo in "-\u2212\u2013" and signo else 1) * float(cifra.replace(",", "")) for signo, cifra in cifras]
-        if len(numeros) >= 4:
-            datos[nombre] = (numeros[0], numeros[3])
-    if "reservas" not in datos:
-        raise NoEsElFichero("no se encuentra la fila de las reservas")
-    return miercoles, datos
+        m = re.fullmatch(r"([+\-\u2212\u2013]?)(\d{1,3}(?:,\d{3})+|\d+)", t)
+        if m:
+            propio = -1 if m.group(1) and m.group(1) != "+" else 1
+            numeros.append(signo * propio * float(m.group(2).replace(",", "")))
+        signo = 1
+    return numeros
+
+
+def leer_h41(texto, hoy):
+    """Del cuadro 1 del H.4.1 saca, de cada fila, la media de la semana (la primera cifra) y el nivel
+    del miércoles (la última). Lee la tabla celda a celda: la etiqueta va en la primera, con su
+    llamada de nota, y las cifras en las demás. Devuelve (miércoles, datos, muestra)."""
+    filas = []
+    for m in re.finditer(r"(?is)<tr\b[^>]*>(.*?)</tr>", texto):
+        celdas = [texto_de_celda(c) for c in re.findall(r"(?is)<t[dh]\b[^>]*>(.*?)</t[dh]>", m.group(1))]
+        if celdas:
+            filas.append((celdas, m.group(0)))
+    miercoles, datos, muestra = None, {}, {}
+    for celdas, _ in filas:           # la fecha, de la cabecera del cuadro: «Wednesday Dec 16, 2026»
+        for celda in celdas:
+            m = re.search(r"Wednesday,? ?([A-Z][a-z]{2}[a-z]*\.? \d{1,2}, \d{4})", celda)
+            if m and miercoles is None:
+                miercoles = fecha_iso(m.group(1))
+        if miercoles:
+            break
+    for nombre, etiqueta in FILAS_H41:
+        for celdas, cruda in filas:
+            rotulo = re.sub(r"[\s(]*\d{1,2}\)?$", "", celdas[0]).strip()      # fuera la llamada de nota
+            if re.fullmatch(etiqueta, rotulo):
+                numeros = numeros_de(celdas[1:])
+                if len(numeros) >= 2:
+                    datos[nombre] = (numeros[0], numeros[-1])
+                    if nombre in ("reservas", "valores_en_cartera"):
+                        muestra[nombre] = re.sub(r"\s+", " ", cruda)[:500]
+                    break
+    muestra["cabecera"] = [" | ".join(c)[:200] for c, _ in filas[:6]]
+    if not miercoles or date.fromisoformat(miercoles).weekday() != 2 or date.fromisoformat(miercoles) > hoy:
+        raise NoEsElFichero(f"no se encuentra la fecha del miércoles del informe (leído: {miercoles})")
+    reservas = datos.get("reservas", (0, 0))[1]
+    if not 2e5 <= reservas <= 2e7 or datos.get("total_que_aporta", (0, 1e9))[1] < reservas \
+            or not 1e6 <= datos.get("valores_en_cartera", (0, 2e6))[1] <= 2e7:
+        raise NoEsElFichero(f"las cifras del cuadro no cuadran (reservas: {reservas})")
+    return miercoles, datos, muestra
 
 
 def traer_h41(cartero, series, diagnostico, hoy):
@@ -592,7 +609,9 @@ def traer_h41(cartero, series, diagnostico, hoy):
             fallos.append(info.get("http"))
             continue
         try:
-            miercoles, datos = leer_h41(decodificar(contenido))
+            miercoles, datos, muestra = leer_h41(decodificar(contenido), hoy)
+            if dia is not None and not 0 < (dia - date.fromisoformat(miercoles)).days <= 9:
+                raise NoEsElFichero(f"el informe del {dia} trae la semana del {miercoles}")
         except NoEsElFichero as e:
             fallos.append(str(e))
             if dia is None:
@@ -605,7 +624,7 @@ def traer_h41(cartero, series, diagnostico, hoy):
             asentar(series, f"h41.{nombre}.media", miercoles, media)
             nuevos += asentar(series, f"h41.{nombre}.miercoles", miercoles, nivel)
         if dia is None:
-            diagnostico["h41"] = {"miercoles": miercoles, "filas": datos}
+            diagnostico["h41"] = {"miercoles": miercoles, "filas": datos, "muestra": muestra}
     cartero.fuentes["h41_sin_informe"] = {"jueves": sorted(sin_informe)}
     if not leidos:
         raise NoEsElFichero("ningún informe H.4.1 pudo leerse: " + "; ".join(str(f) for f in fallos[:4]))
@@ -761,7 +780,7 @@ def percentil(valores, actual):
 def medir(puntos, cadencia, hoy):
     """puntos: {fecha: valor}. Devuelve la ficha de la serie: último dato, cambios, la sorpresa de la
     semana (z) y dónde está el nivel en sus tres años."""
-    fechas = sorted(puntos)
+    fechas = sorted(f for f in puntos if f <= hoy.isoformat())     # un dato fechado en el futuro no es un dato
     valores = [puntos[f] for f in fechas]
     ultima = date.fromisoformat(fechas[-1])
     dias = (hoy - ultima).days
@@ -813,7 +832,7 @@ def es_principal(serie):
     """Las series que entran en El Catalejo: una por magnitud, para no contar tres veces lo mismo."""
     partes = serie.split(".")
     if partes[0] == "cot":
-        return partes[2] in ("fondos_neto", "abiertos")
+        return partes[2] == "fondos_neto"     # los contratos abiertos caen en cada vencimiento: no son sorpresa
     if partes[0] == "h41":
         return partes[1] in PRINCIPALES_H41 and partes[2] == "miercoles"
     return not serie.endswith("_volumen")
@@ -966,8 +985,15 @@ def componer(historia, subastas, hoy, ejecucion):
     fichas = {}
     for serie, puntos in todas.items():
         grupo = serie.split(".")[0]
-        fichas[serie] = {"nombre": nombre_de(serie)} | medir(puntos, CADENCIA[grupo], hoy)
+        if min(puntos) <= hoy.isoformat():
+            fichas[serie] = {"nombre": nombre_de(serie)} | medir(puntos, CADENCIA[grupo], hoy)
     pulso = tabla_de_pulso(fichas, hoy)
+    if subastas:
+        ultima = max(s["fecha"] for s in subastas.values() if s["fecha"] <= hoy.isoformat())
+        dias = (hoy - date.fromisoformat(ultima)).days
+        pulso.append({"grupo": "subastas", "fuente": "Tesoro de EE. UU., Fiscal Data (subastas de bonos y obligaciones)",
+                      "cadencia": "S", "pulso": "MUDA" if dias > PULSO["S"][1] else "RETRASADA" if dias > PULSO["S"][0] else "CON PULSO",
+                      "series": len(subastas), "ultimo_dato": ultima, "dias_desde_el_ultimo_dato": dias, "series_calladas": []})
     vistazo = catalejo(todas, fichas, hoy)
     manos = leer_manos(todas, fichas)
     lecturas = leer_subastas(subastas)
@@ -995,6 +1021,10 @@ def main(hasta=None, hoy=None):
     cartero = Cartero(limite, cargar_json("correo_fuentes.json", {}))
     historia = {grupo: cargar_grupo(grupo) for grupo in GRUPOS}
     subastas, diagnostico = cargar_subastas(), {}
+    if cartero.fuentes.get("h41_lector") != LECTOR_H41:     # lo leído con otro lector no se mezcla: se rehace
+        historia["h41"] = {}
+        cartero.fuentes.pop("h41_sin_informe", None)
+        (DATA / "correo_h41.csv").unlink(missing_ok=True)
 
     def intentar(nombre, funcion, *argumentos):
         try:
@@ -1036,6 +1066,8 @@ def main(hasta=None, hoy=None):
             guardar_json("correo_diario.json", correo)
     except Exception as e:
         estado["error_al_componer"] = f"{type(e).__name__}: {e}"
+    if historia["h41"]:
+        cartero.fuentes["h41_lector"] = LECTOR_H41
     guardar_json("correo_fuentes.json", cartero.fuentes)
     estado["resultado"] = "OK" if all(buenos) else "PARCIAL" if any(buenos) else "SIN DATOS"
     estado["sitios_sin_servicio"] = cartero.vetados   # los que rechazaron la petición o no respondieron
