@@ -4,11 +4,12 @@ Qué hace: mira lo que correo_diario.py acaba de medir y, si algo está fuera de
 aviso («issue») en este repositorio; GitHub lo envía por correo a su dueño. Cuatro cosas la hacen
 sonar, todas estadísticas y todas sobre datos públicos:
 - FUENTE MUDA: una fuente lleva más días de la cuenta sin dato nuevo.
-- SORPRESA: una serie se movió en la semana cuatro veces o más lo que suele moverse.
+- SORPRESA: una serie de dinero, crédito o tensión se movió en la semana cuatro veces o más lo que
+  suele moverse (las posiciones de los fondos no entran aquí: tienen su propio aviso, el siguiente).
 - MANOS EXTREMAS: la posición de los fondos en un mercado entra en el 2,5 % más alto o más bajo de
   sus tres últimos años. Sola es una lectura: solo cuenta si el precio la acompaña.
-- SUBASTA FLOJA: una subasta de bonos del Tesoro con poca demanda frente a las anteriores de su
-  plazo y con los intermediarios quedándose más papel del habitual.
+- SUBASTA FLOJA: una subasta de bonos del Tesoro de los últimos diez días con poca demanda frente a
+  las anteriores de su plazo y con los intermediarios quedándose más papel del habitual.
 
 Lo que NO hace: no decide nada ni conoce ninguna cartera. No lleva umbrales de ninguna regla
 privada: solo percentiles y desviaciones de las propias series. Abre como mucho un aviso por
@@ -23,11 +24,11 @@ Archivo que produce (en data/): sirena_estado.json, los avisos en vigor y su fec
 """
 import json
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-VERSION = "sirena v1.0 (24-dic-2026)"
+VERSION = "sirena v1.0.1 (24-dic-2026)"
 API = "https://api.github.com"
 Z_SIRENA = 4.0            # sorpresa que la hace sonar, en veces lo que la serie suele moverse
 EXTREMO = (2.5, 97.5)     # percentiles de tres años a partir de los cuales una posición entra en extremo
@@ -41,7 +42,7 @@ def cifra(valor):
     return str(int(round(valor))) if abs(valor - round(valor)) < 1e-9 else f"{valor:.3f}".rstrip("0").rstrip(".")
 
 
-def condiciones(correo):
+def condiciones(correo, hoy=None):
     """Lo que hoy está fuera de lo corriente: {clave: frase}. La clave identifica el suceso para no
     repetirlo; la frase es lo que leerá una persona."""
     c = {}
@@ -51,7 +52,7 @@ def condiciones(correo):
                 f"FUENTE MUDA · {fila['fuente']}: {fila['dias_desde_el_ultimo_dato']} días sin dato nuevo (el último, del "
                 f"{fila['ultimo_dato']}). Conviene mirar si la fuente cambió de sitio o de formato.")
     for s in correo.get("catalejo", {}).get("mayores_sorpresas", []):
-        if abs(s["z_semana"]) >= Z_SIRENA:
+        if abs(s["z_semana"]) >= Z_SIRENA and not s["serie"].startswith("cot."):
             c[f"sorpresa:{s['serie']}:{s['fecha']}"] = (
                 f"SORPRESA · {s['nombre']} ({s['serie']}) se movió {abs(s['z_semana']):.1f} veces lo que suele en una semana, "
                 f"{'al alza' if s['z_semana'] > 0 else 'a la baja'}; vale {cifra(s['valor'])} el {s['fecha']}.")
@@ -63,8 +64,9 @@ def condiciones(correo):
                 f"MANOS EXTREMAS · {m['mercado']}: los {m['fondos']} están en extremo {lado} ({cifra(m['fondos_neto'])} contratos "
                 f"netos, el {m['neto_pct_de_los_contratos_abiertos']} % de los abiertos; percentil {p} de tres años, informe del "
                 f"{m['fecha']}). Sola es lectura: cuenta si el precio la acompaña.")
+    hoy = hoy or datetime.now(timezone.utc).date()
     for s in correo.get("subastas", [])[-4:]:
-        if s.get("lectura") == "FLOJA":
+        if s.get("lectura") == "FLOJA" and (hoy - date.fromisoformat(s["fecha"])).days <= 10:
             c[f"subasta:{s['cusip']}"] = (
                 f"SUBASTA FLOJA · {s['tipo']} a {s['plazo']} del {s['fecha']}: cobertura {s['cobertura']} (z {s['z_cobertura']}) y "
                 f"los intermediarios se quedaron el {s['parte_intermediarios']} % (z {s['z_intermediarios']}), frente a las "
@@ -102,7 +104,7 @@ def abrir_aviso(titulo, cuerpo, agente):
 
 def sonar(correo, hoy, carpeta, agente):
     """Compara lo de hoy con lo que ya se avisó y, si hay algo nuevo, abre un solo aviso."""
-    vigentes = condiciones(correo)
+    vigentes = condiciones(correo, hoy)
     archivo = carpeta / "sirena_estado.json"
     try:
         estado = json.loads(archivo.read_text(encoding="utf-8"))
