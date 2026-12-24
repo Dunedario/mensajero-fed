@@ -3,7 +3,7 @@
     "registros": 15,
     "filas_leidas": 15,
     "de_otra_base": 0,
-    "desde": "2026-11-25",
+    "desde": "2026-11-30",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -29,7 +29,7 @@
     "registros": 15,
     "filas_leidas": 15,
     "de_otra_base": 0,
-    "desde": "2026-11-25",
+    "desde": "2026-11-30",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -69,5 +69,5 @@
       "ultima_fecha": "2026-12-22"
     }
   },
-  "actualizado_utc": "2026-12-24T07:23:47Z"
+  "actualizado_utc": "2026-12-24T11:03:51Z"
 }
