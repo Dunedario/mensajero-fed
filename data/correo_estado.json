@@ -1,5 +1,5 @@
 {
- "ejecucion_utc": "2026-12-24T11:38:53Z",
+ "ejecucion_utc": "2026-12-25T07:23:50Z",
  "agente": "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)",
  "version": "correo_diario v1.0.1 (24-dic-2026)",
  "cftc_financieros": {
@@ -28,14 +28,14 @@
   "resultado": "OK",
   "informes_leidos": 7,
   "datos_nuevos": 60,
-  "semanas_por_recuperar": 142,
+  "semanas_por_recuperar": 136,
   "fallos": []
  },
  "tesoro": {
   "cuenta": {
    "resultado": "OK",
-   "filas": 28,
-   "datos_nuevos": 0
+   "filas": 32,
+   "datos_nuevos": 1
   },
   "subastas": {
    "resultado": "OK",
@@ -47,32 +47,26 @@
  "nyfed": {
   "tipos": {
    "resultado": "OK",
-   "datos_nuevos": 0
+   "datos_nuevos": 2
   },
   "repo_inverso": {
    "resultado": "OK",
-   "datos_nuevos": 0
+   "datos_nuevos": 1
   },
   "resultado": "OK"
  },
  "ofr": {
-  "resultado": "SIN CAMBIOS",
-  "http": 304
+  "resultado": "OK",
+  "filas": 6829,
+  "datos_nuevos": 53271,
+  "sin_cambios_en_el_fichero": false
  },
  "series": 108,
  "sirena": {
   "version": "sirena v1.0.1 (24-dic-2026)",
   "vigentes": 2,
-  "nuevos": 2,
-  "avisos_de_hoy": [
-   "FUENTE MUDA · Tesoro de EE. UU., Fiscal Data (subastas de bonos y obligaciones): 77 días sin dato nuevo (el último, del 2026-10-08). Conviene mirar si la fuente cambió de sitio o de formato.",
-   "MANOS EXTREMAS · euro: los fondos apalancados están en extremo vendedor (-80125 contratos netos, el -9.43 % de los abiertos; percentil 0.6 de tres años, informe del 2026-12-21). Sola es lectura: cuenta si el precio la acompaña."
-  ],
-  "envio": {
-   "enviado": true,
-   "numero": 1,
-   "direccion": "https://github.com/Dunedario/mensajero-fed/issues/1"
-  }
+  "nuevos": 0,
+  "avisos_de_hoy": []
  },
  "resultado": "OK",
  "sitios_sin_servicio": {}

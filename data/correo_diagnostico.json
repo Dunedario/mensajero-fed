@@ -91,8 +91,8 @@
   }
  },
  "tesoro_cuenta": {
-  "filas": 28,
-  "fechas": 7,
+  "filas": 32,
+  "fechas": 8,
   "tipos": [
    "Total TGA Deposits (Table II)",
    "Total TGA Withdrawals (Table II) (-)",
@@ -100,10 +100,10 @@
    "Treasury General Account (TGA) Opening Balance"
   ],
   "muestra": {
-   "record_date": "2026-12-22",
+   "record_date": "2026-12-23",
    "account_type": "Treasury General Account (TGA) Closing Balance",
    "close_today_bal": "null",
-   "open_today_bal": "905768"
+   "open_today_bal": "872525"
   }
  },
  "tesoro_subastas": {
@@ -138,13 +138,47 @@
    "SOFRAI",
    "TGCR"
   ],
-  "datos_nuevos": 0
+  "datos_nuevos": 2
  },
  "nyfed_repo_inverso": {
-  "operaciones": 8,
-  "fechas": 8
+  "operaciones": 9,
+  "fechas": 9
  },
- "actualizado_utc": "2026-12-24T11:38:53Z",
+ "ofr": {
+  "cabecera": [
+   "date",
+   "ofr_fsi",
+   "credit",
+   "equity_valuation",
+   "safe_assets",
+   "funding",
+   "volatility",
+   "united_states",
+   "other_advanced_economies",
+   "emerging_markets"
+  ],
+  "filas": 6829,
+  "columnas_leidas": {
+   "fsi": 1,
+   "credito": 2,
+   "valoracion_de_bolsa": 3,
+   "activos_refugio": 4,
+   "financiacion": 5,
+   "volatilidad": 6,
+   "eeuu": 7,
+   "otras_avanzadas": 8,
+   "emergentes": 9
+  },
+  "ultima_fila": [
+   "2026-12-22",
+   "-2.145",
+   "-0.778",
+   "-0.359",
+   "-0.303",
+   "-0.145"
+  ]
+ },
+ "actualizado_utc": "2026-12-25T07:23:50Z",
  "peticiones": [
   {
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=cftc_contract_market_code+in%28%2713874A%27%2C%271170E1%27%2C%27042601%27%2C%27043602%27%2C%27099741%27%2C%27097741%27%2C%27092741%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=8000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Copen_interest_all%2Cdealer_positions_long_all%2Cdealer_positions_short_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short",
@@ -183,70 +217,70 @@
    "tipo": "text/html",
    "etag": null,
    "last_modified": "Thu, 17 Dec 2026 21:30:02 GMT",
-   "sha256": "4f210a3bd60073c1dad2e184ad45c88330eb2880a8287cf0f348f72c2449ee1d"
+   "sha256": "cc8b96b0dd1ecebd6f3f9a83b5bf78d71478b6e93abc95163a7612382394b676"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260924/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260813/",
    "http": 200,
-   "bytes": 702351,
+   "bytes": 704348,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 24 Sep 2026 20:30:00 GMT",
-   "sha256": "96034ac4e6e6b740974420517fd89d71d777d8e1afa6e492a9234f39ce0b17a8"
+   "last_modified": "Thu, 13 Aug 2026 20:30:08 GMT",
+   "sha256": "8c49d5a7ed97e7323f8d7bf85835c9c0d3e8c0fb073161a5e2cf8074acc56eaf"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260917/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260806/",
    "http": 200,
-   "bytes": 702301,
+   "bytes": 702305,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 17 Sep 2026 20:30:14 GMT",
-   "sha256": "edf2cf36d27980245ba5cb97e5d9106e94264f29128b0f4bcf21aef3c832e4cc"
+   "last_modified": "Thu, 06 Aug 2026 20:30:01 GMT",
+   "sha256": "c9e1c5c40feaea711c8bae125cf24279a7202603dbe39e1c0e76a17a9c4801b5"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260910/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260730/",
    "http": 200,
-   "bytes": 702181,
+   "bytes": 702291,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 10 Sep 2026 20:30:02 GMT",
-   "sha256": "2616ecf85824f4a44bdd44be42bc044bf4eebf924db9e4bd6f88a00cc6e5c8ad"
+   "last_modified": "Thu, 30 Jul 2026 20:30:10 GMT",
+   "sha256": "4f10b935593d020896d40cd9e93067f30267ccce2cf5fe31319bc8253ad3a3d3"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260903/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260723/",
    "http": 200,
-   "bytes": 702431,
+   "bytes": 702066,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 03 Sep 2026 20:30:12 GMT",
-   "sha256": "d08ae07028fdf11a88b31a121f0f11af892edda096410965b17e0dde0b8cb889"
+   "last_modified": "Thu, 23 Jul 2026 20:30:12 GMT",
+   "sha256": "c5adddf899f9e0d31a0ab359a6028d8e96f5be2af38bfa991edf3bbd1a9ca92a"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260827/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260716/",
    "http": 200,
-   "bytes": 702190,
+   "bytes": 702101,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 27 Aug 2026 20:30:02 GMT",
-   "sha256": "3081e4f07c0b4c09865fc8ee1bbebcabb782b0441559d9e52398c884bba5e76c"
+   "last_modified": "Thu, 16 Jul 2026 20:30:04 GMT",
+   "sha256": "3923fe1baf784e185f3cdfa1f236985bc2162ee2d5803386ec396c76ffbd62b7"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260820/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260709/",
    "http": 200,
-   "bytes": 702370,
+   "bytes": 700817,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 20 Aug 2026 20:30:14 GMT",
-   "sha256": "a01cfd413ff76a1819a2114c1be57e66ae8b428e8fa77e8ec9b8996410ef801e"
+   "last_modified": "Thu, 09 Jul 2026 20:30:04 GMT",
+   "sha256": "bcd8b3d9988ccffda4000c55d74295bd37631507b6d50a5d5c3d7bbe5d5513cd"
   },
   {
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?fields=record_date%2Caccount_type%2Cclose_today_bal%2Copen_today_bal&filter=record_date%3Agte%3A2026-12-12&sort=record_date&format=json&page%5Bsize%5D=10000",
    "http": 200,
-   "bytes": 4484,
+   "bytes": 5031,
    "tipo": "application/json",
    "etag": null,
    "last_modified": null,
-   "sha256": "e5b31fbe295d59ecf1d5a63b5fb3e7bcc8a8e69a76f393074bc56407721b525e"
+   "sha256": "dc8ee7e53f1d773b4d29adbcbd0aba7bf6036833486ed7c6d6fe766a605609d8"
   },
   {
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date%3Agte%3A2026-09-08%2Csecurity_type%3Ain%3A%28Note%2CBond%29&sort=auction_date&format=json&page%5Bsize%5D=2000&fields=record_date%2Ccusip%2Csecurity_type%2Csecurity_term%2Coriginal_security_term%2Cinflation_index_security%2Cfloating_rate%2Cauction_date%2Cbid_to_cover_ratio%2Chigh_yield%2Coffering_amt%2Ctotal_accepted%2Ccomp_accepted%2Cprimary_dealer_accepted%2Cindirect_bidder_accepted%2Cdirect_bidder_accepted",
@@ -258,26 +292,31 @@
    "sha256": "f38f1d9863a20fa369c1708ec43d47ae0ccdd0f569867358ee89718bfbae1a89"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-12&endDate=2026-12-24",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-12&endDate=2026-12-25",
    "http": 200,
-   "bytes": 10049,
+   "bytes": 11457,
    "tipo": "application/json;charset=utf-8",
    "etag": null,
    "last_modified": null,
-   "sha256": "1701cfd775efe02ae9897102a19088a53c485008ccfdd0666bbab0649a0cadcb"
+   "sha256": "4b9bfb3af9b5aab2e5e02d8a00c64873eba0245c3065f51e2f1cf52b73eea50b"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-13&endDate=2026-12-24&operationTypes=Reverse+Repo",
+   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-13&endDate=2026-12-25&operationTypes=Reverse+Repo",
    "http": 200,
-   "bytes": 17500,
+   "bytes": 19651,
    "tipo": "application/json;charset=utf-8",
    "etag": null,
    "last_modified": null,
-   "sha256": "bdb74eaf8c30d07552c6b1ad35e03b683d1d31e12fbdc58dc98ebbc21e230fc1"
+   "sha256": "4f31c6d599af89d45e2c7a21035a7246e1e659d167108c115e8fc2f5aa7a5ff4"
   },
   {
    "url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-   "http": 304
+   "http": 200,
+   "bytes": 519985,
+   "tipo": "text/csv",
+   "etag": "\"7abdaaeb96f6a403509723f4a580d11c\"",
+   "last_modified": "Thu, 24 Dec 2026 15:00:15 GMT",
+   "sha256": "e0c7fd2eade98cd2b9f26d4a86c2eff9dd69581e19c993d87b3546433112c567"
   }
  ]
 }
