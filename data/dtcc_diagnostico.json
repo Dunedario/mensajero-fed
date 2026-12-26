@@ -1,21 +1,21 @@
 {
-  "ejecucion_utc": "2026-12-25T07:23:34Z",
+  "ejecucion_utc": "2026-12-26T07:12:19Z",
   "muestras_del_informe": [
     {
-      "Dissemination Identifier": "7065673159000000401",
-      "Original Dissemination Identifier": "5118253504000000101",
+      "Dissemination Identifier": "7084420470000000201",
+      "Original Dissemination Identifier": "2723958102000000201",
       "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-24T01:53:17Z",
+      "Event timestamp": "2026-12-25T00:24:03Z",
       "Amendment indicator": "TRUE",
       "Asset Class": "CR",
       "Cleared": "N",
-      "Execution Timestamp": "2026-09-03T14:51:05Z",
-      "Effective Date": "2026-11-16",
-      "Expiration Date": "2032-06-21",
+      "Execution Timestamp": "2026-04-14T19:01:37Z",
+      "Effective Date": "2026-04-14",
+      "Expiration Date": "2028-10-16",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "XOFF",
-      "Notional amount-Leg 1": "5",
+      "Notional amount-Leg 1": "1,000,000",
       "Notional currency-Leg 1": "USD",
       "Spread-Leg 1": "0.011",
       "Post-priced swap indicator": "false",
@@ -25,28 +25,28 @@
       "Floating rate payment frequency period multiplier-Leg 1": "1",
       "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "00488PAX3",
+      "Underlier ID-Leg 1": "50183CAC1",
       "Underlier ID source-Leg 1": "CUSIP",
-      "Underlying Asset Name": "Acrisure 6/25 TLB_323366",
+      "Underlying Asset Name": "Liberty Latin T/L B (3/21)_287118",
       "Package indicator": "FALSE",
       "Unique Product Identifier": "QZ7DJ6TKR76N",
       "UPI FISN": "NA/Cr Sw Oth Oth Corp Cs"
     },
     {
-      "Dissemination Identifier": "7065673172000000201",
-      "Original Dissemination Identifier": "3455270844000000701",
+      "Dissemination Identifier": "7084441546000000601",
+      "Original Dissemination Identifier": "869568608000000501",
       "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-24T01:53:17Z",
+      "Event timestamp": "2026-12-25T00:24:03Z",
       "Amendment indicator": "TRUE",
       "Asset Class": "CR",
       "Cleared": "N",
-      "Execution Timestamp": "2024-10-05T03:15:42Z",
-      "Effective Date": "2026-11-20",
-      "Expiration Date": "2031-10-16",
+      "Execution Timestamp": "2024-02-16T15:27:37Z",
+      "Effective Date": "2026-08-18",
+      "Expiration Date": "2028-12-15",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "XOFF",
-      "Notional amount-Leg 1": "440,000",
+      "Notional amount-Leg 1": "5,000,000+",
       "Notional currency-Leg 1": "USD",
       "Spread-Leg 1": "0.011",
       "Post-priced swap indicator": "false",
@@ -56,30 +56,30 @@
       "Floating rate payment frequency period multiplier-Leg 1": "1",
       "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "08078UAQ6",
+      "Underlier ID-Leg 1": "00217BAB0",
       "Underlier ID source-Leg 1": "CUSIP",
-      "Underlying Asset Name": "BELRON 1/26(USD) TLB_329246",
+      "Underlying Asset Name": "ASP Dream/FullBloom 11/21 T/L B_294496",
       "Package indicator": "FALSE",
       "Unique Product Identifier": "QZ7DJ6TKR76N",
       "UPI FISN": "NA/Cr Sw Oth Oth Corp Cs"
     },
     {
-      "Dissemination Identifier": "7065674663000000101",
-      "Original Dissemination Identifier": "1209279980000000501",
+      "Dissemination Identifier": "7084392768000000201",
+      "Original Dissemination Identifier": "6869492303000000201",
       "Action type": "MODI",
       "Event type": "TRAD",
-      "Event timestamp": "2026-12-24T01:53:17Z",
+      "Event timestamp": "2026-12-25T00:24:03Z",
       "Amendment indicator": "TRUE",
       "Asset Class": "CR",
       "Cleared": "N",
-      "Execution Timestamp": "2025-11-26T19:06:33Z",
-      "Effective Date": "2026-06-02",
-      "Expiration Date": "2028-09-29",
+      "Execution Timestamp": "2026-12-11T22:44:57Z",
+      "Effective Date": "2026-12-11",
+      "Expiration Date": "2029-06-18",
       "Non-standardized term indicator": "FALSE",
       "Platform identifier": "XOFF",
-      "Notional amount-Leg 1": "4,000,000",
+      "Notional amount-Leg 1": "5,000,000+",
       "Notional currency-Leg 1": "USD",
-      "Spread-Leg 1": "0.012",
+      "Spread-Leg 1": "0.011",
       "Post-priced swap indicator": "false",
       "Spread notation-Leg 1": "3",
       "Floating rate day count convention-leg 1": "A004",
@@ -87,16 +87,16 @@
       "Floating rate payment frequency period multiplier-Leg 1": "1",
       "Settlement currency-Leg 1": "USD",
       "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "L9308UAU4",
+      "Underlier ID-Leg 1": "88145LAF1",
       "Underlier ID source-Leg 1": "CUSIP",
-      "Underlying Asset Name": "Travelport 9/20 Superpriority TL_283236",
+      "Underlying Asset Name": "Terrier Media/Cox Media 11/24 TLB2_317490",
       "Package indicator": "FALSE",
       "Unique Product Identifier": "QZ7DJ6TKR76N",
       "UPI FISN": "NA/Cr Sw Oth Oth Corp Cs"
     }
   ],
-  "filas_con_algun_isin": 348,
-  "ultimo_fichero": "SEC_CUMULATIVE_CREDITS_2026_12_24.csv",
+  "filas_con_algun_isin": 28,
+  "ultimo_fichero": "SEC_CUMULATIVE_CREDITS_2026_12_25.csv",
   "cabecera": [
     "Dissemination Identifier",
     "Original Dissemination Identifier",
@@ -209,7 +209,7 @@
     "UPI FISN",
     "UPI Underlier Name"
   ],
-  "filas_leidas": 1362,
+  "filas_leidas": 399,
   "mapa_de_columnas": {
     "ejecucion": "Execution Timestamp",
     "accion": "Action type",
@@ -234,582 +234,357 @@
     "Asset Class": [
       [
         "CR",
-        1362
+        399
       ]
     ],
     "Underlier ID-Leg 1": [
       [
-        "027A8AAF3",
-        35
-      ],
-      [
-        "0C4291AG9",
-        25
-      ],
-      [
-        "7I8789AE3",
-        24
-      ],
-      [
-        "897ECJAA9",
-        22
-      ],
-      [
-        "9A456TAH7",
-        16
-      ],
-      [
-        "3D177OAF0",
-        15
-      ],
-      [
-        "1C1134AC2",
-        13
-      ],
-      [
-        "0H8994AG3",
-        13
-      ],
-      [
         "58518UAB2",
-        12
+        6
       ],
       [
         "45567YAN5",
-        10
+        5
+      ],
+      [
+        "US26658NAW92",
+        5
       ],
       [
         "855031AU4",
-        10
-      ],
-      [
-        "15DA35AH0",
-        10
-      ],
-      [
-        "138CBKAI3",
-        10
-      ],
-      [
-        "92941PAE3",
-        9
-      ],
-      [
-        "L9308UAU4",
-        8
-      ],
-      [
-        "27CA3FAC5",
-        8
-      ],
-      [
-        "138CBKAF9",
-        8
+        5
       ],
       [
         "75008UAD9",
-        8
+        4
       ],
       [
-        "0A143HAI9",
-        8
+        "L9308UAU4",
+        4
       ],
       [
-        "65339KAF7",
-        8
+        "US75419XAC83",
+        4
       ],
       [
-        "7B6989AI7",
-        8
+        "50183CAC1",
+        3
       ],
       [
-        "BJ1ZDMAA4",
-        7
+        "72431HAD2",
+        3
       ],
       [
-        "9J26DDAG7",
-        7
+        "75025KAK4",
+        3
       ],
       [
-        "9BAC4VAC1",
-        7
+        "20786NAC1",
+        3
+      ],
+      [
+        "Y7000CAB7",
+        3
+      ],
+      [
+        "55303BAD5",
+        3
       ],
       [
         "21031HAC5",
-        6
+        3
+      ],
+      [
+        "04206KAB5",
+        3
+      ],
+      [
+        "92941PAE3",
+        3
+      ],
+      [
+        "00164CAF2",
+        3
+      ],
+      [
+        "37959JAG6",
+        3
+      ],
+      [
+        "88145LAF1",
+        2
+      ],
+      [
+        "05358AAY0",
+        2
+      ],
+      [
+        "65131PAC3",
+        2
+      ],
+      [
+        "87817JAJ7",
+        2
+      ],
+      [
+        "71360HAB3",
+        2
+      ],
+      [
+        "48578AAE8",
+        2
+      ],
+      [
+        "69902BAB5",
+        2
       ]
     ],
     "Underlier ID source-Leg 1": [
       [
         "CUSIP",
-        706
-      ],
-      [
-        "REDID",
-        390
+        341
       ],
       [
         "ISIN",
-        150
-      ],
-      [
-        "SingleOther",
-        14
+        22
       ],
       [
         "INDEX;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther;SingleOther;Si",
-        10
+        3
       ],
       [
         "Bloomberg",
-        9
+        3
       ],
       [
-        "ISIN;REDID",
-        8
+        "SingleOther",
+        2
       ],
       [
-        "LEI",
-        4
+        "REDID",
+        1
       ]
     ],
     "Underlying Asset Name": [
       [
-        "AMERICAN ELECTRIC POWER COMPANY;INC.",
-        35
-      ],
-      [
-        "PFIZER INC.",
-        26
-      ],
-      [
-        "ALTRIA GROUP;INC.",
-        25
-      ],
-      [
-        "SEMPRA",
-        22
-      ],
-      [
-        "CVS HEALTH CORPORATION",
-        18
-      ],
-      [
-        "UNITEDHEALTH GROUP INCORPORATED",
-        16
-      ],
-      [
-        "EXELON CORPORATION",
-        15
-      ],
-      [
-        "BAXTER INTERNATIONAL INC.",
-        14
-      ],
-      [
-        "BRISTOL-MYERS SQUIBB COMPANY",
-        13
-      ],
-      [
         "Meh 7/25 TL_325638",
-        12
-      ],
-      [
-        "THE BOEING COMPANY",
-        11
+        6
       ],
       [
         "Internet Brands 4/23 T/L_302571",
-        10
+        5
       ],
       [
         "Staples 5/24 TLB_312005",
-        10
-      ],
-      [
-        "CATERPILLAR INC.",
-        10
-      ],
-      [
-        "THE PROCTER&GAMBLE COMPANY",
-        10
-      ],
-      [
-        "Weight Watchers 6/25 Take Back TL_323816",
-        9
-      ],
-      [
-        "THE AES CORPORATION",
-        9
-      ],
-      [
-        "Travelport 9/20 Superpriority TL_283236",
-        8
-      ],
-      [
-        "DOMINION ENERGY;INC.",
-        8
+        5
       ],
       [
         "Rackspace Hosting 3/24 (Exchange) FLSO TL_310382",
-        8
+        4
       ],
       [
-        "NEXTERA ENERGY CAPITAL HOLDINGS;INC.",
-        8
+        "Travelport 9/20 Superpriority TL_283236",
+        4
       ],
       [
-        "GENERAL ELECTRIC COMPANY",
-        7
+        "Liberty Latin T/L B (3/21)_287118",
+        3
       ],
       [
-        "TYSON FOODS;INC.",
-        7
+        "Ply Gem/Pisces Midco/Cornerstone Building 3/21 T/L_287148",
+        3
       ],
       [
-        "GENERAL MILLS;INC.",
-        7
+        "RCN Cable/Astound Broadband 6/25 PIK First Out TL_324029",
+        3
       ],
       [
-        "VISTRA OPERATIONS COMPANY LLC",
-        7
+        "Connectwise 9/21 T/L B_292681",
+        3
+      ],
+      [
+        "Oravel Stays/OYO 12/24 TLB_319270",
+        3
+      ],
+      [
+        "Internet Brands (2/21) 2nd Lien T/L_286063",
+        3
+      ],
+      [
+        "SAKS Global 6/26 Exit TL_333222",
+        3
+      ],
+      [
+        "Constant Contact T/L (2/21)_286747",
+        3
+      ],
+      [
+        "AMC ENTERTAINMENT (10/26) 2ND LIEN_00079137",
+        3
+      ],
+      [
+        "Alro Steel 9/26 TLB_335062",
+        3
+      ],
+      [
+        "Weight Watchers 6/25 Take Back TL_323816",
+        3
+      ],
+      [
+        "AMC Entertainment 9/26 TLB_335097",
+        3
+      ],
+      [
+        "Global Tel Link 7/24 TL_313873",
+        3
+      ],
+      [
+        "Terrier Media/Cox Media 11/24 TLB2_317490",
+        2
+      ],
+      [
+        "Aventiv 7/26 Hypo TL_333366",
+        2
+      ],
+      [
+        "Newfold Digital 12/25 Initial Tranche A (1st Out)_328510",
+        2
+      ],
+      [
+        "Team Health 1/26 TLB_330367",
+        2
+      ],
+      [
+        "Peraton (Magnolia) 2/21 T/L B_286227",
+        2
+      ],
+      [
+        "Kaseya 2/25 2nd Lien TL_321523",
+        2
+      ],
+      [
+        "Patterson Companies 4/25 TL_325266",
+        2
       ]
     ],
     "Unique Product Identifier": [
       [
         "QZ7DJ6TKR76N",
-        740
-      ],
-      [
-        "QZBPPFQ24DN5",
-        35
+        365
       ],
       [
         "QZTKB48FX7D0",
-        28
-      ],
-      [
-        "QZPLCN6MXBV2",
-        25
-      ],
-      [
-        "QZLLCTSMKX3H",
-        24
-      ],
-      [
-        "QZCC9P2L27ZB",
-        22
-      ],
-      [
-        "QZ7B8CP85LGH",
-        16
-      ],
-      [
-        "QZRR0D5S3SHF",
-        16
-      ],
-      [
-        "QZBS312BDL00",
-        15
-      ],
-      [
-        "QZ30TWXFFV7Q",
-        13
-      ],
-      [
-        "QZ6VH2K21MTC",
-        13
-      ],
-      [
-        "QZWXNL5Z3FR3",
-        10
-      ],
-      [
-        "QZDP6Q91246P",
-        10
-      ],
-      [
-        "QZ0N2CNLQBC2",
-        8
-      ],
-      [
-        "QZWD3DV8JK5N",
-        8
-      ],
-      [
-        "QZP9K549WFTS",
-        8
-      ],
-      [
-        "QZ4LQC03GSVV",
-        8
-      ],
-      [
-        "QZ1WZHTFQ71N",
-        8
-      ],
-      [
-        "QZ207CR28M90",
-        7
-      ],
-      [
-        "QZQZC491NGFL",
-        7
-      ],
-      [
-        "QZ5JQ1CXH3V1",
-        7
-      ],
-      [
-        "QZV5PBG9J27Q",
-        6
+        5
       ],
       [
         "QZ0GH5RGFCF9",
-        6
+        5
       ],
       [
-        "QZN9LHFW7LQ9",
-        6
+        "QZQVRJX9L596",
+        4
       ],
       [
-        "QZ10QLSJMJ7X",
-        6
+        "QZRR0D5S3SHF",
+        3
+      ],
+      [
+        "QZD13SDDCJ2S",
+        2
+      ],
+      [
+        "QZG81G14DD8J",
+        2
+      ],
+      [
+        "QZ3P8CBX0TKS",
+        2
+      ],
+      [
+        "QZJ3RK4ZM43L",
+        2
+      ],
+      [
+        "QZZSJPGF28GV",
+        2
+      ],
+      [
+        "QZ6TPNP8BKQ6",
+        1
+      ],
+      [
+        "QZSKQBQP3JTM",
+        1
+      ],
+      [
+        "QZLQTKZH7LMJ",
+        1
+      ],
+      [
+        "QZNRFWDM95J9",
+        1
+      ],
+      [
+        "QZDN99PRQFRT",
+        1
+      ],
+      [
+        "QZSTLKHJLXD7",
+        1
+      ],
+      [
+        "QZGD06P9FNWX",
+        1
       ]
     ],
     "UPI FISN": [
       [
         "NA/Cr Sw Oth Oth Corp Cs",
-        740
-      ],
-      [
-        "NA/CDS Corp SN Sr",
-        399
+        365
       ],
       [
         "NA/CDS Corp SN",
-        137
+        22
       ],
       [
         "NA/Ot Ot Oth",
-        28
-      ],
-      [
-        "CR SWP/SN TRTN CORP CASH",
-        16
+        5
       ],
       [
         "NA/CDS Corp Basket",
-        16
+        3
       ],
       [
-        "NA/CDS Sov SN Sr",
-        15
-      ],
-      [
-        "NA/Cr Sw Oth TRtn Corp Cs",
-        6
-      ],
-      [
-        "NA/Cr Sw SN TRtn Corp Cs",
-        2
+        "CR SWP/SN TRTN CORP CASH",
+        3
       ],
       [
         "NA/CDS Corp SN Sub",
-        1
-      ],
-      [
-        "CR SWP/SN CDS CORP CASH",
-        1
-      ],
-      [
-        "NA/CDS Corp Oth Sr",
         1
       ]
     ],
     "UPI Underlier Name": [
       [
         "No name obtainable",
-        154
-      ],
-      [
-        "NT",
-        131
-      ],
-      [
-        "SR NT",
-        95
-      ],
-      [
-        "SR NT SER H",
-        35
-      ],
-      [
-        "GTD NT",
-        25
+        23
       ],
       [
         "Basket",
-        16
-      ],
-      [
-        "DEB DTD 11/15/1996",
-        13
-      ],
-      [
-        "SR NT 144A",
-        10
-      ],
-      [
-        "Notes 2015-2.12.27 Variable Rate on Rating Reg S",
-        7
-      ],
-      [
-        "BOND",
-        7
-      ],
-      [
-        "DEB DTD 07/15/1998",
-        6
-      ],
-      [
-        "DEB INT RATE 8.375% TO",
-        6
-      ],
-      [
-        "SR NT DTD 10/07/1998",
-        5
-      ],
-      [
-        "Pathway Vet Alliance LLC",
-        4
-      ],
-      [
-        "TRANCHE # TR 00528   DTD 03/20/02",
-        4
-      ],
-      [
-        "DEB",
-        4
-      ],
-      [
-        "MEDIUM TERM NOTES EUR 0.6250 S.001STLA/CALL",
-        4
-      ],
-      [
-        "USD 5,00 STATE BK INDIA LDN (REGS/41) 24-2029",
         3
       ],
       [
-        "ANHEUSER-BUSCH INBEV",
-        3
-      ],
-      [
-        "GLOBAL NT",
-        3
-      ],
-      [
-        "Government of Malaysia",
-        3
-      ],
-      [
-        "MEDIUM TERM NOTES EUR 3.3750 S.STLA009",
-        3
-      ],
-      [
-        "GOVT. BOND",
-        2
-      ],
-      [
-        "CDB BOND 2026 05\\REGISTERED\\FINANCIAL BOND\\260205",
-        2
-      ],
-      [
-        "Egypt Treasury Bill Government of Egypt",
-        2
-      ]
-    ],
-    "Maturity date of the underlier": [
-      [
-        "2031-12-20",
-        6
-      ],
-      [
-        "2031-06-20",
-        4
-      ],
-      [
-        "2031-07-01",
+        "CHAMPIONS FINANCING, INC.",
         1
       ],
       [
-        "2030-06-20",
+        "GLOBAL SR NT",
+        1
+      ],
+      [
+        "MINISTRY OF FINANCE ON BEHALF OF THE STATE OF ISRAEL",
         1
       ]
     ]
   },
-  "coincidencias_muestra": [
-    {
-      "emisor": "Microsoft",
-      "pista": "ISIN",
-      "fecha_informe": "2026-12-24",
-      "Dissemination Identifier": "7081016755000000101",
-      "Original Dissemination Identifier": "6945415261000000101",
-      "Action type": "TERM",
-      "Event type": "ETRM",
-      "Event timestamp": "2026-12-16T13:59:39Z",
-      "Asset Class": "CR",
-      "Cleared": "I",
-      "Execution Timestamp": "2026-12-16T13:58:51Z",
-      "Effective Date": "2026-12-17",
-      "Expiration Date": "2031-12-20",
-      "Maturity date of the underlier": "2031-12-20",
-      "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "BILT",
-      "Fixed rate-Leg 1": "0.01",
-      "Post-priced swap indicator": "false",
-      "Fixed rate day count convention-leg 1": "A004",
-      "Fixed rate payment frequency period-Leg 1": "MNTH",
-      "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "US594918BC73",
-      "Underlier ID source-Leg 1": "ISIN",
-      "Underlying Asset Name": "US594918BC73",
-      "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZ2FSXVTG1JL",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "NT"
-    },
-    {
-      "emisor": "Microsoft",
-      "pista": "RED",
-      "fecha_informe": "2026-12-24",
-      "Dissemination Identifier": "7080253866000000101",
-      "Original Dissemination Identifier": "7061933751000000101",
-      "Action type": "EROR",
-      "Event timestamp": "2026-12-23T18:31:41Z",
-      "Asset Class": "CR",
-      "Cleared": "N",
-      "Execution Timestamp": "2026-12-23T17:51:09Z",
-      "Effective Date": "2026-12-24",
-      "Expiration Date": "2031-12-20",
-      "Non-standardized term indicator": "FALSE",
-      "Platform identifier": "BILT",
-      "Notional amount-Leg 1": "5,000,000+",
-      "Notional currency-Leg 1": "USD",
-      "Fixed rate-Leg 1": "0.01",
-      "Post-priced swap indicator": "false",
-      "Fixed rate day count convention-leg 1": "A004",
-      "Fixed rate payment frequency period-Leg 1": "MNTH",
-      "Fixed rate payment frequency period multiplier-Leg 1": "3",
-      "Settlement currency-Leg 1": "USD",
-      "Custom basket indicator": "false",
-      "Underlier ID-Leg 1": "5EDDA9",
-      "Underlier ID source-Leg 1": "REDID",
-      "Package indicator": "FALSE",
-      "Unique Product Identifier": "QZ2FSXVTG1JL",
-      "UPI FISN": "NA/CDS Corp SN Sr",
-      "UPI Underlier Name": "NT"
-    }
-  ]
+  "coincidencias_muestra": []
 }

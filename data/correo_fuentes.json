@@ -21,11 +21,11 @@
   "visto_utc": "2026-12-24T11:12:11Z"
  },
  "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv": {
-  "etag": "\"7abdaaeb96f6a403509723f4a580d11c\"",
-  "last_modified": "Thu, 24 Dec 2026 15:00:15 GMT",
-  "sha256": "e0c7fd2eade98cd2b9f26d4a86c2eff9dd69581e19c993d87b3546433112c567",
+  "etag": "\"eb5fdd7be6c91502a55e8b857e14d644\"",
+  "last_modified": "Fri, 25 Dec 2026 15:00:14 GMT",
+  "sha256": "cc55bff7e7acf86dd72e26b6d2b27659365420b2d36d165ffdea47de0fd6c24d",
   "version": "correo_diario v1.0.1 (24-dic-2026)",
-  "visto_utc": "2026-12-25T07:24:10Z"
+  "visto_utc": "2026-12-26T07:12:53Z"
  },
  "h41_sin_informe": {
   "jueves": []
