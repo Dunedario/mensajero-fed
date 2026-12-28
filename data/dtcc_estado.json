@@ -1,15 +1,8 @@
 {
-  "ejecucion_utc": "2026-12-26T07:12:19Z",
+  "ejecucion_utc": "2026-12-28T07:43:26Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "fuente": "DTCC, informes acumulados de la SEC, clase CREDITS",
-  "peticiones": [
-    {
-      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_25.zip",
-      "http": 200,
-      "bytes": 27578,
-      "tipo": "application/octet-stream"
-    }
-  ],
+  "peticiones": [],
   "resultado": "OK",
   "operaciones_en_historia": 1946,
   "filas_nuevas": 0,

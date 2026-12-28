@@ -1,5 +1,5 @@
 {
- "ejecucion_utc": "2026-12-26T07:12:34Z",
+ "ejecucion_utc": "2026-12-28T07:43:39Z",
  "agente": "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)",
  "version": "correo_diario v1.0.1 (24-dic-2026)",
  "cftc_financieros": {
@@ -28,7 +28,7 @@
   "resultado": "OK",
   "informes_leidos": 7,
   "datos_nuevos": 60,
-  "semanas_por_recuperar": 130,
+  "semanas_por_recuperar": 124,
   "fallos": []
  },
  "tesoro": {
@@ -56,10 +56,8 @@
   "resultado": "OK"
  },
  "ofr": {
-  "resultado": "OK",
-  "filas": 6830,
-  "datos_nuevos": 53271,
-  "sin_cambios_en_el_fichero": false
+  "resultado": "SIN CAMBIOS",
+  "http": 304
  },
  "series": 108,
  "sirena": {

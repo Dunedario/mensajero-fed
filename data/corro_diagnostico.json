@@ -57,7 +57,7 @@
         "DATE",
         "PRICE"
       ],
-      "valores": 9157,
+      "valores": 10047,
       "ultima_fecha": "2026-12-22"
     },
     "wti": {
@@ -65,9 +65,9 @@
         "DATE",
         "PRICE"
       ],
-      "valores": 9571,
+      "valores": 10314,
       "ultima_fecha": "2026-12-22"
     }
   },
-  "actualizado_utc": "2026-12-26T07:12:27Z"
+  "actualizado_utc": "2026-12-28T07:43:32Z"
 }

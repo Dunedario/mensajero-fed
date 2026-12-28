@@ -1,5 +1,5 @@
 {
-  "ejecucion_utc": "2026-12-26T07:12:27Z",
+  "ejecucion_utc": "2026-12-28T07:43:32Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "version": "corro_brent v1.0.2 (18-dic-2026)",
   "peticiones": [
@@ -24,20 +24,20 @@
     {
       "url": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv",
       "http": 200,
-      "bytes": 164514,
+      "bytes": 180320,
       "tipo": "text/plain; charset=utf-8",
-      "etag": "\"3da6d11d108f1d7a922ebbe96d07ba3d4f38a81f24a692cb90d4c394c914a618\"",
+      "etag": "\"4d529ef00cfbb9aee0d62f30e337237803ba4069001ff27f31e85b0f54ab26b5\"",
       "last_modified": null,
-      "sha256": "de47d44ef64d3dd9aaba07bcb206f803a742fcb68b85b8564e9e5380c4417d78"
+      "sha256": "bb1ed9add45f1678464f7f01f268d11fad311b67c834b13822eded89ca2b4223"
     },
     {
       "url": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/wti-daily.csv",
       "http": 200,
-      "bytes": 171668,
+      "bytes": 184933,
       "tipo": "text/plain; charset=utf-8",
-      "etag": "\"59f376f4a22b474f2c2d5d95dd7e450418a230b21fce99029fe4a20939d564e2\"",
+      "etag": "\"64fcb57b26dfeb1d4c92cfabb124480255fefb93a2bb01a9b888afaf601a9ef2\"",
       "last_modified": null,
-      "sha256": "10357beedbfcf3f9d90e3830823d0ead66e44d19d7c9fba186a4e2555d512300"
+      "sha256": "ed673088f577315da28ee0369ee14121778aeec8cd4802db9d40bacfbb5fa8a2"
     }
   ],
   "cftc": {
