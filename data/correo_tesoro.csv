@@ -1,5 +1,4 @@
 serie,fecha,valor
-tesoro.cuenta_general,2022-10-20,635492
 tesoro.cuenta_general,2022-10-21,624584
 tesoro.cuenta_general,2022-10-24,636785
 tesoro.cuenta_general,2022-10-25,659483
@@ -1045,3 +1044,4 @@ tesoro.cuenta_general,2026-12-18,901730
 tesoro.cuenta_general,2026-12-21,916207
 tesoro.cuenta_general,2026-12-22,905768
 tesoro.cuenta_general,2026-12-23,872525
+tesoro.cuenta_general,2026-12-24,877329

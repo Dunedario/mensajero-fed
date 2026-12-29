@@ -34,47 +34,47 @@
   ]
  },
  "h41": {
-  "miercoles": "2026-12-16",
+  "miercoles": "2026-12-23",
   "filas": {
    "reservas": [
-    2995713.0,
-    2919473.0
+    2950373.0,
+    3006153.0
    ],
    "cuenta_del_tesoro": [
-    849676.0,
-    924399.0
+    900374.0,
+    872525.0
    ],
    "repo_inverso": [
-    332744.0,
-    339458.0
+    324874.0,
+    319755.0
    ],
    "repo_inverso_extranjero": [
-    330701.0,
-    329587.0
+    321605.0,
+    318340.0
    ],
    "valores_en_cartera": [
-    6474762.0,
-    6478384.0
+    6481057.0,
+    6483150.0
    ],
    "repo": [
-    4.0,
-    2.0
+    430.0,
+    1.0
    ],
    "credito_primario": [
-    8746.0,
-    8921.0
+    9129.0,
+    10253.0
    ],
    "permutas_de_liquidez": [
-    114.0,
-    114.0
+    349.0,
+    349.0
    ],
    "billetes": [
-    2524291.0,
-    2526909.0
+    2529469.0,
+    2533258.0
    ],
    "total_que_aporta": [
-    6797141.0,
-    6801632.0
+    6806676.0,
+    6809993.0
    ]
   },
   "muestra": {
@@ -82,17 +82,17 @@
    "valores_en_cartera": "<tr style=\"height:10.1pt\"> <td style=\"width:216.25pt; border-right-style:solid; border-right-width:1pt; vertical-align:bottom\" id=\"t1r2c1\" header=\"t1h1c1 \"> <p style=\"margin-top:0pt; margin-bottom:0pt; text-indent:8.8pt; font-size:8pt\"> <span style=\"font-family:Arial\">Securities held outright</span><span style=\"font-family:Arial; font-size:5.33pt; vertical-align:super\">1</span> </p> </td> <td style=\"width:85pt; border-right-style:solid; border-right-width:1pt; vertical-align:bottom\" id=\"t1r2c2\" ",
    "cabecera": [
     "Factors Affecting Reserve Balances of Depository Institutions and Condition Statement of Federal Reserve Banks | ",
-    "Reserve Bank credit, related items, and reserve balances of depository institutions at Federal Reserve Banks | Averages of daily figures | Wednesday Dec 16, 2026",
-    "Week ended Dec 16, 2026 | Change from week ended",
-    "Dec 9, 2026 | Dec 17, 2025",
-    "Reserve Bank credit | 6,698,964 | + 6,044 | + 196,854 | 6,703,575",
-    "Securities held outright 1 | 6,474,762 | + 3,352 | + 224,296 | 6,478,384"
+    "Reserve Bank credit, related items, and reserve balances of depository institutions at Federal Reserve Banks | Averages of daily figures | Wednesday Dec 23, 2026",
+    "Week ended Dec 23, 2026 | Change from week ended",
+    "Dec 16, 2026 | Dec 24, 2025",
+    "Reserve Bank credit | 6,708,562 | + 9,598 | + 184,723 | 6,711,908",
+    "Securities held outright 1 | 6,481,057 | + 6,295 | + 208,536 | 6,483,150"
    ]
   }
  },
  "tesoro_cuenta": {
-  "filas": 32,
-  "fechas": 8,
+  "filas": 36,
+  "fechas": 9,
   "tipos": [
    "Total TGA Deposits (Table II)",
    "Total TGA Withdrawals (Table II) (-)",
@@ -100,10 +100,10 @@
    "Treasury General Account (TGA) Opening Balance"
   ],
   "muestra": {
-   "record_date": "2026-12-23",
+   "record_date": "2026-12-24",
    "account_type": "Treasury General Account (TGA) Closing Balance",
    "close_today_bal": "null",
-   "open_today_bal": "872525"
+   "open_today_bal": "877329"
   }
  },
  "tesoro_subastas": {
@@ -138,13 +138,47 @@
    "SOFRAI",
    "TGCR"
   ],
-  "datos_nuevos": 0
+  "datos_nuevos": 2
  },
  "nyfed_repo_inverso": {
-  "operaciones": 9,
-  "fechas": 9
+  "operaciones": 10,
+  "fechas": 10
  },
- "actualizado_utc": "2026-12-28T07:43:39Z",
+ "ofr": {
+  "cabecera": [
+   "date",
+   "ofr_fsi",
+   "credit",
+   "equity_valuation",
+   "safe_assets",
+   "funding",
+   "volatility",
+   "united_states",
+   "other_advanced_economies",
+   "emerging_markets"
+  ],
+  "filas": 6831,
+  "columnas_leidas": {
+   "fsi": 1,
+   "credito": 2,
+   "valoracion_de_bolsa": 3,
+   "activos_refugio": 4,
+   "financiacion": 5,
+   "volatilidad": 6,
+   "eeuu": 7,
+   "otras_avanzadas": 8,
+   "emergentes": 9
+  },
+  "ultima_fila": [
+   "2026-12-24",
+   "-2.32",
+   "-0.784",
+   "-0.377",
+   "-0.306",
+   "-0.147"
+  ]
+ },
+ "actualizado_utc": "2026-12-29T07:35:24Z",
  "peticiones": [
   {
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=cftc_contract_market_code+in%28%2713874A%27%2C%271170E1%27%2C%27042601%27%2C%27043602%27%2C%27099741%27%2C%27097741%27%2C%27092741%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=8000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Copen_interest_all%2Cdealer_positions_long_all%2Cdealer_positions_short_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short",
@@ -179,74 +213,74 @@
   {
    "url": "https://www.federalreserve.gov/releases/h41/current/h41.htm",
    "http": 200,
-   "bytes": 681261,
+   "bytes": 680951,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 17 Dec 2026 21:30:02 GMT",
-   "sha256": "5c4b29ff2d7dd2e774b1b35f1dc1224d830f5e1d2923f3237703ba4edb910dac"
+   "last_modified": "Mon, 28 Dec 2026 21:30:01 GMT",
+   "sha256": "9d9ab895f05c5703a087f060edfc6798a617b99d65811edeed41f9a1bdd9380b"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260521/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260409/",
    "http": 200,
-   "bytes": 701952,
+   "bytes": 704900,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 21 May 2026 20:30:13 GMT",
-   "sha256": "507d6459dccdea43d2460acc44f32490f83e298f222a456b97f8e1878d06c01e"
+   "last_modified": "Thu, 09 Apr 2026 20:30:05 GMT",
+   "sha256": "3cf9019976c2a106ad4fe379f3aa95e4ad0b6b6a946d31cd46de3201c14ff2b5"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260514/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260402/",
    "http": 200,
-   "bytes": 705133,
+   "bytes": 705215,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 14 May 2026 20:30:04 GMT",
-   "sha256": "3427244516c92ce2afc9fd8a447847c42bb328226fcf896b01392ccf0b0d2a98"
+   "last_modified": "Thu, 02 Apr 2026 20:30:13 GMT",
+   "sha256": "de8031aea0c3e348af3e4d9ae31cbf146fc2627672a6391bb9e558997a58861e"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260507/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260326/",
    "http": 200,
-   "bytes": 705423,
+   "bytes": 705445,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 07 May 2026 20:30:10 GMT",
-   "sha256": "c7ce2ecf008c68a6f34836a2e044349078a64f4425d6ae2dfaf98490743ed1bf"
+   "last_modified": "Thu, 26 Mar 2026 20:30:05 GMT",
+   "sha256": "d9ed96450912d8f913b537ba35568e91343fd766c756cc92f365aac2bcf2288f"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260430/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260319/",
    "http": 200,
-   "bytes": 707467,
+   "bytes": 705695,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 30 Apr 2026 20:30:01 GMT",
-   "sha256": "99f9711b6534e0199ba2b3a1db6d9bcb7d15ac637ca5168aaf46f2702b7b730a"
+   "last_modified": "Thu, 19 Mar 2026 20:30:01 GMT",
+   "sha256": "005928a1c2bbf34a2dd42678dab774b1b78776e0178f633979ee24dd93342aeb"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260423/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260312/",
    "http": 200,
-   "bytes": 705180,
+   "bytes": 705225,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 23 Apr 2026 20:30:06 GMT",
-   "sha256": "b0320eba2a4682fb63ba0c780afb8f2ef7d7cee6dde3518d155478631fbbfe41"
+   "last_modified": "Thu, 12 Mar 2026 20:30:09 GMT",
+   "sha256": "b958889f7ec00328b983c31c0ab5b1da14d267bfd60fa2bf6ca4542474e74185"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20260416/",
+   "url": "https://www.federalreserve.gov/releases/h41/20260305/",
    "http": 200,
-   "bytes": 705175,
+   "bytes": 705330,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 16 Apr 2026 20:30:01 GMT",
-   "sha256": "c43f61b3786eb057c01b0869f815b6499c12427f626ba9afc2aec7177081a1ab"
+   "last_modified": "Thu, 05 Mar 2026 21:30:07 GMT",
+   "sha256": "aeced396ab80900fcc595d0fe898c50151b0fad6d7b6767abcc0fc88ca22c96c"
   },
   {
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?fields=record_date%2Caccount_type%2Cclose_today_bal%2Copen_today_bal&filter=record_date%3Agte%3A2026-12-13&sort=record_date&format=json&page%5Bsize%5D=10000",
    "http": 200,
-   "bytes": 5031,
+   "bytes": 5580,
    "tipo": "application/json",
    "etag": null,
    "last_modified": null,
-   "sha256": "dc8ee7e53f1d773b4d29adbcbd0aba7bf6036833486ed7c6d6fe766a605609d8"
+   "sha256": "adfa5d7ff6b14104585a209e7b25f5ab108d03c5c3e61d8f0065ef2838d153c2"
   },
   {
    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date%3Agte%3A2026-09-08%2Csecurity_type%3Ain%3A%28Note%2CBond%29&sort=auction_date&format=json&page%5Bsize%5D=2000&fields=record_date%2Ccusip%2Csecurity_type%2Csecurity_term%2Coriginal_security_term%2Cinflation_index_security%2Cfloating_rate%2Cauction_date%2Cbid_to_cover_ratio%2Chigh_yield%2Coffering_amt%2Ctotal_accepted%2Ccomp_accepted%2Cprimary_dealer_accepted%2Cindirect_bidder_accepted%2Cdirect_bidder_accepted",
@@ -258,26 +292,31 @@
    "sha256": "f38f1d9863a20fa369c1708ec43d47ae0ccdd0f569867358ee89718bfbae1a89"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-13&endDate=2026-12-28",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-13&endDate=2026-12-29",
    "http": 200,
-   "bytes": 11457,
+   "bytes": 12866,
    "tipo": "application/json;charset=utf-8",
    "etag": null,
    "last_modified": null,
-   "sha256": "4b9bfb3af9b5aab2e5e02d8a00c64873eba0245c3065f51e2f1cf52b73eea50b"
+   "sha256": "b48834d744f5c1b89c126e86630da91b526a300ec0f1ecb5a695d55c512d3306"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-14&endDate=2026-12-28&operationTypes=Reverse+Repo",
+   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-14&endDate=2026-12-29&operationTypes=Reverse+Repo",
    "http": 200,
-   "bytes": 19651,
+   "bytes": 21802,
    "tipo": "application/json;charset=utf-8",
    "etag": null,
    "last_modified": null,
-   "sha256": "4f31c6d599af89d45e2c7a21035a7246e1e659d167108c115e8fc2f5aa7a5ff4"
+   "sha256": "a028291bf8f87321ac09ba5ac27f3845e3d7fd02e2911c4f2d7ec036000a750d"
   },
   {
    "url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
-   "http": 304
+   "http": 200,
+   "bytes": 520131,
+   "tipo": "text/csv",
+   "etag": "\"ba387d046f0455058a56d228b4a862b9\"",
+   "last_modified": "Mon, 28 Dec 2026 15:00:15 GMT",
+   "sha256": "f6340fe4d5c4fa030051dc548ccdc7c4ae55a738f7cf014fb55030cd3233fe76"
   }
  ]
 }
