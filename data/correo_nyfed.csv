@@ -1,5 +1,4 @@
 serie,fecha,valor
-nyfed.effr,2022-10-21,3.08
 nyfed.effr,2022-10-24,3.08
 nyfed.effr,2022-10-25,3.08
 nyfed.effr,2022-10-26,3.08
@@ -1045,7 +1044,7 @@ nyfed.effr,2026-12-21,4.14
 nyfed.effr,2026-12-22,4.14
 nyfed.effr,2026-12-23,4.14
 nyfed.effr,2026-12-24,4.14
-nyfed.effr_volumen,2022-10-21,99
+nyfed.effr,2026-12-28,4.14
 nyfed.effr_volumen,2022-10-24,99
 nyfed.effr_volumen,2022-10-25,103
 nyfed.effr_volumen,2022-10-26,99
@@ -2091,7 +2090,7 @@ nyfed.effr_volumen,2026-12-21,84
 nyfed.effr_volumen,2026-12-22,86
 nyfed.effr_volumen,2026-12-23,99
 nyfed.effr_volumen,2026-12-24,101
-nyfed.repo_inverso,2022-10-21,2265.809
+nyfed.effr_volumen,2026-12-28,98
 nyfed.repo_inverso,2022-10-24,2242.044
 nyfed.repo_inverso,2022-10-25,2195.616
 nyfed.repo_inverso,2022-10-26,2186.856
@@ -3133,7 +3132,7 @@ nyfed.repo_inverso,2026-12-22,0.262
 nyfed.repo_inverso,2026-12-23,1.415
 nyfed.repo_inverso,2026-12-24,0.85
 nyfed.repo_inverso,2026-12-28,0.85
-nyfed.sofr,2022-10-21,3.02
+nyfed.repo_inverso,2026-12-29,0.725
 nyfed.sofr,2022-10-24,3.01
 nyfed.sofr,2022-10-25,3.02
 nyfed.sofr,2022-10-26,3.03
@@ -4174,7 +4173,7 @@ nyfed.sofr,2026-12-21,4.17
 nyfed.sofr,2026-12-22,4.17
 nyfed.sofr,2026-12-23,4.19
 nyfed.sofr,2026-12-24,4.22
-nyfed.sofr_volumen,2022-10-21,955
+nyfed.sofr,2026-12-28,4.22
 nyfed.sofr_volumen,2022-10-24,962
 nyfed.sofr_volumen,2022-10-25,961
 nyfed.sofr_volumen,2022-10-26,972
@@ -5215,3 +5214,4 @@ nyfed.sofr_volumen,2026-12-21,3234
 nyfed.sofr_volumen,2026-12-22,3255
 nyfed.sofr_volumen,2026-12-23,3241
 nyfed.sofr_volumen,2026-12-24,3244
+nyfed.sofr_volumen,2026-12-28,3246

@@ -440,5 +440,17 @@
     },
     "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip",
     "lectura": 2
+  },
+  "2026-12-29": {
+    "http": 200,
+    "fichero": "SEC_CUMULATIVE_CREDITS_2026_12_29.csv",
+    "filas": 850,
+    "coincidencias": {
+      "Microsoft": 1,
+      "Nvidia": 1,
+      "Oracle": 1
+    },
+    "plantilla": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_{f:%Y_%m_%d}.zip",
+    "lectura": 2
   }
 }

@@ -1,5 +1,4 @@
 serie,fecha,valor
-ofr.activos_refugio,2022-10-21,-0.320244
 ofr.activos_refugio,2022-10-24,-0.325451
 ofr.activos_refugio,2022-10-25,-0.321051
 ofr.activos_refugio,2022-10-26,-0.309411
@@ -1088,7 +1087,7 @@ ofr.activos_refugio,2026-12-21,-0.304
 ofr.activos_refugio,2026-12-22,-0.303
 ofr.activos_refugio,2026-12-23,-0.303
 ofr.activos_refugio,2026-12-24,-0.306
-ofr.credito,2022-10-21,0.915015
+ofr.activos_refugio,2026-12-25,-0.307
 ofr.credito,2022-10-24,0.880718
 ofr.credito,2022-10-25,0.894656
 ofr.credito,2022-10-26,0.85979
@@ -2177,7 +2176,7 @@ ofr.credito,2026-12-21,-0.77
 ofr.credito,2026-12-22,-0.778
 ofr.credito,2026-12-23,-0.781
 ofr.credito,2026-12-24,-0.784
-ofr.eeuu,2022-10-21,0.861459
+ofr.credito,2026-12-25,-0.784
 ofr.eeuu,2022-10-24,0.679652
 ofr.eeuu,2022-10-25,0.596591
 ofr.eeuu,2022-10-26,0.51366
@@ -3266,7 +3265,7 @@ ofr.eeuu,2026-12-21,-1.05
 ofr.eeuu,2026-12-22,-1.009
 ofr.eeuu,2026-12-23,-1.087
 ofr.eeuu,2026-12-24,-1.128
-ofr.emergentes,2022-10-21,0.451609
+ofr.eeuu,2026-12-25,-1.127
 ofr.emergentes,2022-10-24,0.483064
 ofr.emergentes,2022-10-25,0.510509
 ofr.emergentes,2022-10-26,0.495284
@@ -4355,7 +4354,7 @@ ofr.emergentes,2026-12-21,-0.445
 ofr.emergentes,2026-12-22,-0.438
 ofr.emergentes,2026-12-23,-0.435
 ofr.emergentes,2026-12-24,-0.44
-ofr.financiacion,2022-10-21,-0.085886
+ofr.emergentes,2026-12-25,-0.44
 ofr.financiacion,2022-10-24,-0.195445
 ofr.financiacion,2022-10-25,-0.139403
 ofr.financiacion,2022-10-26,-0.121609
@@ -5444,7 +5443,7 @@ ofr.financiacion,2026-12-21,-0.173
 ofr.financiacion,2026-12-22,-0.145
 ofr.financiacion,2026-12-23,-0.149
 ofr.financiacion,2026-12-24,-0.147
-ofr.fsi,2022-10-21,3.195306
+ofr.financiacion,2026-12-25,-0.146
 ofr.fsi,2022-10-24,3.030407
 ofr.fsi,2022-10-25,2.860204
 ofr.fsi,2022-10-26,2.6525
@@ -6533,7 +6532,7 @@ ofr.fsi,2026-12-21,-2.236
 ofr.fsi,2026-12-22,-2.145
 ofr.fsi,2026-12-23,-2.255
 ofr.fsi,2026-12-24,-2.32
-ofr.otras_avanzadas,2022-10-21,1.882238
+ofr.fsi,2026-12-25,-2.39
 ofr.otras_avanzadas,2022-10-24,1.86769
 ofr.otras_avanzadas,2022-10-25,1.753104
 ofr.otras_avanzadas,2022-10-26,1.643556
@@ -7622,7 +7621,7 @@ ofr.otras_avanzadas,2026-12-21,-0.74
 ofr.otras_avanzadas,2026-12-22,-0.697
 ofr.otras_avanzadas,2026-12-23,-0.733
 ofr.otras_avanzadas,2026-12-24,-0.752
-ofr.valoracion_de_bolsa,2022-10-21,0.206141
+ofr.otras_avanzadas,2026-12-25,-0.823
 ofr.valoracion_de_bolsa,2022-10-24,0.195068
 ofr.valoracion_de_bolsa,2022-10-25,0.172606
 ofr.valoracion_de_bolsa,2022-10-26,0.165067
@@ -8711,7 +8710,7 @@ ofr.valoracion_de_bolsa,2026-12-21,-0.367
 ofr.valoracion_de_bolsa,2026-12-22,-0.359
 ofr.valoracion_de_bolsa,2026-12-23,-0.363
 ofr.valoracion_de_bolsa,2026-12-24,-0.377
-ofr.volatilidad,2022-10-21,2.480281
+ofr.valoracion_de_bolsa,2026-12-25,-0.376
 ofr.volatilidad,2022-10-24,2.475517
 ofr.volatilidad,2022-10-25,2.253397
 ofr.volatilidad,2022-10-26,2.058663
@@ -9800,3 +9799,4 @@ ofr.volatilidad,2026-12-21,-0.622
 ofr.volatilidad,2026-12-22,-0.559
 ofr.volatilidad,2026-12-23,-0.659
 ofr.volatilidad,2026-12-24,-0.706
+ofr.volatilidad,2026-12-25,-0.777

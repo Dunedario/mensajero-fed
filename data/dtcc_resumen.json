@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-29T07:35:08Z",
+  "actualizado_utc": "2026-12-30T07:24:01Z",
   "unidades": "puntos básicos; diferencial a la par a cinco años deducido de la cinta",
   "version": "v2 (5-dic-2026): cotización o pago en efectivo con cupón corrido; validada con error mediano de 0,2 pb",
   "modelo": {
@@ -16,6 +16,19 @@
   "emisores": {
     "Nvidia": {
       "ultima": {
+        "fecha": "2026-12-29",
+        "emisor": "Nvidia",
+        "operaciones": 1,
+        "nominal_minimo_millones": 5.0,
+        "operaciones_5a": 1,
+        "cotizadas_5a": 0,
+        "mediana_pb_5a": 129.3,
+        "minimo_pb_5a": 129.3,
+        "maximo_pb_5a": 129.3,
+        "ultima_pb_5a": 129.3,
+        "metodo": "pago → modelo (nominal topado, 5 M)"
+      },
+      "anterior": {
         "fecha": "2026-12-28",
         "emisor": "Nvidia",
         "operaciones": 1,
@@ -27,19 +40,6 @@
         "maximo_pb_5a": 130.5,
         "ultima_pb_5a": 130.5,
         "metodo": "cotizado: diferencial decimal (por magnitud)"
-      },
-      "anterior": {
-        "fecha": "2026-12-22",
-        "emisor": "Nvidia",
-        "operaciones": 1,
-        "nominal_minimo_millones": 5.0,
-        "operaciones_5a": 1,
-        "cotizadas_5a": 0,
-        "mediana_pb_5a": 130.4,
-        "minimo_pb_5a": 130.4,
-        "maximo_pb_5a": 130.4,
-        "ultima_pb_5a": 130.4,
-        "metodo": "pago → modelo (nominal topado, 5 M)"
       }
     },
     "Alphabet": {

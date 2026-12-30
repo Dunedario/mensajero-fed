@@ -1,21 +1,21 @@
 {
-  "ejecucion_utc": "2026-12-29T07:35:08Z",
+  "ejecucion_utc": "2026-12-30T07:24:01Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "fuente": "DTCC, informes acumulados de la SEC, clase CREDITS",
   "peticiones": [
     {
-      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_28.zip",
+      "url": "https://pddata.dtcc.com/ppd/api/report/cumulative/sec/SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
       "http": 200,
-      "bytes": 13903,
+      "bytes": 68582,
       "tipo": "application/octet-stream"
     }
   ],
   "resultado": "OK",
-  "operaciones_en_historia": 1956,
-  "filas_nuevas": 10,
+  "operaciones_en_historia": 1959,
+  "filas_nuevas": 3,
   "por_emisor": {
-    "Meta": 2,
+    "Microsoft": 1,
     "Nvidia": 1,
-    "Alphabet": 7
+    "Oracle": 1
   }
 }
