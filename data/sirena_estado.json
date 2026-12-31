@@ -1,8 +1,9 @@
 {
  "avisados": {
   "muda:subastas": "2026-12-24",
-  "manos:EURO:vendedor": "2026-12-24"
+  "manos:EURO:vendedor": "2026-12-24",
+  "manos:PLATA:vendedor": "2026-12-31"
  },
- "actualizado_utc": "2026-12-30T07:24:38Z",
+ "actualizado_utc": "2026-12-31T07:27:58Z",
  "estrenada": true
 }

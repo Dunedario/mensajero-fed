@@ -219,6 +219,7 @@ cot.COBRE.abiertos,2026-12-08,288583
 cot.COBRE.abiertos,2026-12-14,295176
 cot.COBRE.abiertos,2026-12-16,297642
 cot.COBRE.abiertos,2026-12-21,296535
+cot.COBRE.abiertos,2026-12-28,301636
 cot.COBRE.comerciales_neto,2022-10-18,19696
 cot.COBRE.comerciales_neto,2022-10-25,15907
 cot.COBRE.comerciales_neto,2022-11-01,7998
@@ -439,6 +440,7 @@ cot.COBRE.comerciales_neto,2026-12-08,-10961
 cot.COBRE.comerciales_neto,2026-12-14,-11592
 cot.COBRE.comerciales_neto,2026-12-16,-12428
 cot.COBRE.comerciales_neto,2026-12-21,-13346
+cot.COBRE.comerciales_neto,2026-12-28,-18149
 cot.COBRE.fondos_corto,2022-10-18,44535
 cot.COBRE.fondos_corto,2022-10-25,41951
 cot.COBRE.fondos_corto,2022-11-01,34438
@@ -659,6 +661,7 @@ cot.COBRE.fondos_corto,2026-12-08,22469
 cot.COBRE.fondos_corto,2026-12-14,24584
 cot.COBRE.fondos_corto,2026-12-16,26609
 cot.COBRE.fondos_corto,2026-12-21,25139
+cot.COBRE.fondos_corto,2026-12-28,23692
 cot.COBRE.fondos_largo,2022-10-18,38297
 cot.COBRE.fondos_largo,2022-10-25,38663
 cot.COBRE.fondos_largo,2022-11-01,39527
@@ -879,6 +882,7 @@ cot.COBRE.fondos_largo,2026-12-08,45895
 cot.COBRE.fondos_largo,2026-12-14,47767
 cot.COBRE.fondos_largo,2026-12-16,48498
 cot.COBRE.fondos_largo,2026-12-21,49270
+cot.COBRE.fondos_largo,2026-12-28,53260
 cot.EURO.abiertos,2022-10-18,640469
 cot.EURO.abiertos,2022-10-25,666719
 cot.EURO.abiertos,2022-11-01,671729
@@ -1099,6 +1103,7 @@ cot.EURO.abiertos,2026-12-08,911914
 cot.EURO.abiertos,2026-12-14,1008995
 cot.EURO.abiertos,2026-12-16,846693
 cot.EURO.abiertos,2026-12-21,849851
+cot.EURO.abiertos,2026-12-28,858051
 cot.EURO.fondos_corto,2022-10-18,80045
 cot.EURO.fondos_corto,2022-10-25,88897
 cot.EURO.fondos_corto,2022-11-01,84155
@@ -1319,6 +1324,7 @@ cot.EURO.fondos_corto,2026-12-08,188184
 cot.EURO.fondos_corto,2026-12-14,192333
 cot.EURO.fondos_corto,2026-12-16,188778
 cot.EURO.fondos_corto,2026-12-21,191852
+cot.EURO.fondos_corto,2026-12-28,199547
 cot.EURO.fondos_largo,2022-10-18,69229
 cot.EURO.fondos_largo,2022-10-25,83693
 cot.EURO.fondos_largo,2022-11-01,88366
@@ -1539,6 +1545,7 @@ cot.EURO.fondos_largo,2026-12-08,106604
 cot.EURO.fondos_largo,2026-12-14,115895
 cot.EURO.fondos_largo,2026-12-16,109554
 cot.EURO.fondos_largo,2026-12-21,111727
+cot.EURO.fondos_largo,2026-12-28,115193
 cot.EURO.gestores_neto,2022-10-18,217994
 cot.EURO.gestores_neto,2022-10-25,239411
 cot.EURO.gestores_neto,2022-11-01,257326
@@ -1759,6 +1766,7 @@ cot.EURO.gestores_neto,2026-12-08,241488
 cot.EURO.gestores_neto,2026-12-14,246047
 cot.EURO.gestores_neto,2026-12-16,241819
 cot.EURO.gestores_neto,2026-12-21,247123
+cot.EURO.gestores_neto,2026-12-28,238972
 cot.EURO.intermediarios_neto,2022-10-18,-258551
 cot.EURO.intermediarios_neto,2022-10-25,-281694
 cot.EURO.intermediarios_neto,2022-11-01,-314879
@@ -1979,6 +1987,7 @@ cot.EURO.intermediarios_neto,2026-12-08,-193115
 cot.EURO.intermediarios_neto,2026-12-14,-196239
 cot.EURO.intermediarios_neto,2026-12-16,-190456
 cot.EURO.intermediarios_neto,2026-12-21,-195637
+cot.EURO.intermediarios_neto,2026-12-28,-183461
 cot.FRANCO.abiertos,2022-10-18,44911
 cot.FRANCO.abiertos,2022-10-25,46594
 cot.FRANCO.abiertos,2022-11-01,50107
@@ -2199,6 +2208,7 @@ cot.FRANCO.abiertos,2026-12-08,141451
 cot.FRANCO.abiertos,2026-12-14,143501
 cot.FRANCO.abiertos,2026-12-16,99081
 cot.FRANCO.abiertos,2026-12-21,101003
+cot.FRANCO.abiertos,2026-12-28,98421
 cot.FRANCO.fondos_corto,2022-10-18,7467
 cot.FRANCO.fondos_corto,2022-10-25,9258
 cot.FRANCO.fondos_corto,2022-11-01,12520
@@ -2419,6 +2429,7 @@ cot.FRANCO.fondos_corto,2026-12-08,20292
 cot.FRANCO.fondos_corto,2026-12-14,21297
 cot.FRANCO.fondos_corto,2026-12-16,22948
 cot.FRANCO.fondos_corto,2026-12-21,22839
+cot.FRANCO.fondos_corto,2026-12-28,21426
 cot.FRANCO.fondos_largo,2022-10-18,6523
 cot.FRANCO.fondos_largo,2022-10-25,5237
 cot.FRANCO.fondos_largo,2022-11-01,6465
@@ -2639,6 +2650,7 @@ cot.FRANCO.fondos_largo,2026-12-08,8538
 cot.FRANCO.fondos_largo,2026-12-14,8072
 cot.FRANCO.fondos_largo,2026-12-16,10198
 cot.FRANCO.fondos_largo,2026-12-21,9664
+cot.FRANCO.fondos_largo,2026-12-28,6289
 cot.FRANCO.gestores_neto,2022-10-18,-11740
 cot.FRANCO.gestores_neto,2022-10-25,-12476
 cot.FRANCO.gestores_neto,2022-11-01,-13399
@@ -2859,6 +2871,7 @@ cot.FRANCO.gestores_neto,2026-12-08,-26195
 cot.FRANCO.gestores_neto,2026-12-14,-27949
 cot.FRANCO.gestores_neto,2026-12-16,-28308
 cot.FRANCO.gestores_neto,2026-12-21,-29092
+cot.FRANCO.gestores_neto,2026-12-28,-26131
 cot.FRANCO.intermediarios_neto,2022-10-18,24696
 cot.FRANCO.intermediarios_neto,2022-10-25,28358
 cot.FRANCO.intermediarios_neto,2022-11-01,32401
@@ -3079,6 +3092,7 @@ cot.FRANCO.intermediarios_neto,2026-12-08,50915
 cot.FRANCO.intermediarios_neto,2026-12-14,51346
 cot.FRANCO.intermediarios_neto,2026-12-16,50099
 cot.FRANCO.intermediarios_neto,2026-12-21,53688
+cot.FRANCO.intermediarios_neto,2026-12-28,53130
 cot.ORO.abiertos,2022-10-18,434701
 cot.ORO.abiertos,2022-10-25,456072
 cot.ORO.abiertos,2022-11-01,467276
@@ -3299,6 +3313,7 @@ cot.ORO.abiertos,2026-12-08,352525
 cot.ORO.abiertos,2026-12-14,364820
 cot.ORO.abiertos,2026-12-16,365321
 cot.ORO.abiertos,2026-12-21,370718
+cot.ORO.abiertos,2026-12-28,370175
 cot.ORO.comerciales_neto,2022-10-18,-90030
 cot.ORO.comerciales_neto,2022-10-25,-80213
 cot.ORO.comerciales_neto,2022-11-01,-74782
@@ -3519,6 +3534,7 @@ cot.ORO.comerciales_neto,2026-12-08,-181263
 cot.ORO.comerciales_neto,2026-12-14,-189393
 cot.ORO.comerciales_neto,2026-12-16,-190375
 cot.ORO.comerciales_neto,2026-12-21,-192197
+cot.ORO.comerciales_neto,2026-12-28,-189985
 cot.ORO.fondos_corto,2022-10-18,99042
 cot.ORO.fondos_corto,2022-10-25,110804
 cot.ORO.fondos_corto,2022-11-01,119614
@@ -3739,6 +3755,7 @@ cot.ORO.fondos_corto,2026-12-08,25487
 cot.ORO.fondos_corto,2026-12-14,24373
 cot.ORO.fondos_corto,2026-12-16,24321
 cot.ORO.fondos_corto,2026-12-21,23643
+cot.ORO.fondos_corto,2026-12-28,23286
 cot.ORO.fondos_largo,2022-10-18,73344
 cot.ORO.fondos_largo,2022-10-25,72016
 cot.ORO.fondos_largo,2022-11-01,78213
@@ -3959,6 +3976,7 @@ cot.ORO.fondos_largo,2026-12-08,124338
 cot.ORO.fondos_largo,2026-12-14,132002
 cot.ORO.fondos_largo,2026-12-16,131231
 cot.ORO.fondos_largo,2026-12-21,129294
+cot.ORO.fondos_largo,2026-12-28,127759
 cot.PLATA.abiertos,2022-10-18,136055
 cot.PLATA.abiertos,2022-10-25,139085
 cot.PLATA.abiertos,2022-11-01,138875
@@ -4179,6 +4197,7 @@ cot.PLATA.abiertos,2026-12-08,114547
 cot.PLATA.abiertos,2026-12-14,114162
 cot.PLATA.abiertos,2026-12-16,112728
 cot.PLATA.abiertos,2026-12-21,113162
+cot.PLATA.abiertos,2026-12-28,115999
 cot.PLATA.comerciales_neto,2022-10-18,-9085
 cot.PLATA.comerciales_neto,2022-10-25,-8857
 cot.PLATA.comerciales_neto,2022-11-01,-10363
@@ -4399,6 +4418,7 @@ cot.PLATA.comerciales_neto,2026-12-08,-25267
 cot.PLATA.comerciales_neto,2026-12-14,-23668
 cot.PLATA.comerciales_neto,2026-12-16,-23950
 cot.PLATA.comerciales_neto,2026-12-21,-23248
+cot.PLATA.comerciales_neto,2026-12-28,-23340
 cot.PLATA.fondos_corto,2022-10-18,44077
 cot.PLATA.fondos_corto,2022-10-25,43146
 cot.PLATA.fondos_corto,2022-11-01,41460
@@ -4619,6 +4639,7 @@ cot.PLATA.fondos_corto,2026-12-08,19067
 cot.PLATA.fondos_corto,2026-12-14,18506
 cot.PLATA.fondos_corto,2026-12-16,18249
 cot.PLATA.fondos_corto,2026-12-21,17902
+cot.PLATA.fondos_corto,2026-12-28,19298
 cot.PLATA.fondos_largo,2022-10-18,36365
 cot.PLATA.fondos_largo,2022-10-25,35428
 cot.PLATA.fondos_largo,2022-11-01,36025
@@ -4839,6 +4860,7 @@ cot.PLATA.fondos_largo,2026-12-08,15667
 cot.PLATA.fondos_largo,2026-12-14,14078
 cot.PLATA.fondos_largo,2026-12-16,14990
 cot.PLATA.fondos_largo,2026-12-21,14805
+cot.PLATA.fondos_largo,2026-12-28,15471
 cot.SP500.abiertos,2022-10-18,2336566
 cot.SP500.abiertos,2022-10-25,2361824
 cot.SP500.abiertos,2022-11-01,2336711
@@ -5059,6 +5081,7 @@ cot.SP500.abiertos,2026-12-08,2156509
 cot.SP500.abiertos,2026-12-14,2520349
 cot.SP500.abiertos,2026-12-16,2648405
 cot.SP500.abiertos,2026-12-21,1873642
+cot.SP500.abiertos,2026-12-28,1874501
 cot.SP500.fondos_corto,2022-10-18,567495
 cot.SP500.fondos_corto,2022-10-25,598944
 cot.SP500.fondos_corto,2022-11-01,556267
@@ -5279,6 +5302,7 @@ cot.SP500.fondos_corto,2026-12-08,451892
 cot.SP500.fondos_corto,2026-12-14,442514
 cot.SP500.fondos_corto,2026-12-16,462272
 cot.SP500.fondos_corto,2026-12-21,512642
+cot.SP500.fondos_corto,2026-12-28,558609
 cot.SP500.fondos_largo,2022-10-18,154213
 cot.SP500.fondos_largo,2022-10-25,153107
 cot.SP500.fondos_largo,2022-11-01,160373
@@ -5499,6 +5523,7 @@ cot.SP500.fondos_largo,2026-12-08,223014
 cot.SP500.fondos_largo,2026-12-14,284137
 cot.SP500.fondos_largo,2026-12-16,285988
 cot.SP500.fondos_largo,2026-12-21,136459
+cot.SP500.fondos_largo,2026-12-28,122685
 cot.SP500.gestores_neto,2022-10-18,223363
 cot.SP500.gestores_neto,2022-10-25,279614
 cot.SP500.gestores_neto,2022-11-01,320832
@@ -5719,6 +5744,7 @@ cot.SP500.gestores_neto,2026-12-08,929881
 cot.SP500.gestores_neto,2026-12-14,899875
 cot.SP500.gestores_neto,2026-12-16,890877
 cot.SP500.gestores_neto,2026-12-21,899685
+cot.SP500.gestores_neto,2026-12-28,939191
 cot.SP500.intermediarios_neto,2022-10-18,226286
 cot.SP500.intermediarios_neto,2022-10-25,194260
 cot.SP500.intermediarios_neto,2022-11-01,55727
@@ -5939,6 +5965,7 @@ cot.SP500.intermediarios_neto,2026-12-08,-840626
 cot.SP500.intermediarios_neto,2026-12-14,-898032
 cot.SP500.intermediarios_neto,2026-12-16,-895813
 cot.SP500.intermediarios_neto,2026-12-21,-632582
+cot.SP500.intermediarios_neto,2026-12-28,-624134
 cot.UST10A.abiertos,2022-10-18,3843164
 cot.UST10A.abiertos,2022-10-25,3929010
 cot.UST10A.abiertos,2022-11-01,3952205
@@ -6159,6 +6186,7 @@ cot.UST10A.abiertos,2026-12-08,6314309
 cot.UST10A.abiertos,2026-12-14,6305549
 cot.UST10A.abiertos,2026-12-16,6315217
 cot.UST10A.abiertos,2026-12-21,6300708
+cot.UST10A.abiertos,2026-12-28,6284659
 cot.UST10A.fondos_corto,2022-10-18,784351
 cot.UST10A.fondos_corto,2022-10-25,824127
 cot.UST10A.fondos_corto,2022-11-01,961486
@@ -6379,6 +6407,7 @@ cot.UST10A.fondos_corto,2026-12-08,3206986
 cot.UST10A.fondos_corto,2026-12-14,3232260
 cot.UST10A.fondos_corto,2026-12-16,3202124
 cot.UST10A.fondos_corto,2026-12-21,3255636
+cot.UST10A.fondos_corto,2026-12-28,3305113
 cot.UST10A.fondos_largo,2022-10-18,284485
 cot.UST10A.fondos_largo,2022-10-25,305207
 cot.UST10A.fondos_largo,2022-11-01,297048
@@ -6599,6 +6628,7 @@ cot.UST10A.fondos_largo,2026-12-08,589601
 cot.UST10A.fondos_largo,2026-12-14,649193
 cot.UST10A.fondos_largo,2026-12-16,662902
 cot.UST10A.fondos_largo,2026-12-21,648404
+cot.UST10A.fondos_largo,2026-12-28,608178
 cot.UST10A.gestores_neto,2022-10-18,1007380
 cot.UST10A.gestores_neto,2022-10-25,1071195
 cot.UST10A.gestores_neto,2022-11-01,1162659
@@ -6819,6 +6849,7 @@ cot.UST10A.gestores_neto,2026-12-08,3224985
 cot.UST10A.gestores_neto,2026-12-14,3185536
 cot.UST10A.gestores_neto,2026-12-16,3194654
 cot.UST10A.gestores_neto,2026-12-21,3242774
+cot.UST10A.gestores_neto,2026-12-28,3256758
 cot.UST10A.intermediarios_neto,2022-10-18,-327331
 cot.UST10A.intermediarios_neto,2022-10-25,-341561
 cot.UST10A.intermediarios_neto,2022-11-01,-321173
@@ -7039,6 +7070,7 @@ cot.UST10A.intermediarios_neto,2026-12-08,-611228
 cot.UST10A.intermediarios_neto,2026-12-14,-560972
 cot.UST10A.intermediarios_neto,2026-12-16,-560806
 cot.UST10A.intermediarios_neto,2026-12-21,-631724
+cot.UST10A.intermediarios_neto,2026-12-28,-567559
 cot.UST2A.abiertos,2022-10-18,2046001
 cot.UST2A.abiertos,2022-10-25,2133135
 cot.UST2A.abiertos,2022-11-01,2234148
@@ -7259,6 +7291,7 @@ cot.UST2A.abiertos,2026-12-08,3976329
 cot.UST2A.abiertos,2026-12-14,3995991
 cot.UST2A.abiertos,2026-12-16,3991698
 cot.UST2A.abiertos,2026-12-21,3976427
+cot.UST2A.abiertos,2026-12-28,3991883
 cot.UST2A.fondos_corto,2022-10-18,635117
 cot.UST2A.fondos_corto,2022-10-25,722609
 cot.UST2A.fondos_corto,2022-11-01,908259
@@ -7479,6 +7512,7 @@ cot.UST2A.fondos_corto,2026-12-08,1672668
 cot.UST2A.fondos_corto,2026-12-14,1718546
 cot.UST2A.fondos_corto,2026-12-16,1717236
 cot.UST2A.fondos_corto,2026-12-21,1645385
+cot.UST2A.fondos_corto,2026-12-28,1655084
 cot.UST2A.fondos_largo,2022-10-18,166278
 cot.UST2A.fondos_largo,2022-10-25,151128
 cot.UST2A.fondos_largo,2022-11-01,156259
@@ -7699,6 +7733,7 @@ cot.UST2A.fondos_largo,2026-12-08,548995
 cot.UST2A.fondos_largo,2026-12-14,543458
 cot.UST2A.fondos_largo,2026-12-16,459331
 cot.UST2A.fondos_largo,2026-12-21,469358
+cot.UST2A.fondos_largo,2026-12-28,470884
 cot.UST2A.gestores_neto,2022-10-18,748444
 cot.UST2A.gestores_neto,2022-10-25,866904
 cot.UST2A.gestores_neto,2022-11-01,920218
@@ -7919,6 +7954,7 @@ cot.UST2A.gestores_neto,2026-12-08,1559754
 cot.UST2A.gestores_neto,2026-12-14,1620382
 cot.UST2A.gestores_neto,2026-12-16,1691431
 cot.UST2A.gestores_neto,2026-12-21,1593643
+cot.UST2A.gestores_neto,2026-12-28,1635621
 cot.UST2A.intermediarios_neto,2022-10-18,-221892
 cot.UST2A.intermediarios_neto,2022-10-25,-228401
 cot.UST2A.intermediarios_neto,2022-11-01,-154290
@@ -8139,6 +8175,7 @@ cot.UST2A.intermediarios_neto,2026-12-08,-416307
 cot.UST2A.intermediarios_neto,2026-12-14,-471325
 cot.UST2A.intermediarios_neto,2026-12-16,-447854
 cot.UST2A.intermediarios_neto,2026-12-21,-444080
+cot.UST2A.intermediarios_neto,2026-12-28,-480031
 cot.VIX.abiertos,2022-10-18,333118
 cot.VIX.abiertos,2022-10-25,317892
 cot.VIX.abiertos,2022-11-01,326527
@@ -8359,6 +8396,7 @@ cot.VIX.abiertos,2026-12-08,313638
 cot.VIX.abiertos,2026-12-14,322858
 cot.VIX.abiertos,2026-12-16,322093
 cot.VIX.abiertos,2026-12-21,292002
+cot.VIX.abiertos,2026-12-28,304165
 cot.VIX.fondos_corto,2022-10-18,100703
 cot.VIX.fondos_corto,2022-10-25,99088
 cot.VIX.fondos_corto,2022-11-01,82598
@@ -8579,6 +8617,7 @@ cot.VIX.fondos_corto,2026-12-08,80088
 cot.VIX.fondos_corto,2026-12-14,76930
 cot.VIX.fondos_corto,2026-12-16,77727
 cot.VIX.fondos_corto,2026-12-21,65966
+cot.VIX.fondos_corto,2026-12-28,63537
 cot.VIX.fondos_largo,2022-10-18,43484
 cot.VIX.fondos_largo,2022-10-25,50249
 cot.VIX.fondos_largo,2022-11-01,54707
@@ -8799,6 +8838,7 @@ cot.VIX.fondos_largo,2026-12-08,56599
 cot.VIX.fondos_largo,2026-12-14,59243
 cot.VIX.fondos_largo,2026-12-16,59825
 cot.VIX.fondos_largo,2026-12-21,50726
+cot.VIX.fondos_largo,2026-12-28,53872
 cot.VIX.gestores_neto,2022-10-18,40164
 cot.VIX.gestores_neto,2022-10-25,36421
 cot.VIX.gestores_neto,2022-11-01,12722
@@ -9019,6 +9059,7 @@ cot.VIX.gestores_neto,2026-12-08,36855
 cot.VIX.gestores_neto,2026-12-14,29435
 cot.VIX.gestores_neto,2026-12-16,17367
 cot.VIX.gestores_neto,2026-12-21,19143
+cot.VIX.gestores_neto,2026-12-28,-2748
 cot.VIX.intermediarios_neto,2022-10-18,16422
 cot.VIX.intermediarios_neto,2022-10-25,16618
 cot.VIX.intermediarios_neto,2022-11-01,19665
@@ -9239,6 +9280,7 @@ cot.VIX.intermediarios_neto,2026-12-08,-6814
 cot.VIX.intermediarios_neto,2026-12-14,-3118
 cot.VIX.intermediarios_neto,2026-12-16,7880
 cot.VIX.intermediarios_neto,2026-12-21,1839
+cot.VIX.intermediarios_neto,2026-12-28,13443
 cot.YEN.abiertos,2022-10-18,264265
 cot.YEN.abiertos,2022-10-25,272597
 cot.YEN.abiertos,2022-11-01,258906
@@ -9459,6 +9501,7 @@ cot.YEN.abiertos,2026-12-08,459519
 cot.YEN.abiertos,2026-12-14,471364
 cot.YEN.abiertos,2026-12-16,373225
 cot.YEN.abiertos,2026-12-21,371632
+cot.YEN.abiertos,2026-12-28,372280
 cot.YEN.fondos_corto,2022-10-18,73562
 cot.YEN.fondos_corto,2022-10-25,74332
 cot.YEN.fondos_corto,2022-11-01,62353
@@ -9679,6 +9722,7 @@ cot.YEN.fondos_corto,2026-12-08,94067
 cot.YEN.fondos_corto,2026-12-14,106274
 cot.YEN.fondos_corto,2026-12-16,112737
 cot.YEN.fondos_corto,2026-12-21,102809
+cot.YEN.fondos_corto,2026-12-28,117094
 cot.YEN.fondos_largo,2022-10-18,34327
 cot.YEN.fondos_largo,2022-10-25,40505
 cot.YEN.fondos_largo,2022-11-01,40246
@@ -9899,6 +9943,7 @@ cot.YEN.fondos_largo,2026-12-08,93423
 cot.YEN.fondos_largo,2026-12-14,85390
 cot.YEN.fondos_largo,2026-12-16,84988
 cot.YEN.fondos_largo,2026-12-21,84589
+cot.YEN.fondos_largo,2026-12-28,76495
 cot.YEN.gestores_neto,2022-10-18,-75013
 cot.YEN.gestores_neto,2022-10-25,-79707
 cot.YEN.gestores_neto,2022-11-01,-79226
@@ -10119,6 +10164,7 @@ cot.YEN.gestores_neto,2026-12-08,-28857
 cot.YEN.gestores_neto,2026-12-14,-36626
 cot.YEN.gestores_neto,2026-12-16,-32872
 cot.YEN.gestores_neto,2026-12-21,-28439
+cot.YEN.gestores_neto,2026-12-28,-29329
 cot.YEN.intermediarios_neto,2022-10-18,127001
 cot.YEN.intermediarios_neto,2022-10-25,129589
 cot.YEN.intermediarios_neto,2022-11-01,117233
@@ -10339,3 +10385,4 @@ cot.YEN.intermediarios_neto,2026-12-08,-18604
 cot.YEN.intermediarios_neto,2026-12-14,15189
 cot.YEN.intermediarios_neto,2026-12-16,20320
 cot.YEN.intermediarios_neto,2026-12-21,5814
+cot.YEN.intermediarios_neto,2026-12-28,31437
