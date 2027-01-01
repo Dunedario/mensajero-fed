@@ -1,9 +1,9 @@
 {
   "cftc_api": {
-    "registros": 18,
-    "filas_leidas": 18,
+    "registros": 15,
+    "filas_leidas": 15,
     "de_otra_base": 0,
-    "desde": "2026-11-30",
+    "desde": "2026-12-07",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -26,10 +26,10 @@
     ]
   },
   "cftc_api_opc": {
-    "registros": 18,
-    "filas_leidas": 18,
+    "registros": 15,
+    "filas_leidas": 15,
     "de_otra_base": 0,
-    "desde": "2026-11-30",
+    "desde": "2026-12-07",
     "con_seleccion": true,
     "claves": [
       "cftc_contract_market_code",
@@ -57,17 +57,17 @@
         "DATE",
         "PRICE"
       ],
-      "valores": 10047,
-      "ultima_fecha": "2026-12-22"
+      "valores": 10050,
+      "ultima_fecha": "2026-12-29"
     },
     "wti": {
       "cabecera": [
         "DATE",
         "PRICE"
       ],
-      "valores": 10314,
-      "ultima_fecha": "2026-12-22"
+      "valores": 10318,
+      "ultima_fecha": "2026-12-29"
     }
   },
-  "actualizado_utc": "2026-12-31T07:27:26Z"
+  "actualizado_utc": "2027-01-01T07:28:23Z"
 }

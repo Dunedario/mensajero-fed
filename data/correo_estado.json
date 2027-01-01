@@ -1,16 +1,16 @@
 {
- "ejecucion_utc": "2026-12-31T07:27:34Z",
+ "ejecucion_utc": "2027-01-01T07:28:30Z",
  "agente": "mensajero-fed/1.2 (+https://github.com/Dunedario/mensajero-fed)",
  "version": "correo_diario v1.0.1 (24-dic-2026)",
  "cftc_financieros": {
   "resultado": "OK",
-  "registros": 42,
-  "informes_nuevos": 7
+  "registros": 35,
+  "informes_nuevos": 0
  },
  "cftc_materias": {
   "resultado": "OK",
-  "registros": 18,
-  "informes_nuevos": 3
+  "registros": 15,
+  "informes_nuevos": 0
  },
  "junta_ebp": {
   "resultado": "SIN CAMBIOS",
@@ -26,12 +26,10 @@
  },
  "h41": {
   "resultado": "OK",
-  "informes_leidos": 6,
-  "datos_nuevos": 50,
-  "semanas_por_recuperar": 105,
-  "fallos": [
-   404
-  ]
+  "informes_leidos": 7,
+  "datos_nuevos": 70,
+  "semanas_por_recuperar": 99,
+  "fallos": []
  },
  "tesoro": {
   "cuenta": {
@@ -59,7 +57,7 @@
  },
  "ofr": {
   "resultado": "OK",
-  "filas": 6833,
+  "filas": 6834,
   "datos_nuevos": 53271,
   "sin_cambios_en_el_fichero": false
  },
@@ -67,15 +65,8 @@
  "sirena": {
   "version": "sirena v1.0.1 (24-dic-2026)",
   "vigentes": 3,
-  "nuevos": 1,
-  "avisos_de_hoy": [
-   "MANOS EXTREMAS · plata: los fondos (managed money) están en extremo vendedor (-3827 contratos netos, el -3.3 % de los abiertos; percentil 1.9 de tres años, informe del 2026-12-28). Sola es lectura: cuenta si el precio la acompaña."
-  ],
-  "envio": {
-   "enviado": true,
-   "numero": 2,
-   "direccion": "https://github.com/Dunedario/mensajero-fed/issues/2"
-  }
+  "nuevos": 0,
+  "avisos_de_hoy": []
  },
  "resultado": "OK",
  "sitios_sin_servicio": {}

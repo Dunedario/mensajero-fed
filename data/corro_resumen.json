@@ -1,5 +1,5 @@
 {
-  "actualizado_utc": "2026-12-31T07:27:26Z",
+  "actualizado_utc": "2027-01-01T07:28:23Z",
   "version": "corro_brent v1.0.2 (18-dic-2026)",
   "unidades": "contratos de 1.000 barriles; precios en dólares",
   "manos": {
@@ -199,8 +199,8 @@
       "cambio_abiertos": -291,
       "cambio_abiertos_pct": -0.13,
       "precio": "brent",
-      "precio_fecha": "2026-12-22",
-      "cambio_precio_pct": 1.13,
+      "precio_fecha": "2026-12-24",
+      "cambio_precio_pct": -2.06,
       "lectura": "AFORO PLANO"
     },
     "WTI_ICE": {
@@ -211,8 +211,8 @@
       "cambio_abiertos": 1720,
       "cambio_abiertos_pct": 0.25,
       "precio": "wti",
-      "precio_fecha": "2026-12-22",
-      "cambio_precio_pct": 2.57,
+      "precio_fecha": "2026-12-28",
+      "cambio_precio_pct": -2.43,
       "lectura": "AFORO PLANO"
     },
     "WTI_NYMEX": {
@@ -223,92 +223,92 @@
       "cambio_abiertos": 13192,
       "cambio_abiertos_pct": 0.72,
       "precio": "wti",
-      "precio_fecha": "2026-12-22",
-      "cambio_precio_pct": 2.57,
-      "lectura": "DINERO NUEVO QUE COMPRA"
+      "precio_fecha": "2026-12-28",
+      "cambio_precio_pct": -2.43,
+      "lectura": "DINERO NUEVO QUE VENDE"
     }
   },
   "miedo": {
-    "realizada_21_sesiones": 59.5,
-    "realizada_63_sesiones": 73.2,
-    "realizada_fecha": "2026-12-22",
+    "realizada_21_sesiones": 57.8,
+    "realizada_63_sesiones": 72.1,
+    "realizada_fecha": "2026-12-29",
     "realizada_sobre": "Brent al contado de la EIA",
-    "wti_realizada_21_sesiones": 45.1,
-    "wti_realizada_63_sesiones": 61.3,
-    "wti_realizada_fecha": "2026-12-22",
+    "wti_realizada_21_sesiones": 38.6,
+    "wti_realizada_63_sesiones": 47.2,
+    "wti_realizada_fecha": "2026-12-29",
     "implicita": "la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión"
   },
   "brecha_brent_wti": {
-    "fecha": "2026-12-22",
-    "brent": 93.05,
-    "wti": 86.64,
-    "brecha": 6.41,
-    "hace_5_sesiones": 5.6,
-    "hace_21_sesiones": 5.17,
+    "fecha": "2026-12-29",
+    "brent": 88.09,
+    "wti": 80.9,
+    "brecha": 7.19,
+    "hace_5_sesiones": 6.72,
+    "hace_21_sesiones": 12.09,
     "maximo_63_sesiones": 37.62,
     "minimo_63_sesiones": 0.11,
-    "percentil_252_sesiones": 44,
+    "percentil_252_sesiones": 52,
     "nota": "Brent al contado menos WTI al contado (EIA), en dólares por barril, restados por fecha común"
   },
   "relojes": {
     "sobre": "Brent al contado de la EIA (el futuro puede diferir)",
-    "fecha": "2026-12-22",
-    "precio": 93.05,
+    "fecha": "2026-12-29",
+    "precio": 88.09,
     "relojes": {
       "21": {
-        "lado": "largo",
-        "precio_de_referencia": 91.2,
-        "fecha_de_referencia": "2026-11-23",
-        "distancia_pct": 2.03,
+        "lado": "corto",
+        "precio_de_referencia": 98.14,
+        "fecha_de_referencia": "2026-11-26",
+        "distancia_pct": -10.24,
         "umbral_de_las_5_sesiones_siguientes": [
-          91.8,
-          96.11,
-          98.14,
           99.91,
-          99.13
+          99.13,
+          98.28,
+          101.81,
+          99.52
         ]
       },
       "63": {
         "lado": "corto",
-        "precio_de_referencia": 120.92,
-        "fecha_de_referencia": "2026-09-24",
-        "distancia_pct": -23.05,
+        "precio_de_referencia": 113.96,
+        "fecha_de_referencia": "2026-09-29",
+        "distancia_pct": -22.7,
         "umbral_de_las_5_sesiones_siguientes": [
-          116.01,
-          119.97,
-          113.96,
           115.91,
-          114.82
+          114.82,
+          135.51,
+          125.51,
+          125.44
         ]
       },
       "126": {
         "lado": "largo",
-        "precio_de_referencia": 70.16,
-        "fecha_de_referencia": "2026-06-26",
-        "distancia_pct": 32.63,
+        "precio_de_referencia": 69.24,
+        "fecha_de_referencia": "2026-07-01",
+        "distancia_pct": 27.22,
         "umbral_de_las_5_sesiones_siguientes": [
-          71.59,
-          70.46,
-          69.24,
           68.53,
-          68.68
+          68.68,
+          69.56,
+          71.78,
+          76.5
         ]
       },
       "252": {
         "lado": "largo",
-        "precio_de_referencia": 63.7,
-        "fecha_de_referencia": "2025-12-23",
-        "distancia_pct": 46.08,
+        "precio_de_referencia": 62.3,
+        "fecha_de_referencia": "2025-12-30",
+        "distancia_pct": 41.4,
         "umbral_de_las_5_sesiones_siguientes": [
-          63.7,
-          63.1,
-          62.3,
           61.35,
-          61.98
+          61.98,
+          63.0,
+          62.1,
+          61.08
         ]
       }
     },
-    "compuesto": 0.5,
+    "compuesto": 0.0,
     "naturaleza": "ESTIMACIÓN: réplica sencilla de los seguidores de tendencia, no un dato de mercado"
   },
   "opciones": {
@@ -319,8 +319,8 @@
   "tabla_de_pulso": [
     {
       "pieza": "El Precio del Miedo",
-      "fecha": "2026-12-22",
-      "dato": "volatilidad realizada del Brent al contado: 59.5 % en 21 sesiones y 73.2 % en 63; la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión",
+      "fecha": "2026-12-29",
+      "dato": "volatilidad realizada del Brent al contado: 57.8 % en 21 sesiones y 72.1 % en 63; la volatilidad implícita (el OVX, un índice de Cboe) no se guarda aquí: se lee en sesión",
       "via": "cálculo propio con el precio de la EIA"
     },
     {
@@ -349,14 +349,14 @@
     },
     {
       "pieza": "Los Autómatas (Los Cuatro Relojes)",
-      "dato": "21: largo, 63: corto, 126: largo, 252: largo",
-      "fecha": "2026-12-22",
+      "dato": "21: corto, 63: corto, 126: largo, 252: largo",
+      "fecha": "2026-12-29",
       "via": "ESTIMACIÓN propia sobre el Brent al contado de la EIA"
     },
     {
       "pieza": "El Aforo (semanal)",
       "fecha": "2026-12-28",
-      "dato": "WTI de Nueva York (solo futuros): 1840127 contratos, +13192 en la semana → DINERO NUEVO QUE COMPRA",
+      "dato": "WTI de Nueva York (solo futuros): 1840127 contratos, +13192 en la semana → DINERO NUEVO QUE VENDE",
       "via": "CFTC, con el precio de la EIA"
     }
   ]

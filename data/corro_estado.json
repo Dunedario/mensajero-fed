@@ -1,56 +1,56 @@
 {
-  "ejecucion_utc": "2026-12-31T07:27:26Z",
+  "ejecucion_utc": "2027-01-01T07:28:23Z",
   "agente": "mensajero-fed/1.1 (+https://github.com/Dunedario/mensajero-fed)",
   "version": "corro_brent v1.0.2 (18-dic-2026)",
   "peticiones": [
     {
-      "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
+      "url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-12-07T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
       "http": 200,
-      "bytes": 10723,
+      "bytes": 8895,
       "tipo": "application/json;charset=utf-8",
-      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjdsZEZlTDB4bFd5VVQ5MVhoWl95Q3BkQVZ3TnM---gziqD8jqvKcBcY37CO9pMPNrduG7vxA--gzip--gzip\"",
+      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjdZQVU5RXNqNkVzSmIyMk82YVFSazZKMkpINWs---gzipKv9iH88zKTdz-lhy5_zsHelvjpA--gzip--gzip\"",
       "last_modified": "Wed, 30 Dec 2026 20:30:07 GMT",
-      "sha256": "dd9aab2da13f432f2206723abc9cb08730297627a7898462cb0f8618bf1aed36"
+      "sha256": "dd64f446c5fc602d85d4ce8f51b09a373dd2985b20ae64578fd6f302432792be"
     },
     {
-      "url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
+      "url": "https://publicreporting.cftc.gov/resource/kh3c-gbw2.json?%24where=cftc_contract_market_code+in%28%27067651%27%2C%27067411%27%2C%2706765T%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-12-07T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=5000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cfutonly_or_combined%2Copen_interest_all%2Cprod_merc_positions_long%2Cprod_merc_positions_short%2Cswap_positions_long_all%2Cswap__positions_short_all%2Cswap__positions_spread_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all%2Cm_money_positions_spread%2Cother_rept_positions_long%2Cother_rept_positions_short%2Cother_rept_positions_spread%2Ctraders_m_money_long_all%2Ctraders_m_money_short_all",
       "http": 200,
-      "bytes": 10858,
+      "bytes": 9028,
       "tipo": "application/json;charset=utf-8",
-      "etag": "W/\"aG90ZWwuNTEzMDRfM180Njd2R0txLUFuN2VCMjBJTGdLSjZ4eENFN2lzYjA---gzipYXl4VZ5zq-cyRbH1vNepAdQwqBQ--gzip--gzip\"",
+      "etag": "W/\"aG90ZWwuNTEzMDRfM180NjdWWkFVa3Q4a0NQUDNiNUJZaTRsNEhTc0ZMVFU---gziokhgRkJUgfsIX59nULsDpKqtNKgw--gzip--gzip\"",
       "last_modified": "Wed, 30 Dec 2026 20:30:07 GMT",
-      "sha256": "e841b129c9e6625f7777e23244d8ff824636b86e707bb94c6369488ff1064986"
+      "sha256": "ba80d962d09543cd95d9d34ae89081224d02b752e3b7ad8d4af6c394e288d656"
     },
     {
       "url": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv",
       "http": 200,
-      "bytes": 180320,
+      "bytes": 180374,
       "tipo": "text/plain; charset=utf-8",
-      "etag": "\"4d529ef00cfbb9aee0d62f30e337237803ba4069001ff27f31e85b0f54ab26b5\"",
+      "etag": "\"897ab3cf394a24bc9115770b3a8e792295e0d118639e1a14ca042e0382dac84a\"",
       "last_modified": null,
-      "sha256": "bb1ed9add45f1678464f7f01f268d11fad311b67c834b13822eded89ca2b4223"
+      "sha256": "e3b11a1bf5c5233c2d77d6e30c1e06c8f168925c15711094aa319847ad8fa4e0"
     },
     {
       "url": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/wti-daily.csv",
       "http": 200,
-      "bytes": 184933,
+      "bytes": 185004,
       "tipo": "text/plain; charset=utf-8",
-      "etag": "\"64fcb57b26dfeb1d4c92cfabb124480255fefb93a2bb01a9b888afaf601a9ef2\"",
+      "etag": "\"42467f425579cded3fb34e7503d2db37e84c7ae20e9741593625b678187f0d0e\"",
       "last_modified": null,
-      "sha256": "ed673088f577315da28ee0369ee14121778aeec8cd4802db9d40bacfbb5fa8a2"
+      "sha256": "f7a687a1e2da7f340e161bd4083562719b86472657c5e060a59a0d97a39e818d"
     }
   ],
   "cftc": {
     "resultado": "OK",
     "via": "API de la CFTC (solo futuros)",
-    "registros": 18,
-    "informes_nuevos": 3
+    "registros": 15,
+    "informes_nuevos": 0
   },
   "cftc_opc": {
     "resultado": "OK",
     "via": "API de la CFTC (futuros y opciones)",
-    "registros": 18,
-    "informes_nuevos": 3
+    "registros": 15,
+    "informes_nuevos": 0
   },
   "precios": {
     "resultado": "OK",
@@ -59,8 +59,8 @@
       "wti": "EIA, por el espejo datasets/oil-prices de GitHub"
     },
     "ultimas_fechas": {
-      "brent": "2026-12-22",
-      "wti": "2026-12-22"
+      "brent": "2026-12-29",
+      "wti": "2026-12-29"
     },
     "avisos": []
   },
