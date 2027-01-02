@@ -138,7 +138,7 @@
    "SOFRAI",
    "TGCR"
   ],
-  "datos_nuevos": 2
+  "datos_nuevos": 0
  },
  "nyfed_repo_inverso": {
   "operaciones": 8,
@@ -157,7 +157,7 @@
    "other_advanced_economies",
    "emerging_markets"
   ],
-  "filas": 6834,
+  "filas": 6835,
   "columnas_leidas": {
    "fsi": 1,
    "credito": 2,
@@ -170,15 +170,15 @@
    "emergentes": 9
   },
   "ultima_fila": [
-   "2026-12-29",
-   "-2.377",
-   "-0.778",
-   "-0.38",
-   "-0.308",
-   "-0.152"
+   "2026-12-30",
+   "-2.146",
+   "-0.781",
+   "-0.375",
+   "-0.306",
+   "-0.147"
   ]
  },
- "actualizado_utc": "2027-01-01T07:28:30Z",
+ "actualizado_utc": "2027-01-02T07:11:43Z",
  "peticiones": [
   {
    "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24where=cftc_contract_market_code+in%28%2713874A%27%2C%271170E1%27%2C%27042601%27%2C%27043602%27%2C%27099741%27%2C%27097741%27%2C%27092741%27%29+AND+report_date_as_yyyy_mm_dd+%3E+%272026-12-07T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd&%24limit=8000&%24select=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Copen_interest_all%2Cdealer_positions_long_all%2Cdealer_positions_short_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short",
@@ -217,68 +217,64 @@
    "tipo": "text/html",
    "etag": null,
    "last_modified": "Thu, 31 Dec 2026 21:30:05 GMT",
-   "sha256": "cbaa3d784dedba874f304563f63a65867fa7d86eea68c3a8304751cf5d7caa68"
+   "sha256": "aab597c3f2ed009ee8d02eb364fc99cbefd194f4b4a4522f6dc99e845a39ab9a"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251204/",
+   "url": "https://www.federalreserve.gov/releases/h41/20251023/",
    "http": 200,
-   "bytes": 706917,
+   "bytes": 706419,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 04 Dec 2025 21:30:08 GMT",
-   "sha256": "778099f4d57a65d45b287babb5c58360b39468ddaf15901bbbba7405d3685a8b"
+   "last_modified": "Thu, 23 Oct 2025 20:30:09 GMT",
+   "sha256": "b104b231e7f8296f87b39bf85821086b02a1a51406d3971e5f3b364287bb473a"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251127/",
-   "http": 404
-  },
-  {
-   "url": "https://www.federalreserve.gov/releases/h41/20251128/",
+   "url": "https://www.federalreserve.gov/releases/h41/20251016/",
    "http": 200,
-   "bytes": 707037,
+   "bytes": 706564,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Fri, 28 Nov 2025 21:30:13 GMT",
-   "sha256": "ad175dbc70969a053a3f832f97a2dc7e35aff7368353bb0ec1bbdc8ac2b4328d"
+   "last_modified": "Thu, 16 Oct 2025 20:30:01 GMT",
+   "sha256": "9a5bff949e126dcaa7fd4285f49531dc7796969ee14f388e1fcab5065722f61c"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251120/",
+   "url": "https://www.federalreserve.gov/releases/h41/20251009/",
    "http": 200,
-   "bytes": 707222,
+   "bytes": 706544,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 20 Nov 2025 21:30:02 GMT",
-   "sha256": "94e3cc158f79d7b316cb14bde3bd6f315ff8f42ea2d982983ccd7af2b416ad26"
+   "last_modified": "Thu, 09 Oct 2025 20:30:11 GMT",
+   "sha256": "e2c2266e9e482be443e5b67d324715c65a0a62ba4dd8f71dc256e7afb030d389"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251113/",
+   "url": "https://www.federalreserve.gov/releases/h41/20251002/",
    "http": 200,
-   "bytes": 706547,
+   "bytes": 706529,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 13 Nov 2025 21:30:03 GMT",
-   "sha256": "8a5cff117afbd6bf9b62bed1dfdc4592dc5bc25408d57e7acdab36e264209911"
+   "last_modified": "Thu, 02 Oct 2025 20:30:05 GMT",
+   "sha256": "9fcd56f18915ad909ce483dac354c9c144ad18ec1b78e275b3090072808db30e"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251106/",
+   "url": "https://www.federalreserve.gov/releases/h41/20250925/",
    "http": 200,
-   "bytes": 706842,
+   "bytes": 706333,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 06 Nov 2025 21:30:09 GMT",
-   "sha256": "094725daa839f866118d84d926977943087e3afd71084566a38c7dbed6d070ea"
+   "last_modified": "Thu, 25 Sep 2025 20:30:03 GMT",
+   "sha256": "136fdf5a26d577126e0f84bfcc2d3e34c2291ec58beeaaccf8bf951c330611f4"
   },
   {
-   "url": "https://www.federalreserve.gov/releases/h41/20251030/",
+   "url": "https://www.federalreserve.gov/releases/h41/20250918/",
    "http": 200,
-   "bytes": 708481,
+   "bytes": 706388,
    "tipo": "text/html",
    "etag": null,
-   "last_modified": "Thu, 30 Oct 2025 20:30:03 GMT",
-   "sha256": "67bd21cb7a14da899ddaa8eaf4c99084eb4458c3f53814153f2b6b15ed52948b"
+   "last_modified": "Thu, 18 Sep 2025 20:30:12 GMT",
+   "sha256": "5c70e9ce06d798692aaf2ac33b75fa6974f9b30ced2268690565c7d44cc7ffe6"
   },
   {
-   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?fields=record_date%2Caccount_type%2Cclose_today_bal%2Copen_today_bal&filter=record_date%3Agte%3A2026-12-19&sort=record_date&format=json&page%5Bsize%5D=10000",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?fields=record_date%2Caccount_type%2Cclose_today_bal%2Copen_today_bal&filter=record_date%3Agte%3A2026-12-20&sort=record_date&format=json&page%5Bsize%5D=10000",
    "http": 200,
    "bytes": 4484,
    "tipo": "application/json",
@@ -296,7 +292,7 @@
    "sha256": "f38f1d9863a20fa369c1708ec43d47ae0ccdd0f569867358ee89718bfbae1a89"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-19&endDate=2027-01-01",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-20&endDate=2027-01-02",
    "http": 200,
    "bytes": 10052,
    "tipo": "application/json;charset=utf-8",
@@ -305,7 +301,7 @@
    "sha256": "c408ee411cd830217ccd523e3f4a80943d9a62893cb861773389b2ec5193ad5f"
   },
   {
-   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-20&endDate=2027-01-01&operationTypes=Reverse+Repo",
+   "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-21&endDate=2027-01-02&operationTypes=Reverse+Repo",
    "http": 200,
    "bytes": 17382,
    "tipo": "application/json;charset=utf-8",
@@ -316,11 +312,11 @@
   {
    "url": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
    "http": 200,
-   "bytes": 520348,
+   "bytes": 520422,
    "tipo": "text/csv",
-   "etag": "\"d96cd2dda9bd4816f3e1228267acd610\"",
-   "last_modified": "Thu, 31 Dec 2026 15:00:15 GMT",
-   "sha256": "af82527938ae1ed467fa3df945adc08bc724570f799355205ed09fbec2d784ec"
+   "etag": "\"19152f06a86047de680dc1c537c89a34\"",
+   "last_modified": "Fri, 01 Jan 2027 15:00:14 GMT",
+   "sha256": "bc7e41bae2cbc24a8118858574a41efe9620ed49657110ba7628ef84da46328a"
   }
  ]
 }

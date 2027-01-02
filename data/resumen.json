@@ -1,19 +1,19 @@
 {
-  "actualizado_utc": "2027-01-01T07:28:13Z",
+  "actualizado_utc": "2027-01-02T07:11:24Z",
   "hoja": "ACM Daily",
   "hojas_del_fichero": [
     "ACM Monthly",
     "ACM Daily"
   ],
-  "filas": 16350,
+  "filas": 16351,
   "primera_fecha": "1961-06-14",
-  "ultima_fecha": "2026-12-30",
+  "ultima_fecha": "2026-12-31",
   "ultimos": {
-    "ACMTP02": 0.1254,
-    "ACMTP05": 0.33,
-    "ACMTP10": 0.7124,
-    "ACMY10": 5.0815,
-    "ACMRNY10": 4.3691
+    "ACMTP02": 0.1557,
+    "ACMTP05": 0.401,
+    "ACMTP10": 0.7939,
+    "ACMY10": 5.2465,
+    "ACMRNY10": 4.4525
   },
   "acmtp10_52_semanas": {
     "maximo": 0.9849,
